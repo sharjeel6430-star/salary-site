@@ -33,6 +33,12 @@ const GROUPS: { heading: string; items: { href: string; title: string; text: str
       { href: "/salary-needed-to-live-uk-cities", title: `Salary Needed to Live in UK Cities ${TAX_YEAR.label}`, text: "Rent, bills and the salary you need in London and nine other cities." },
     ],
   },
+  {
+    heading: "Guest contributions",
+    items: [
+      { href: `/guides/executor-six-month-budget`, title: guide("executor-six-month-budget").title, text: "Probate fees, Inheritance Tax deadlines and the running costs of an empty home, in the first six months. By LWR Group." },
+    ],
+  },
 ];
 
 export default function GuidesIndex() {

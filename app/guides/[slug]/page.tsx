@@ -35,7 +35,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
   const faqs = md ? guideFaqs(md) : [];
   return (
     <>
-      <JsonLd
+      {!g.guest && <JsonLd
         data={[
           {
             "@context": "https://schema.org",
@@ -54,13 +54,20 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
           ]),
           ...(faqs.length > 0 ? [faqSchema(faqs)] : []),
         ]}
-      />
+      />}
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link> › <Link href="/guides">Guides</Link>
       </nav>
       <article className="prose">
         <h1>{g.h1 ?? g.title}</h1>
-        <Byline />
+        {g.guest ? (
+          <p className="byline">
+            A guest contribution by <a href={g.guest.url}>{g.guest.name}</a> · Figures checked on GOV.UK in {g.guest.checked} ·
+            Published <time dateTime={g.guest.publishedIso}>{g.guest.published}</time>
+          </p>
+        ) : (
+          <Byline />
+        )}
         <p className="lead">{g.lead ?? g.description}</p>
         {g.body?.()}
         {md && <div dangerouslySetInnerHTML={{ __html: renderGuideMarkdown(md) }} />}

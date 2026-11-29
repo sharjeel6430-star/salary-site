@@ -53,11 +53,15 @@ const CHANGED_2026_11_24 = [
   hourlyPath(21.5),
 ];
 
+// v23: guest guide from LWR Group, listed under "Guest contributions" on /guides.
+const CHANGED_2026_11_25 = ["/guides", "/guides/executor-six-month-budget"];
+
 const DATES: Record<string, string> = {
   ...Object.fromEntries(CHANGED_2026_11_19.map((p) => [p, "2026-11-19"])),
   ...Object.fromEntries(CHANGED_2026_11_20.map((p) => [p, "2026-11-20"])),
   ...Object.fromEntries(CHANGED_2026_11_21.map((p) => [p, "2026-11-21"])),
   ...Object.fromEntries(CHANGED_2026_11_24.map((p) => [p, "2026-11-24"])),
+  ...Object.fromEntries(CHANGED_2026_11_25.map((p) => [p, "2026-11-25"])),
 };
 
 export function lastModified(path: string): Date {

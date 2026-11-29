@@ -9,6 +9,8 @@ export interface Guide {
   lead?: string; // first paragraph, if different from the description
   body?: () => React.ReactNode; // hand-written JSX
   markdown?: string; // file in content/guides rendered as the body (after any JSX body)
+  // Guest contributions: shown with the contributor's byline instead of ours, and without our author schema.
+  guest?: { name: string; url: string; published: string; publishedIso: string; checked: string };
 }
 
 const ex40 = calculate({ gross: 40000 });
@@ -131,6 +133,21 @@ export const GUIDES: Guide[] = [
     description: `How the three ways of paying into a workplace pension affect your tax, NI, student loan and take-home pay, with ${TAX_YEAR.label} examples.`,
     lead: `How the three ways of paying into a workplace pension affect your Income Tax, National Insurance, student loan and take-home pay, with ${TAX_YEAR.label} examples at £40,000 and £60,000.`,
     markdown: "salary-sacrifice-pension.md",
+  },
+  {
+    slug: "executor-six-month-budget",
+    title: "The Real Cost of Being an Executor: A Six-Month Budget",
+    description:
+      "Being an executor can cost real money before the estate pays anything back: probate fees, Inheritance Tax deadlines and the running costs of an empty home.",
+    lead: "Being an executor is unpaid work that can cost real money before the estate pays anything back. This guide sets out the first six months in order, with the figures GOV.UK gives, so you can plan the cash you may need to find and when.",
+    markdown: "executor-six-month-budget.md",
+    guest: {
+      name: "LWR Group",
+      url: "https://www.lwrgroup.co.uk/",
+      published: "25 November 2026",
+      publishedIso: "2026-11-25",
+      checked: "November 2026",
+    },
   },
 ];
 
