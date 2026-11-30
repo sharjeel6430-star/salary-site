@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { GUIDES } from "@/lib/guides";
+import { GUIDES, JOB_SALARY_SLUGS } from "@/lib/guides";
 import { AUTHOR } from "@/lib/site";
 import { TAX_YEAR } from "@/lib/tax";
 
@@ -26,6 +26,10 @@ const GROUPS: { heading: string; items: { href: string; title: string; text: str
       { href: `/guides/salary-sacrifice-pension`, title: guide("salary-sacrifice-pension").title, text: "Which pension method saves the most, including the April 2029 change." },
       { href: `/guides/student-loan-repayments`, title: guide("student-loan-repayments").title, text: "Thresholds and repayment tables for Plans 1, 2, 4, 5 and Postgraduate." },
     ],
+  },
+  {
+    heading: "Job salary guides",
+    items: JOB_SALARY_SLUGS.map((slug) => ({ href: `/guides/${slug}`, title: guide(slug).title, text: guide(slug).description })),
   },
   {
     heading: "Cost of living",

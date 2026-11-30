@@ -336,3 +336,6 @@ details summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
 .research-chart { margin: 1.5rem 0; }
 .research-chart img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: #fff; }
 .research-chart figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 6px; }
+
+/* v24: hero photo on job salary guides */
+.guide-hero { display: block; width: 100%; max-width: 760px; height: auto; aspect-ratio: auto; border-radius: 8px; margin: 0.5rem 0 1.5rem; }

@@ -6,6 +6,16 @@ import { TAX_YEAR } from "./tax.ts";
 const Y = TAX_YEAR.label;
 
 export const SHORT_TITLES: Record<string, string> = {
+  "/guides/firefighter-salary-uk": "Firefighter Salary UK 2026: Pay by Rank + Take-Home",
+  "/guides/dentist-salary-uk": "Dentist Salary UK 2026: NHS, Private and Take-Home",
+  "/guides/gp-salary-uk": "GP Salary UK 2026: Salaried vs Partner Take-Home",
+  "/guides/paramedic-salary-uk": "Paramedic Salary UK 2026/27: Band 5 to 7 Take-Home",
+  "/guides/pharmacist-salary-uk": "Pharmacist Salary UK 2026: NHS Bands and Take-Home",
+  "/guides/pilot-salary-uk": "Pilot Salary UK 2026: First Officer to Captain Take-Home",
+  "/guides/electrician-salary-uk": "Electrician Salary UK 2026: JIB Rates and Take-Home",
+  "/guides/midwife-salary-uk": "Midwife Salary UK 2026/27: Band 5 to 8a Take-Home",
+  "/guides/lawyer-salary-uk": "Lawyer and Solicitor Salary UK 2026 + Take-Home",
+  "/guides/accountant-salary-uk": "Accountant Salary UK 2026: Trainee to Qualified Take-Home",
   "/net-to-gross-salary-calculator": `Net to Gross Salary Calculator UK ${Y}`,
   "/mileage-calculator": `Mileage Calculator UK ${Y}: HMRC 55p Mileage`,
   "/nhs-take-home-pay-calculator": `NHS Take Home Pay Calculator ${Y} (All Bands)`,

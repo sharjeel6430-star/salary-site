@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     title: SHORT_TITLES[`/guides/${g.slug}`] ? { absolute: SHORT_TITLES[`/guides/${g.slug}`] } : g.title,
     description: g.description,
     alternates: { canonical: `/guides/${g.slug}` },
-    openGraph: { type: "article", title: g.title, description: g.description, images: ["/og-image.png"] },
+    openGraph: { type: "article", title: g.title, description: g.description, images: [g.image?.src ?? "/og-image.png"] },
   };
 }
 
@@ -46,6 +46,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
             author: { "@id": PERSON_ID },
             publisher: { "@id": ORG_ID },
             dateModified: LAST_REVIEWED_ISO,
+            ...(g.image ? { image: `${SITE_URL}${g.image.src}` } : {}),
           },
           breadcrumbSchema([
             { name: "Home", url: SITE_URL },
@@ -69,6 +70,10 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
           <Byline />
         )}
         <p className="lead">{g.lead ?? g.description}</p>
+        {g.image && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img className="guide-hero" src={g.image.src} alt={g.image.alt} width={g.image.width} height={g.image.height} fetchPriority="high" />
+        )}
         {g.body?.()}
         {md && <div dangerouslySetInnerHTML={{ __html: renderGuideMarkdown(md) }} />}
         <p>

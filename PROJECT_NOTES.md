@@ -183,3 +183,10 @@
 - NOT fixed in v22 (see AUDIT_V22.md): Ofgem Jan–Mar 2027 cap (announced 25 Nov 2026 — update after publication, do not use forecasts); ONS October 2026 rents (headline only — city 1-bed figures need the local dataset); NHS calculator Scotland path (uses England AfC bands/pension tiers — needs Scotland data, not a constant change); SSP rounding (1p, secondary source only); apex→www redirect (needs a Cloudflare rule/live check); 285 templated pages in the sitemap (likely driver of 46 discovered-not-indexed).
 - Changelog entry (correction + the v21 update entry now has a correction entry above it). Sitemap: /child-benefit-calculator dated 2026-11-24; 237 changed pages asserted in tests/lastModified.test.ts. LAST_REVIEWED still 24 November 2026.
 - 154 tests, 352 HTML files. Includes v13–v21.
+
+## v24, 2026-11-30: ten job salary guides
+- New guides at /guides/{firefighter,dentist,gp,paramedic,pharmacist,pilot,electrician,midwife,lawyer,accountant}-salary-uk, from the keyword plan (Moz UK volumes 1,395–2,962/mo) and the Digital Waffle competitor review. Drafts: https://claude.ai/artifact/88GVq4NKV8mMtK6keUFA2B
+- Each: pay table from the official source (NJC 2026 Grey Book, NHS Employers M&D 1/2026R and AfC 2026/27, JIB 2026, NHS Digital GP/dental earnings 2024/25, National Careers Service for pilot/solicitor/accountant), 2026/27 take-home, FAQ (schema), sources, hero photo (Sharjeel's free stock images, 1200px max, public/images/job-salaries/).
+- Guide type gained an optional `image`; rendered under the lead and used for og:image and Article image. New "Job salary guides" group on /guides. 10 short titles (54 total). Sitemap date 2026-11-30 for /guides and the 10 pages (248 changed paths).
+- tests/jobSalaries.test.ts re-checks every PAYE take-home figure against lib/tax.ts calculate() and the self-employed rows (Class 4) — fails each April until updated. Law Society dropped its trainee minimum in Sept 2026 (lawyer guide uses real living wage).
+- 157 tests, 363 HTML files, 0 broken internal links on the new pages.

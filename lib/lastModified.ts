@@ -56,12 +56,19 @@ const CHANGED_2026_11_24 = [
 // v23: guest guide from LWR Group, listed under "Guest contributions" on /guides.
 const CHANGED_2026_11_25 = ["/guides", "/guides/executor-six-month-budget"];
 
+// v24: ten job salary guides (firefighter … accountant), listed under "Job salary guides" on /guides.
+const CHANGED_2026_11_30 = [
+  "/guides",
+  ...["firefighter", "dentist", "gp", "paramedic", "pharmacist", "pilot", "electrician", "midwife", "lawyer", "accountant"].map((j) => `/guides/${j}-salary-uk`),
+];
+
 const DATES: Record<string, string> = {
   ...Object.fromEntries(CHANGED_2026_11_19.map((p) => [p, "2026-11-19"])),
   ...Object.fromEntries(CHANGED_2026_11_20.map((p) => [p, "2026-11-20"])),
   ...Object.fromEntries(CHANGED_2026_11_21.map((p) => [p, "2026-11-21"])),
   ...Object.fromEntries(CHANGED_2026_11_24.map((p) => [p, "2026-11-24"])),
   ...Object.fromEntries(CHANGED_2026_11_25.map((p) => [p, "2026-11-25"])),
+  ...Object.fromEntries(CHANGED_2026_11_30.map((p) => [p, "2026-11-30"])),
 };
 
 export function lastModified(path: string): Date {
