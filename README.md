@@ -1,62 +1,48 @@
-# UK Salary Calculator (2026/27)
+# UK Salary Tools
 
-A fast, SEO-ready UK take-home pay calculator built with Next.js.
+Free UK take-home pay calculators and salary guides for 2026/27, live at **[www.uksalarytools.co.uk](https://www.uksalarytools.co.uk)**.
+
+Built with Next.js as a static site, so every page is plain HTML and loads fast.
 
 ## What's inside
 
-| Page | URL |
+| Tool | Example URL |
 |---|---|
-| Main calculator (tax, NI, student loan, pension, bonus) | `/` |
-| Scotland calculator | `/scotland-salary-calculator` |
-| NHS take home pay calculator + 11 band pages | `/nhs-take-home-pay-calculator`, `/nhs-pay-bands/band-5` |
+| Main take-home pay calculator (income tax, National Insurance, student loan, pension, bonus) | `/` |
+| Scotland salary calculator | `/scotland-salary-calculator` |
+| NHS take-home pay calculator and pay band pages | `/nhs-take-home-pay-calculator`, `/nhs-pay-bands/band-5` |
 | Pro rata salary calculator | `/pro-rata-salary-calculator` |
 | Salary sacrifice calculator | `/salary-sacrifice-calculator` |
-| Hourly ↔ salary converter + 50 hourly rate pages | `/hourly-to-salary`, `/hourly/12-71-an-hour` |
-| Salary table (all salaries) | `/salary` |
-| ~190 "£X after tax" SEO pages | `/salary/30000-after-tax` etc. |
+| Hourly to salary converter and hourly rate pages | `/hourly-to-salary`, `/hourly/12-71-an-hour` |
+| Salary table and "£X after tax" pages | `/salary`, `/salary/30000-after-tax` |
+| Guides: tax bands, National Insurance, student loans, pensions | `/guides` |
 
-See `KEYWORDS.md` for the Semrush keyword research behind every page.
-| Guides (tax bands, NI, student loans, pensions) | `/guides` |
-| About, Privacy, sitemap.xml, robots.txt | |
+About, Privacy, `sitemap.xml` and `robots.txt` are included.
 
-All tax rates live in **one file**: `lib/tax.ts`. Each April, update the numbers there and run `npm test`.
+The keyword research behind each page is in [`KEYWORDS.md`](KEYWORDS.md).
 
-## 1. Run it on your computer
+## Tax rates
 
-You need [Node.js](https://nodejs.org) (LTS version) installed.
+All tax rates live in one file, `lib/tax.ts`. Each April, update the figures there and run `npm test`. The tests check the tax maths against known HMRC results.
+
+## Run it locally
+
+You need [Node.js](https://nodejs.org) (LTS).
 
 ```bash
-cd Documents/uk-salary-calculator
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
-
-## 2. Put it live — free on Cloudflare Pages
-
-The site is a **static export** (plain HTML files), so it can be hosted free on Cloudflare Pages (unlimited bandwidth on the free plan).
-
-1. Build it: `npm run build`. This creates the `out` folder. Zip the **contents** of `out` (a ready-made zip, `uksalarytools-upload.zip`, is already in your Documents folder).
-2. Create a free account at **dash.cloudflare.com**, then go to **Workers & Pages → Create → Pages → Upload assets**.
-3. Name the project `uksalarytools`, drag in the zip and click **Deploy**. You get a free `uksalarytools.pages.dev` address.
-4. In the project, open **Custom domains → Set up a domain** and add `www.uksalarytools.co.uk` and `uksalarytools.co.uk`. Follow the DNS steps. Moving the domain's nameservers to Cloudflare is easiest.
-5. Turn on free, cookieless visitor stats under **Web Analytics**.
-
-To update the site later, run `npm run build` again and upload the new zip as a new deployment.
-
-## 3. After launch (SEO)
-
-1. Add the site to **Google Search Console** and submit `https://yourdomain/sitemap.xml`.
-2. Enable **Cloudflare Web Analytics** (free, no cookies).
-3. Once you have traffic, apply for **Google AdSense**. The About and Privacy pages are already included; add a cookie consent banner before ads go live.
-
-## Change the brand name
-
-Edit `lib/site.ts` → `SITE_NAME`.
+Then open http://localhost:3000.
 
 ## Commands
 
-- `npm run dev` — local preview
-- `npm run build` — production build
-- `npm test` — checks the tax maths against known HMRC results
+- `npm run dev`: local preview with live reload
+- `npm run build`: production build, written to the `out/` folder (static export)
+- `npm test`: runs the test suite (tax maths, search index, page copy, and more)
+
+## Site settings
+
+- Site name: `lib/site.ts` → `SITE_NAME`
+- Site URL: `lib/site.ts` → defaults to `https://www.uksalarytools.co.uk`, overridable with `NEXT_PUBLIC_SITE_URL`
