@@ -56,12 +56,16 @@ const CHANGED_2026_11_24 = [
 // v23: guest guide from LWR Group, listed under "Guest contributions" on /guides.
 const CHANGED_2026_11_25 = ["/guides", "/guides/executor-six-month-budget"];
 
+// v24 (10 Dec 2026): page copy added for 4 salary pages (28500, 40500, 42500, 54500) and 2 hourly pages (10.85, 32).
+const CHANGED_2026_12_10 = ["/salary/28500-after-tax", "/salary/40500-after-tax", "/salary/42500-after-tax", "/salary/54500-after-tax", hourlyPath(10.85), hourlyPath(32)];
+
 const DATES: Record<string, string> = {
   ...Object.fromEntries(CHANGED_2026_11_19.map((p) => [p, "2026-11-19"])),
   ...Object.fromEntries(CHANGED_2026_11_20.map((p) => [p, "2026-11-20"])),
   ...Object.fromEntries(CHANGED_2026_11_21.map((p) => [p, "2026-11-21"])),
   ...Object.fromEntries(CHANGED_2026_11_24.map((p) => [p, "2026-11-24"])),
   ...Object.fromEntries(CHANGED_2026_11_25.map((p) => [p, "2026-11-25"])),
+  ...Object.fromEntries(CHANGED_2026_12_10.map((p) => [p, "2026-12-10"])),
 };
 
 export function lastModified(path: string): Date {

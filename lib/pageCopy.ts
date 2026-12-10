@@ -256,6 +256,50 @@ export const SALARY_COPY: Record<number, PageCopy> = {
     ],
     link: SACRIFICE,
   },
+  28500: {
+    example:
+      "A £28,500 salary pays £3,186 in Income Tax and £1,274.40 in National Insurance, so you take home £24,039.60 a year. That's £2,003.30 a month or £462.30 a week, and you keep 84% of your gross pay.",
+    edge:
+      "Every extra £1,000 you earn is taxed at 28% (20% Income Tax plus 8% National Insurance), so a £1,000 pay rise adds £720 a year to your take-home pay. You stay in the 20% band until your pay passes £50,270.",
+    faqs: [
+      { q: "How much is £28,500 a month after tax?", a: "£2,003.30 a month. Your gross pay is £2,375 a month, and £265.50 goes in Income Tax and £106.20 in National Insurance." },
+      { q: "How much is £28,500 a week after tax?", a: "£462.30 a week after tax, from £548.08 gross." },
+    ],
+    link: HOME,
+  },
+  40500: {
+    example:
+      "A £40,500 salary pays £5,586 in Income Tax and £2,234.40 in National Insurance, leaving £32,679.60 a year. That's £2,723.30 a month or £628.45 a week. Your effective tax rate is 19.3%.",
+    edge:
+      "You are £9,770 below the higher-rate threshold of £50,270. Once your pay passes that line, each extra pound is taxed at 42%, so a salary sacrifice pension contribution is worth more the closer you get to it.",
+    faqs: [
+      { q: "How much is £40,500 a month after tax?", a: "£2,723.30 a month. Your gross pay is £3,375 a month, and £465.50 goes in Income Tax and £186.20 in National Insurance." },
+      { q: "Is £40,500 a good salary?", a: "It sits just below the UK median full-time salary of £40,911 (ONS, April 2026), so a little under half of full-time employees earn more." },
+    ],
+    link: SACRIFICE,
+  },
+  42500: {
+    example:
+      "A £42,500 salary pays £5,986 in Income Tax and £2,394.40 in National Insurance, leaving £34,119.60 a year. That's £2,843.30 a month or £656.15 a week after tax.",
+    edge:
+      "£42,500 is £7,770 below the higher-rate threshold of £50,270. Pension contributions reduce the income that counts for tax, so a 5% salary sacrifice cuts your Income Tax bill as well as your take-home pay.",
+    faqs: [
+      { q: "How much is £42,500 a month after tax?", a: "£2,843.30 a month. Your gross pay is £3,541.67 a month, and £498.83 goes in Income Tax and £199.53 in National Insurance." },
+      { q: "How much is £42,500 a week after tax?", a: "£656.15 a week after tax, from £817.31 gross." },
+    ],
+    link: SCOTLAND,
+  },
+  54500: {
+    example:
+      "A £54,500 salary pays £9,232 in Income Tax and £3,100.60 in National Insurance, so you take home £42,167.40 a year. That's £3,513.95 a month or £810.91 a week.",
+    edge:
+      "£4,230 of your pay is above the £50,270 higher-rate threshold, and each pound above it is taxed at 42% (40% Income Tax plus 2% National Insurance). Pension contributions above that line cut your tax at 40%, so they are worth more than the same amount below it.",
+    faqs: [
+      { q: "How much is £54,500 a month after tax?", a: "£3,513.95 a month. Your gross pay is £4,541.67 a month, and £769.33 goes in Income Tax and £258.38 in National Insurance." },
+      { q: "Is £54,500 a good salary?", a: "It is above the UK median full-time salary of £40,911 (ONS, April 2026), and you pay the 40% rate on the part over £50,270." },
+    ],
+    link: SACRIFICE,
+  },
 };
 
 export const HOURLY_COPY: Record<number, PageCopy> = {
@@ -330,6 +374,30 @@ export const HOURLY_COPY: Record<number, PageCopy> = {
       { q: "How much is £27.50 an hour a week after tax?", a: "£801.15 a week after tax on 37.5 hours (£1,031.25 gross)." },
     ],
     link: SACRIFICE,
+  },
+  10.85: {
+    example:
+      "£10.85 an hour is the minimum wage for workers aged 18 to 20. On a 37.5-hour week that is £21,157.50 a year before tax, or £18,753 after tax and National Insurance, about £1,562.75 a month.",
+    edge:
+      "The rate depends on age, not the job. Workers aged 21 and over are entitled to the National Living Wage of £12.71 an hour, and workers aged 16 or 17 and apprentices get £8.00 an hour, so check which band applies before you rely on £10.85.",
+    faqs: [
+      { q: "How much is £10.85 an hour a year?", a: "£21,158 a year on a 37.5-hour week, or £22,568 on a 40-hour week, before tax." },
+      { q: "How much is £10.85 an hour a month after tax?", a: "£1,562.75 a month on 37.5 hours a week." },
+      { q: "How much is £10.85 an hour a week after tax?", a: "£360.63 a week after tax on 37.5 hours (£406.88 gross)." },
+    ],
+    link: { href: "/minimum-wage-calculator", label: "Minimum wage calculator" },
+  },
+  32: {
+    example:
+      "£32 an hour on a 37.5-hour week is £62,400 a year, or £46,749.40 after tax and National Insurance. That's £3,895.78 a month. On a 40-hour week it is £66,560 gross.",
+    edge:
+      "At £32 an hour you are above the £50,270 higher-rate threshold on a full-time week, so the part of your pay above that line is taxed at 42%. Working fewer hours brings the pay back under the threshold.",
+    faqs: [
+      { q: "How much is £32 an hour a year?", a: "£62,400 a year on a 37.5-hour week, or £66,560 on a 40-hour week, before tax." },
+      { q: "How much is £32 an hour a month after tax?", a: "£3,895.78 a month on 37.5 hours a week." },
+      { q: "How much is £32 an hour a week after tax?", a: "£899.03 a week after tax on 37.5 hours (£1,200.00 gross)." },
+    ],
+    link: HOURLY,
   },
 };
 

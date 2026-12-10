@@ -26,9 +26,9 @@ const all = (c: { example: string; edge: string; faqs: { q: string; a: string }[
 const sHas = (s: number, phrase: string) => assert.ok(all(SALARY_COPY[s]).includes(phrase), `£${s} copy should say "${phrase}"\n${all(SALARY_COPY[s])}`);
 const hHas = (r: number, phrase: string) => assert.ok(all(HOURLY_COPY[r]).includes(phrase), `£${r}/hr copy should say "${phrase}"\n${all(HOURLY_COPY[r])}`);
 
-test("page copy: 21 salary and 6 hourly pages, all real pages, 2–3 FAQs each, no banned phrases", () => {
-  assert.equal(Object.keys(SALARY_COPY).length, 21);
-  assert.equal(Object.keys(HOURLY_COPY).length, 6);
+test("page copy: 25 salary and 8 hourly pages, all real pages, 2–3 FAQs each, no banned phrases", () => {
+  assert.equal(Object.keys(SALARY_COPY).length, 25);
+  assert.equal(Object.keys(HOURLY_COPY).length, 8);
   for (const s of Object.keys(SALARY_COPY)) assert.ok(SALARY_PAGES.includes(Number(s)), s);
   for (const r of Object.keys(HOURLY_COPY)) assert.ok(HOURLY_RATES.includes(Number(r)), r);
   const banned = /fast-paced|is important|delve|navigat|landscape|position \d|ranks at|gets a click/i;

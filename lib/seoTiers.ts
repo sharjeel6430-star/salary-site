@@ -141,3 +141,7 @@ export const NOINDEX_TEMPLATED: ReadonlySet<string> = new Set([
   "/hourly/75-an-hour",
   "/hourly/8-an-hour",
 ]);
+
+// Take-home pages (/take-home/N-a-month): no Search Console impressions in the 3-month window, so all are noindex.
+import { MONTHLY_TARGETS, monthlyPath } from "./reverse.ts";
+export const NOINDEX_TAKE_HOME: ReadonlySet<string> = new Set(MONTHLY_TARGETS.map(monthlyPath));

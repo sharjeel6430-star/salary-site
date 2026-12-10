@@ -3,8 +3,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { lastModified, CHANGED_PATHS, BASELINE_DATE } from "../lib/lastModified.ts";
 
-test("sitemap dates: 238 changed pages, everything else on the baseline date", () => {
-  assert.equal(CHANGED_PATHS.length, 238); // v22 adds /child-benefit-calculator to the 2026-11-24 set; v23 adds the executor guide
+test("sitemap dates: 239 changed pages, everything else on the baseline date", () => {
+  assert.equal(CHANGED_PATHS.length, 239); // v22 adds /child-benefit-calculator to the 2026-11-24 set; v23 adds the executor guide; v24 adds the 6 copy pages dated 2026-12-10 (the 4 salary pages were already listed)
   assert.equal(lastModified("/guides").toISOString().slice(0, 10), "2026-11-25");
   assert.equal(lastModified("/guides/executor-six-month-budget").toISOString().slice(0, 10), "2026-11-25");
   assert.equal(lastModified("/national-insurance-calculator").toISOString().slice(0, 10), "2026-11-21");
@@ -16,4 +16,6 @@ test("sitemap dates: 238 changed pages, everything else on the baseline date", (
   assert.equal(lastModified("/hourly/12-50-an-hour").toISOString().slice(0, 10), "2026-11-19");
   assert.equal(lastModified("/hourly/11-an-hour").toISOString().slice(0, 10), BASELINE_DATE);
   assert.equal(lastModified("/mileage-calculator").toISOString().slice(0, 10), BASELINE_DATE);
+  assert.equal(lastModified("/salary/28500-after-tax").toISOString().slice(0, 10), "2026-12-10");
+  assert.equal(lastModified("/hourly/32-an-hour").toISOString().slice(0, 10), "2026-12-10");
 });

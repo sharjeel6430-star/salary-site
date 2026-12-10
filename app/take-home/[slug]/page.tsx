@@ -1,3 +1,4 @@
+import { NOINDEX_TAKE_HOME } from "@/lib/seoTiers";
 import type { Metadata } from "next";
 import { Byline } from "@/components/Byline";
 import Link from "next/link";
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     title: { absolute: title },
     description,
     alternates: { canonical: monthlyPath(m) },
+    robots: NOINDEX_TAKE_HOME.has(monthlyPath(m)) ? { index: false, follow: true } : undefined,
     openGraph: { title, description, url: monthlyPath(m), images: ["/og-image.png"] },
   };
 }
