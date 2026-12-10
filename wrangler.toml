@@ -1,0 +1,10 @@
+# Cloudflare Worker for the static export in ./out (build with `npm run build` first).
+# Requests for real files are served straight from the assets; the Worker only runs
+# when no file matches, and applies the old-URL 301 rules in worker/redirect-rules.js.
+name = "uksalarytools-redirects"
+main = "worker/index.mjs"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./out"
+binding = "ASSETS"
