@@ -1,3 +1,4 @@
+import { NOINDEX_TEMPLATED } from "@/lib/seoTiers";
 import type { Metadata } from "next";
 import { Byline } from "@/components/Byline";
 import Link from "next/link";
@@ -41,6 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     title: { absolute: title },
     description,
     alternates: { canonical: salaryPath(salary) },
+    robots: NOINDEX_TEMPLATED.has(salaryPath(salary)) ? { index: false, follow: true } : undefined,
     openGraph: { title, description, url: salaryPath(salary), images: ["/og-image.png"] },
   };
 }

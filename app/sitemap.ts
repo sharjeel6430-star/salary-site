@@ -7,6 +7,7 @@ import { HOURLY_RATES, hourlyPath } from "@/lib/hourly";
 import { NOINDEX_TOOLS, TOOLS } from "@/lib/tools";
 import { MONTHLY_TARGETS, monthlyPath } from "@/lib/reverse";
 import { lastModified } from "@/lib/lastModified";
+import { NOINDEX_TEMPLATED } from "@/lib/seoTiers";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const tools = TOOLS.filter((t) => !NOINDEX_TOOLS.includes(t.href)).map((t) => (t.href === "/" ? "" : t.href));
@@ -17,8 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...lists.map((p) => ({ url: `${SITE_URL}${p}`, lastModified: lastModified(p), priority: 0.6 })),
     ...NHS_BANDS.map((b) => ({ url: `${SITE_URL}/nhs-pay-bands/${b.slug}`, lastModified: lastModified(`/nhs-pay-bands/${b.slug}`), priority: 0.8 })),
     ...GUIDES.map((g) => ({ url: `${SITE_URL}/guides/${g.slug}`, lastModified: lastModified(`/guides/${g.slug}`), priority: 0.6 })),
-    ...SALARY_PAGES.map((s) => ({ url: `${SITE_URL}${salaryPath(s)}`, lastModified: lastModified(salaryPath(s)), priority: 0.8 })),
+    ...SALARY_PAGES.filter((s) => !NOINDEX_TEMPLATED.has(salaryPath(s))).map((s) => ({ url: `${SITE_URL}${salaryPath(s)}`, lastModified: lastModified(salaryPath(s)), priority: 0.8 })),
     ...MONTHLY_TARGETS.map((m) => ({ url: `${SITE_URL}${monthlyPath(m)}`, lastModified: lastModified(monthlyPath(m)), priority: 0.7 })),
-    ...HOURLY_RATES.map((r) => ({ url: `${SITE_URL}${hourlyPath(r)}`, lastModified: lastModified(hourlyPath(r)), priority: 0.5 })),
+    ...HOURLY_RATES.filter((r) => !NOINDEX_TEMPLATED.has(hourlyPath(r))).map((r) => ({ url: `${SITE_URL}${hourlyPath(r)}`, lastModified: lastModified(hourlyPath(r)), priority: 0.5 })),
   ];
 }

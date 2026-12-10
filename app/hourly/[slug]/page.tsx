@@ -1,3 +1,4 @@
+import { NOINDEX_TEMPLATED } from "@/lib/seoTiers";
 import type { Metadata } from "next";
 import { Byline } from "@/components/Byline";
 import Link from "next/link";
@@ -41,6 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       meta?.description ??
       `${gbp(rate)} an hour is ${gbp(annual, 0)} a year on a 37.5-hour week, or ${gbp(r.takeHome / 12)} a month after tax and National Insurance in ${TAX_YEAR.label}.`,
     alternates: { canonical: hourlyPath(rate) },
+    robots: NOINDEX_TEMPLATED.has(hourlyPath(rate)) ? { index: false, follow: true } : undefined,
   };
 }
 
