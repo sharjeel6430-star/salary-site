@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { gbp } from "@/lib/tax";
 import type { SalaryContext } from "@/lib/salaryContext";
 
@@ -9,6 +10,10 @@ export function SalaryContextSection({ ctx, subject }: { ctx: SalaryContext; sub
       {ctx.paragraphs.map((t) => (
         <p key={t.slice(0, 40)}>{t}</p>
       ))}
+      <p className="muted">
+        See every band and rate in <Link href="/guides/uk-tax-bands-2026-27">UK tax brackets 2026/27</Link>, or check the code
+        on your payslip with <Link href="/guides/tax-code-1257l">tax code 1257L explained</Link>.
+      </p>
       <h3>What a pay rise on {subject} is worth after tax</h3>
       <table>
         <thead>
