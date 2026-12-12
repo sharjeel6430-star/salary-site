@@ -38,12 +38,18 @@ export const TOOLS: { href: string; t: string; d: string; group: "Employees" | "
 
 // Off-topic tools kept online but hidden from search engines (v17, 19 Nov 2026): noindex on the page, left out of the
 // sitemap, the homepage and site search (the search-index script skips noindex pages). They stay in /calculators.
-// Mileage and fuel cost stay indexed (work travel).
+// v24 (12 Dec 2026): the six calculators outside the UK-pay theme are noindex too, so the whole indexed site is about UK pay.
 export const NOINDEX_TOOLS = [
   "/bmi-calculator",
   "/tdee-calculator",
   "/steps-to-miles-calculator",
   "/as-the-crow-flies-distance-calculator",
   "/university-grade-calculator",
+  "/mortgage-calculator",
+  "/stamp-duty-calculator",
+  "/fuel-cost-calculator",
+  "/capital-gains-tax-calculator",
+  "/corporation-tax-calculator",
+  "/mileage-calculator",
 ];
 export const NOINDEX = { index: false, follow: true } as const;

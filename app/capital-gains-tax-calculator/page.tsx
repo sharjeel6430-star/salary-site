@@ -7,11 +7,13 @@ import { capitalGainsTax, CGT_YEAR } from "@/lib/capitalGains";
 import { gbp } from "@/lib/tax";
 import { SITE_URL } from "@/lib/site";
 import { shortTitle } from "@/lib/titleOverrides";
+import { NOINDEX } from "@/lib/tools";
 
 const PATH = "/capital-gains-tax-calculator";
 
 export const metadata: Metadata = {
   title: shortTitle("/capital-gains-tax-calculator"),
+  robots: NOINDEX,
   description:
     "Capital Gains Tax calculator 2026/27: tax on selling shares, property, crypto or business assets, with the £3,000 allowance, 18% and 24% rates and losses.",
   alternates: { canonical: PATH },

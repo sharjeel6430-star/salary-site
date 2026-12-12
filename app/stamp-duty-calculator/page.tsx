@@ -7,11 +7,13 @@ import { propertyTax } from "@/lib/stampDuty";
 import { gbp } from "@/lib/tax";
 import { SITE_URL } from "@/lib/site";
 import { shortTitle } from "@/lib/titleOverrides";
+import { NOINDEX } from "@/lib/tools";
 
 const PATH = "/stamp-duty-calculator";
 
 export const metadata: Metadata = {
   title: shortTitle("/stamp-duty-calculator"),
+  robots: NOINDEX,
   description:
     "Stamp duty calculator 2026: how much you pay in England, Northern Ireland, Scotland (LBTT) or Wales (LTT), for first-time buyers, home movers and second homes.",
   alternates: { canonical: PATH },

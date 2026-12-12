@@ -7,9 +7,11 @@ import { monthlyRepayment, repaymentPlan } from "@/lib/mortgage";
 import { calculate, gbp, pct } from "@/lib/tax";
 import { SITE_NAME, SITE_URL, salaryPath } from "@/lib/site";
 import { shortTitle } from "@/lib/titleOverrides";
+import { NOINDEX } from "@/lib/tools";
 
 export const metadata: Metadata = {
   title: shortTitle("/mortgage-calculator"),
+  robots: NOINDEX,
   description:
     "UK mortgage calculator: monthly repayments, total interest and loan to value, or how much you can borrow on your salary at 4 to 5.5 times income.",
   alternates: { canonical: "/mortgage-calculator" },

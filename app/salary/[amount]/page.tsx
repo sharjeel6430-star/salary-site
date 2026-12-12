@@ -10,6 +10,7 @@ import { calculate, gbp, pct, TAX_YEAR } from "@/lib/tax";
 import { getSalaryInsight } from "@/lib/salaryInsights";
 import { salaryMeta } from "@/lib/metaOverrides";
 import { getSalaryCopy } from "@/lib/pageCopy";
+import { autoSalaryCopy } from "@/lib/pageCopyAuto";
 import { PageCopySection } from "@/components/PageCopySection";
 import { MEDIAN_FULL_TIME } from "@/lib/site";
 
@@ -186,7 +187,7 @@ export default async function SalaryPage({ params }: { params: Promise<Params> }
         </p>
       </div>
 
-      {copy && <PageCopySection copy={copy} subject={s} />}
+      {copy ? <PageCopySection copy={copy} subject={s} /> : <PageCopySection copy={autoSalaryCopy(salary)} subject={s} auto />}
 
       <div className="prose">
         <h2>

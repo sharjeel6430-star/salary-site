@@ -7,9 +7,11 @@ import { fuelCost, mpgToL100km } from "@/lib/fuel";
 import { gbp } from "@/lib/tax";
 import { SITE_URL } from "@/lib/site";
 import { shortTitle } from "@/lib/titleOverrides";
+import { NOINDEX } from "@/lib/tools";
 
 export const metadata: Metadata = {
   title: shortTitle("/fuel-cost-calculator"),
+  robots: NOINDEX,
   description:
     "Enter distance, MPG and pump price to see what a journey costs in fuel. Works for petrol, diesel and electric cars, with cost per mile and commute totals.",
   alternates: { canonical: "/fuel-cost-calculator" },

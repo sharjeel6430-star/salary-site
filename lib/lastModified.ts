@@ -58,6 +58,9 @@ const CHANGED_2026_11_24 = [
 const CHANGED_2026_11_25 = ["/guides", "/guides/executor-six-month-budget"];
 
 // v24 (10 Dec 2026): page copy added for 4 salary pages (28500, 40500, 42500, 54500) and 2 hourly pages (10.85, 32).
+// v25 (12 Dec 2026): worked example and watch-out text on every salary page (lib/pageCopyAuto.ts); six off-topic tools set to noindex.
+const CHANGED_2026_12_12 = SALARY_PAGES.map((n) => salaryPath(n));
+
 const CHANGED_2026_12_10 = [
   "/salary/28500-after-tax", "/salary/40500-after-tax", "/salary/42500-after-tax", "/salary/54500-after-tax", hourlyPath(10.85), hourlyPath(32),
   // v24 also: rewritten titles and descriptions for the Tier 1 and Tier 2 pages (lib/metaOverrides.ts TIER_*).
@@ -72,6 +75,7 @@ const DATES: Record<string, string> = {
   ...Object.fromEntries(CHANGED_2026_11_24.map((p) => [p, "2026-11-24"])),
   ...Object.fromEntries(CHANGED_2026_11_25.map((p) => [p, "2026-11-25"])),
   ...Object.fromEntries(CHANGED_2026_12_10.map((p) => [p, "2026-12-10"])),
+  ...Object.fromEntries(CHANGED_2026_12_12.map((p) => [p, "2026-12-12"])),
 };
 
 export function lastModified(path: string): Date {

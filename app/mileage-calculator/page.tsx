@@ -7,9 +7,11 @@ import { approvedAmount, mileageClaim } from "@/lib/mileage";
 import { gbp } from "@/lib/tax";
 import { SITE_URL } from "@/lib/site";
 import { shortTitle } from "@/lib/titleOverrides";
+import { NOINDEX } from "@/lib/tools";
 
 export const metadata: Metadata = {
   title: shortTitle("/mileage-calculator"),
+  robots: NOINDEX,
   description:
     "Work out your business mileage claim at the 2026/27 HMRC rates: 55p for the first 10,000 miles, 25p after. See what you can claim back in tax relief.",
   alternates: { canonical: "/mileage-calculator" },

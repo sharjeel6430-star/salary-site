@@ -7,7 +7,7 @@
     "build": "next build",
     "postbuild": "node scripts/build-search-index.mjs && node scripts/build-htaccess.mjs",
     "start": "next start",
-    "test": "node --experimental-strip-types --test tests/tax.test.ts tests/extra.test.ts tests/new.test.ts tests/years.test.ts tests/doctors.test.ts tests/costOfLiving.test.ts tests/search.test.ts tests/ev.test.ts tests/tools2.test.ts tests/tools3.test.ts tests/everyday.test.ts tests/salaryInsights.test.ts tests/metaOverrides.test.ts tests/hourlyInsights.test.ts tests/guides.test.ts tests/titles.test.ts tests/takeHomeData.test.ts tests/noindex.test.ts tests/lastModified.test.ts tests/thresholdFreeze.test.ts tests/nationalInsurance.test.ts tests/selfEmployed.test.ts tests/companyCar.test.ts tests/capitalGains.test.ts tests/stampDuty.test.ts tests/pageCopy.test.ts"
+    "test": "node --experimental-strip-types --test tests/tax.test.ts tests/extra.test.ts tests/new.test.ts tests/years.test.ts tests/doctors.test.ts tests/costOfLiving.test.ts tests/search.test.ts tests/ev.test.ts tests/tools2.test.ts tests/tools3.test.ts tests/everyday.test.ts tests/salaryInsights.test.ts tests/metaOverrides.test.ts tests/hourlyInsights.test.ts tests/guides.test.ts tests/titles.test.ts tests/takeHomeData.test.ts tests/noindex.test.ts tests/lastModified.test.ts tests/thresholdFreeze.test.ts tests/nationalInsurance.test.ts tests/selfEmployed.test.ts tests/companyCar.test.ts tests/capitalGains.test.ts tests/stampDuty.test.ts tests/pageCopy.test.ts tests/pageCopyAuto.test.ts"
   },
   "dependencies": {
     "marked": "^15.0.12",

@@ -6,9 +6,11 @@ import { JsonLd, Faqs, faqSchema } from "@/components/JsonLd";
 import { corporationTax, CORPORATION_TAX } from "@/lib/business";
 import { gbp, pct } from "@/lib/tax";
 import { shortTitle } from "@/lib/titleOverrides";
+import { NOINDEX } from "@/lib/tools";
 
 export const metadata: Metadata = {
   title: shortTitle("/corporation-tax-calculator"),
+  robots: NOINDEX,
   description:
     "UK Corporation Tax calculator from 1 April 2026: 19% small profits rate, 25% main rate and marginal relief, with associated companies and short periods.",
   alternates: { canonical: "/corporation-tax-calculator" },
