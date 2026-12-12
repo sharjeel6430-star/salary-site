@@ -24,7 +24,7 @@ const TITLE = "Salary Needed to Live in UK Cities 2026/27: London vs 9 Cities";
 export const metadata: Metadata = {
   title: shortTitle("/salary-needed-to-live-uk-cities"),
   description:
-    "How much you need to earn to live alone in London, Manchester, Birmingham, Edinburgh, Cardiff and 5 more UK cities in 2026/27. Rent, bills and pay compared.",
+    "How much you need to earn to live alone in London, Manchester, Birmingham, Edinburgh and 6 more UK cities in 2026/27, with rent, bills and pay.",
   alternates: { canonical: PATH },
   openGraph: {
     title: "What salary do you need to live in UK cities? (2026/27)",

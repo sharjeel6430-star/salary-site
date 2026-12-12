@@ -1,4 +1,4 @@
-// Take-home pay for every £1,000 from £15,000 to £150,000 in the current tax year, from calculate().
+// Take-home pay for every £1,000 from £15k to £150k in the current tax year, from calculate().
 // Used by /data/uk-take-home-pay-2026-27 (page) and its CSV download, so the two always match the calculators.
 import { calculate } from "./tax.ts";
 

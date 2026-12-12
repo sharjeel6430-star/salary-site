@@ -17,6 +17,8 @@ const GROUPS: { heading: string; items: { href: string; title: string; text: str
     heading: "Tax and National Insurance",
     items: [
       { href: `/guides/uk-tax-bands-2026-27`, title: guide("uk-tax-bands-2026-27").title, text: "Income Tax bands for England, Wales, NI and Scotland, the Personal Allowance and the £100,000 trap." },
+      { href: `/guides/tax-code-1257l`, title: guide("tax-code-1257l").title, text: "What the number and the L mean, emergency codes W1, M1 and X, and how to fix a wrong code." },
+      { href: `/guides/tax-year-dates`, title: guide("tax-year-dates").title, text: "When the UK tax year starts and ends, and every key deadline for 2026/27." },
       { href: `/guides/national-insurance-explained`, title: guide("national-insurance-explained").title, text: "Employee and employer rates, why bonuses cost more NI, and what NI pays for." },
     ],
   },

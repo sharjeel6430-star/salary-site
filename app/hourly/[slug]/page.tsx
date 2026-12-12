@@ -14,6 +14,8 @@ import { getHourlyInsight } from "@/lib/hourlyInsights";
 import { minimumWageAnswer, payRiseAnswer } from "@/lib/hourlyFaqs";
 import { getHourlyCopy } from "@/lib/pageCopy";
 import { PageCopySection } from "@/components/PageCopySection";
+import { salaryContext } from "@/lib/salaryContext";
+import { SalaryContextSection } from "@/components/SalaryContextSection";
 
 type Params = { slug: string };
 export const dynamicParams = false;
@@ -138,6 +140,8 @@ export default async function HourlyRatePage({ params }: { params: Promise<Param
             })}
           </tbody>
         </table>
+        <SalaryContextSection ctx={salaryContext(Math.round(annual))} subject={`${gbp(rate)} an hour (${gbp(annual, 0)} a year)`} />
+
         {insight && (
           <section className="salary-insight">
             <h2>{insight.heading}</h2>

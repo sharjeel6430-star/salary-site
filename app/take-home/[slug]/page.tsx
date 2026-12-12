@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!m) return {};
   const gross = grossForTakeHome(m * 12);
   const title = `What Salary Is ${gbp(m, 0)} a Month After Tax? (UK ${TAX_YEAR.label})`;
-  const description = `To take home ${gbp(m, 0)} a month in the UK you need a gross salary of about ${gbp(gross, 0)} a year in ${TAX_YEAR.label}. See the figures for Scotland, student loans and pension.`;
+  const description = `To take home ${gbp(m, 0)} a month in the UK you need a gross salary of about ${gbp(gross, 0)} a year in ${TAX_YEAR.label}. See Scotland, student loan and pension figures.`;
   return {
     title: { absolute: title },
     description,

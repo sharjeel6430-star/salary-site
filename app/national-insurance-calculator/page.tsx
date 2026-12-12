@@ -13,7 +13,7 @@ const PATH = "/national-insurance-calculator";
 export const metadata: Metadata = {
   title: shortTitle("/national-insurance-calculator"),
   description:
-    "National Insurance calculator 2026/27: what comes out of your pay and what your employer pays, weekly, monthly or yearly, by NI category, with bonus months.",
+    "National Insurance calculator 2026/27: what comes out of your pay and what your employer pays, weekly, monthly or yearly, by NI category and bonus months.",
   alternates: { canonical: PATH },
 };
 

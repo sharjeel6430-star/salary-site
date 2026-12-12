@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   title: shortTitle("/stamp-duty-calculator"),
   robots: NOINDEX,
   description:
-    "Stamp duty calculator 2026: how much you pay in England, Northern Ireland, Scotland (LBTT) or Wales (LTT), for first-time buyers, home movers and second homes.",
+    "Stamp duty calculator 2026: how much you pay in England, Northern Ireland, Scotland (LBTT) or Wales (LTT), for first-time buyers, movers and second homes.",
   alternates: { canonical: PATH },
 };
 

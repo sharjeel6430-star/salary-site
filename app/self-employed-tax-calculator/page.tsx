@@ -13,7 +13,7 @@ const PATH = "/self-employed-tax-calculator";
 export const metadata: Metadata = {
   title: shortTitle("/self-employed-tax-calculator"),
   description:
-    "Self-employed tax calculator 2026/27: enter your income and expenses to see Income Tax, Class 4 National Insurance, take-home profit and payments on account.",
+    "Self-employed tax calculator 2026/27: enter income and expenses to see Income Tax, Class 4 National Insurance, take-home profit and payments on account",
   alternates: { canonical: PATH },
 };
 

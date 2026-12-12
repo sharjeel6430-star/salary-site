@@ -5,7 +5,7 @@ import { SALARY_INSIGHTS } from "./salaryInsights.ts";
 import { HOURLY_INSIGHTS } from "./hourlyInsights.ts";
 import { salaryPath, SALARY_PAGES } from "./site.ts";
 import { HOURLY_COPY } from "./pageCopy.ts";
-import { hourlyPath } from "./hourly.ts";
+import { hourlyPath, HOURLY_RATES } from "./hourly.ts";
 import { TIER_SALARY_PAGES, TIER_HOURLY_PAGES } from "./metaOverrides.ts";
 
 export const BASELINE_DATE = "2026-11-14"; // v12, the last release that touched every calculator
@@ -59,7 +59,13 @@ const CHANGED_2026_11_25 = ["/guides", "/guides/executor-six-month-budget"];
 
 // v24 (10 Dec 2026): page copy added for 4 salary pages (28500, 40500, 42500, 54500) and 2 hourly pages (10.85, 32).
 // v25 (12 Dec 2026): worked example and watch-out text on every salary page (lib/pageCopyAuto.ts); six off-topic tools set to noindex.
-const CHANGED_2026_12_12 = SALARY_PAGES.map((n) => salaryPath(n));
+// v28 (12 Dec 2026): merge of v27 with the v24 SEO pass: tax code and tax year guides, NHS pay bands hub rebuilt,
+// tax-position section on every hourly page (salary pages keep the v25 worked example).
+const CHANGED_2026_12_12 = [
+  "/guides", "/guides/tax-code-1257l", "/guides/tax-year-dates", "/nhs-pay-bands",
+  ...SALARY_PAGES.map((n) => salaryPath(n)),
+  ...HOURLY_RATES.map((r) => hourlyPath(r)),
+];
 
 const CHANGED_2026_12_10 = [
   "/salary/28500-after-tax", "/salary/40500-after-tax", "/salary/42500-after-tax", "/salary/54500-after-tax", hourlyPath(10.85), hourlyPath(32),

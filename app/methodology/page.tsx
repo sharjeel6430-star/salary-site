@@ -9,7 +9,7 @@ import { shortTitle } from "@/lib/titleOverrides";
 
 export const metadata: Metadata = {
   title: shortTitle("/methodology"),
-  description: `How ${SITE_NAME} works out Income Tax, National Insurance, student loans and pensions for ${TAX_YEAR.label}, where every rate comes from, and how we correct mistakes.`,
+  description: `How ${SITE_NAME} works out Income Tax, National Insurance, student loans and pensions for ${TAX_YEAR.label}, where every rate comes from, and how we fix mistakes.`,
   alternates: { canonical: "/methodology" },
 };
 
