@@ -9,7 +9,7 @@ import { shortTitle } from "@/lib/titleOverrides";
 
 export const metadata: Metadata = {
   title: shortTitle("/nhs-take-home-pay-calculator"),
-  description: `NHS take home pay calculator for ${TAX_YEAR.label}. Pick your Agenda for Change band and pay point to see monthly pay after tax, NI and NHS pension.`,
+  description: `NHS pay calculator ${TAX_YEAR.label}: pick your Agenda for Change band and pay point to see monthly pay after tax, NI and NHS pension, for England or Scotland.`,
   alternates: { canonical: "/nhs-take-home-pay-calculator" },
 };
 
@@ -36,11 +36,11 @@ export default function NhsPage() {
   return (
     <>
       <JsonLd data={faqSchema(faqs)} />
-      <h1>NHS Take Home Pay Calculator {TAX_YEAR.label}</h1>
+      <h1>NHS Pay Calculator {TAX_YEAR.label}: Take Home Pay by Band</h1>
       <Byline />
       <p className="lead">
-        Choose your Agenda for Change band and pay point to see your NHS salary after tax, National Insurance and pension
-        contributions. Doctors are not on Agenda for Change: use the{" "}
+        This NHS pay calculator shows your take home pay for {TAX_YEAR.label}. Choose your Agenda for Change band and pay point
+        to see your NHS salary after tax, National Insurance and pension contributions. Doctors are not on Agenda for Change: use the{" "}
         <Link href="/doctor-take-home-pay-calculator">doctor take home pay calculator</Link>.
       </p>
       <NhsCalculator />
@@ -80,6 +80,11 @@ export default function NhsPage() {
         <p className="muted">Source: NHS Employers, NHS Pension Scheme member contributions from 1 April 2026.</p>
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
+        <p>
+          This NHS pay calculator uses the {TAX_YEAR.label} Agenda for Change pay scales for England and the NHS Pension
+          contribution tiers from 1 April 2026. For each band&apos;s pay progression and how it compares with the next band, see
+          the <Link href="/nhs-pay-bands">NHS pay bands</Link> pages.
+        </p>
       </div>
     </>
   );

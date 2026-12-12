@@ -20,6 +20,8 @@ const GROUPS: { heading: string; items: { href: string; title: string; text: str
       { href: `/guides/uk-tax-bands-2026-27`, title: guide("uk-tax-bands-2026-27").title, text: "Income Tax bands for England, Wales, NI and Scotland, the Personal Allowance and the £100,000 trap." },
       { href: `/guides/tax-code-1257l`, title: guide("tax-code-1257l").title, text: "What the number and the L mean, emergency codes W1, M1 and X, and how to fix a wrong code." },
       { href: `/guides/tax-year-dates`, title: guide("tax-year-dates").title, text: "When the UK tax year starts and ends, and every key deadline for 2026/27." },
+      { href: `/guides/paye`, title: guide("paye").title, text: "How Income Tax and National Insurance come out of your pay on each payday." },
+      { href: `/guides/p45`, title: guide("p45").title, text: "What your P45 shows, what to do with it, and what happens if you lose it." },
       { href: `/guides/bonus-tax`, title: "Bonus Tax UK 2026/27: How Much of Your Bonus You Keep", text: "How a bonus is taxed through PAYE, and how much of it you keep at each salary." },
       { href: `/guides/national-insurance-explained`, title: guide("national-insurance-explained").title, text: "Employee and employer rates, why bonuses cost more NI, and what NI pays for." },
     ],
@@ -33,7 +35,11 @@ const GROUPS: { heading: string; items: { href: string; title: string; text: str
   },
   {
     heading: "Job salary guides",
-    items: LEGACY_JOB_GUIDES.map((j) => ({ href: `/salary-guides/${j.slug}`, title: j.title, text: "Typical pay, take-home pay after tax, and how pay rises with experience." })),
+    items: [
+      { href: "/teacher-pay-scales", title: "Teacher Pay Scales 2026/27: England Salary & Take Home", text: "M1 to U3 in all four pay areas, with monthly take-home pay." },
+      { href: "/average-salary-london", title: "Average Salary in London 2026: Pay and Take Home", text: "The London median salary, what it leaves after tax, and how it compares." },
+      ...LEGACY_JOB_GUIDES.map((j) => ({ href: `/salary-guides/${j.slug}`, title: j.title, text: "Typical pay, take-home pay after tax, and how pay rises with experience." })),
+    ],
   },
   {
     heading: "Cost of living",

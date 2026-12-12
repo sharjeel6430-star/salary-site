@@ -7,6 +7,7 @@ import { salaryPath, SALARY_PAGES } from "./site.ts";
 import { HOURLY_COPY } from "./pageCopy.ts";
 import { hourlyPath, HOURLY_RATES } from "./hourly.ts";
 import { TIER_SALARY_PAGES, TIER_HOURLY_PAGES } from "./metaOverrides.ts";
+import { NHS_BANDS } from "./nhs.ts";
 
 export const BASELINE_DATE = "2026-11-14"; // v12, the last release that touched every calculator
 
@@ -63,6 +64,9 @@ const CHANGED_2026_11_25 = ["/guides", "/guides/executor-six-month-budget"];
 // tax-position section on every hourly page (salary pages keep the v25 worked example).
 const CHANGED_2026_12_12 = [
   "/guides", "/guides/tax-code-1257l", "/guides/tax-year-dates", "/nhs-pay-bands",
+  // v29: P45 and PAYE guides, teacher pay scales, average salary in London, NHS band pages and calculator.
+  "/guides/p45", "/guides/paye", "/teacher-pay-scales", "/average-salary-london", "/nhs-take-home-pay-calculator",
+  ...NHS_BANDS.map((b) => `/nhs-pay-bands/${b.slug}`),
   ...SALARY_PAGES.map((n) => salaryPath(n)),
   ...HOURLY_RATES.map((r) => hourlyPath(r)),
 ];

@@ -13,7 +13,7 @@ import { LEGACY_PAGES } from "@/lib/legacy";
 export default function sitemap(): MetadataRoute.Sitemap {
   // The bonus tax calculator is a restored legacy page: listed once, below, with its own date.
   const tools = TOOLS.filter((t) => !NOINDEX_TOOLS.includes(t.href) && !LEGACY_PAGES.some((l) => l.path === t.href)).map((t) => (t.href === "/" ? "" : t.href));
-  const lists = ["/salary", "/hourly", "/take-home", "/nhs-pay-bands", "/guides", "/calculators", "/about", "/methodology", "/author/sharjeel", "/data/uk-take-home-pay-2026-27", "/research/income-tax-threshold-freeze-2026", "/contact", "/privacy", "/terms"];
+  const lists = ["/teacher-pay-scales", "/average-salary-london", "/salary", "/hourly", "/take-home", "/nhs-pay-bands", "/guides", "/calculators", "/about", "/methodology", "/author/sharjeel", "/data/uk-take-home-pay-2026-27", "/research/income-tax-threshold-freeze-2026", "/contact", "/privacy", "/terms"];
   return [
     ...tools.map((p) => ({ url: `${SITE_URL}${p}`, lastModified: lastModified(p || "/"), priority: p === "" ? 1 : 0.9 })),
     { url: `${SITE_URL}/salary-needed-to-live-uk-cities`, lastModified: lastModified("/salary-needed-to-live-uk-cities"), priority: 0.8 },

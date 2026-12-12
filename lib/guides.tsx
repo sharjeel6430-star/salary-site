@@ -153,6 +153,24 @@ export const GUIDES: Guide[] = [
     markdown: "tax-year-dates.md",
   },
   {
+    slug: "p45",
+    title: "P45 Explained: What It Is and When You Get One (2026)",
+    h1: "P45 Explained: What It Is and When You Get One",
+    description:
+      "P45 explained: what your P45 shows, when your employer must give it, what to do with it in a new job, and what happens if you lose it or never get one.",
+    lead: "A P45 is the form you get when you leave a job. It carries your tax code and your pay and tax so far this tax year to your next employer.",
+    markdown: "p45.md",
+  },
+  {
+    slug: "paye",
+    title: "PAYE Explained 2026/27: How Pay As You Earn Works",
+    h1: "PAYE Explained 2026/27: How Pay As You Earn Works",
+    description:
+      "PAYE explained for 2026/27: how Pay As You Earn takes Income Tax and National Insurance from your pay, how tax codes work, and how to check it is right.",
+    lead: "PAYE (Pay As You Earn) is how Income Tax and National Insurance come out of your wages before you're paid. This guide shows how it works on each payday in 2026/27.",
+    markdown: "paye.md",
+  },
+  {
     slug: "executor-six-month-budget",
     title: "The Real Cost of Being an Executor: A Six-Month Budget",
     description:

@@ -90,7 +90,7 @@ test("guides: salary sacrifice examples", () => {
 
 test("guides: every FAQ in the markdown reaches the FAQ schema", async () => {
   const { guideFaqs } = await import("../lib/markdown.ts");
-  for (const [f, n] of [["national-insurance-explained.md", 4], ["salary-sacrifice-pension.md", 3], ["student-loan-repayments.md", 3], ["uk-tax-bands-additions.md", 2]] as const) {
+  for (const [f, n] of [["national-insurance-explained.md", 4], ["salary-sacrifice-pension.md", 3], ["student-loan-repayments.md", 3], ["uk-tax-bands-additions.md", 2], ["tax-code-1257l.md", 5], ["tax-year-dates.md", 5], ["p45.md", 5], ["paye.md", 5]] as const) {
     const faqs = guideFaqs(md(f));
     assert.equal(faqs.length, n, f);
     for (const q of faqs) assert.ok(q.q.endsWith("?") && q.a.length > 20 && !q.a.includes("**"), `${f}: ${q.q}`);

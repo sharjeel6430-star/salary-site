@@ -42,3 +42,19 @@ export function nhsPensionRate(pensionablePay: number): number {
 }
 
 export const getBand = (slug: string) => NHS_BANDS.find((b) => b.slug === slug);
+
+// Years until eligible for pay progression between step points, 2026/27 — source: NHS Employers "Pay scales for 2026/27".
+// One number per gap between points (entry → intermediate → top). Band 2 is a single spot rate.
+export const PROGRESSION_YEARS: Record<string, number[]> = {
+  "band-2": [],
+  "band-3": [2],
+  "band-4": [3],
+  "band-5": [2, 2],
+  "band-6": [2, 3],
+  "band-7": [2, 3],
+  "band-8a": [2, 3],
+  "band-8b": [2, 3],
+  "band-8c": [2, 3],
+  "band-8d": [2, 3],
+  "band-9": [2, 3],
+};

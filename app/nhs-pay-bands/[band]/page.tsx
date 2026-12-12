@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import NhsCalculator from "@/components/NhsCalculator";
 import { JsonLd, Faqs, faqSchema, breadcrumbSchema } from "@/components/JsonLd";
-import { NHS_BANDS, getBand } from "@/lib/nhs";
+import { NHS_BANDS, getBand, PROGRESSION_YEARS } from "@/lib/nhs";
 import { nhsTakeHome } from "@/lib/nhsTakeHome";
 import { gbp } from "@/lib/tax";
 import { SITE_URL } from "@/lib/site";
@@ -66,6 +66,25 @@ export default async function BandPage({ params }: { params: Promise<Params> }) 
     },
   ];
   const parttime = [30, 22.5];
+
+  // v29: pay progression (NHS Employers step years) and a comparison with the next band up.
+  const years = PROGRESSION_YEARS[b.slug] ?? [];
+  const toTop = years.reduce((a, y) => a + y, 0);
+  const top = rows[rows.length - 1];
+  const next = idx < NHS_BANDS.length - 1 ? NHS_BANDS[idx + 1] : null;
+  const nextEntry = next ? nhsTakeHome(next.points[0].salary) : null;
+  if (years.length > 0) {
+    faqs.push({
+      q: `How long does it take to reach the top of ${b.name}?`,
+      a: `About ${toTop} years. You can move up a pay point after ${years.join(" and then ")} years, as long as you meet the expected standards at each pay step review. That takes you from ${gbp(entry.p.salary, 0)} to ${gbp(top.p.salary, 0)}.`,
+    });
+  }
+  if (next && nextEntry) {
+    faqs.push({
+      q: `How much more is ${next.name} than ${b.name}?`,
+      a: `${next.name} starts at ${gbp(next.points[0].salary, 0)}, which is ${gbp(next.points[0].salary - top.p.salary, 0)} more than the top of ${b.name} (${gbp(top.p.salary, 0)}). After tax, NI and NHS pension that is about ${gbp((nextEntry.takeHome - top.r.takeHome) / 12)} a month more.`,
+    });
+  }
 
   return (
     <>
@@ -139,6 +158,53 @@ export default async function BandPage({ params }: { params: Promise<Params> }) 
           </table>
         </div>
         <p className="muted">Before tax, based on a 37.5-hour week.</p>
+        {years.length > 0 && (
+          <>
+            <h2>How pay progression works in NHS {b.name}</h2>
+            <p>
+              You start {b.name} on {gbp(entry.p.salary, 0)}.{" "}
+              {years.length === 2
+                ? `After ${years[0]} years you become eligible for the intermediate point (${gbp(rows[1].p.salary, 0)}), and after ${years[1]} more years for the top point (${gbp(top.p.salary, 0)}).`
+                : `After ${years[0]} years you become eligible for the top point (${gbp(top.p.salary, 0)}).`}{" "}
+              Each step depends on meeting the expected standards at your pay step review. Over those {toTop} years your
+              monthly take-home rises from about {gbp(entry.r.takeHome / 12)} to {gbp(top.r.takeHome / 12)}.
+            </p>
+          </>
+        )}
+        {next && nextEntry && (
+          <>
+            <h2>
+              NHS {b.name} vs {next.name}
+            </h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Pay point</th>
+                  <th>Annual salary</th>
+                  <th>Monthly take-home</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Top of {b.name}</td>
+                  <td>{gbp(top.p.salary, 0)}</td>
+                  <td>{gbp(top.r.takeHome / 12)}</td>
+                </tr>
+                <tr>
+                  <td>Entry to {next.name}</td>
+                  <td>{gbp(next.points[0].salary, 0)}</td>
+                  <td>{gbp(nextEntry.takeHome / 12)}</td>
+                </tr>
+              </tbody>
+            </table>
+            <p>
+              Moving up to <Link href={`/nhs-pay-bands/${next.slug}`}>NHS {next.name}</Link> adds{" "}
+              {gbp(next.points[0].salary - top.p.salary, 0)} a year before tax, or about{" "}
+              {gbp((nextEntry.takeHome - top.r.takeHome) / 12)} a month after tax, NI and pension. Typical {next.name} roles
+              include {next.roles.toLowerCase()}.
+            </p>
+          </>
+        )}
         <h2>Part-time NHS {b.name} pay</h2>
         <div className="table-scroll">
           <table>

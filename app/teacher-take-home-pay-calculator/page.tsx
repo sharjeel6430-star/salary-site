@@ -78,6 +78,10 @@ export default function TeacherPage() {
           </table>
         </div>
         <p className="muted">From 1 September 2026, after the 3.5% award. M = main pay range, U = upper pay range.</p>
+        <p>
+          For every pay area side by side, with take-home pay on each point, see{" "}
+          <Link href="/teacher-pay-scales">teacher pay scales 2026/27</Link>.
+        </p>
         <h2>Monthly take-home on each point (outside London)</h2>
         <table>
           <thead>

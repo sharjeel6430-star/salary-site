@@ -293,6 +293,14 @@ export default function SalaryNeededPage() {
           </pre>
         </div>
 
+        <p>
+
+          How does pay compare? See the <Link href="/average-salary-london">average salary in London</Link> and what it
+
+          leaves after tax.
+
+        </p>
+
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
       </div>

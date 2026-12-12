@@ -6,8 +6,8 @@ import { SHORT_TITLES } from "../lib/titleOverrides.ts";
 
 const file = (p: string) => new URL(`../${p}`, import.meta.url);
 
-test("short titles: 47 pages, each 60 characters or less", () => {
-  assert.equal(Object.keys(SHORT_TITLES).length, 47);
+test("short titles: 51 pages, each 60 characters or less", () => {
+  assert.equal(Object.keys(SHORT_TITLES).length, 51);
   for (const [path, t] of Object.entries(SHORT_TITLES)) assert.ok(t.length <= 60, `${path}: ${t.length} characters`);
 });
 

@@ -45,6 +45,7 @@ const RULES: { match: (p: string) => boolean; info: Info }[] = [
   { match: (p) => p.startsWith("/monthly-salary"), info: { sources: ["employer", "scotland"], related: ["/", "/net-to-gross-salary-calculator", "/hourly-to-salary", "/compare-salaries"] } },
   { match: (p) => p.startsWith("/electric-car"), info: { sources: ["bik", "employer", "nmw"], related: ["/salary-sacrifice-calculator", "/", "/monthly-salary-calculator", "/net-to-gross-salary-calculator"] } },
   { match: (p) => p.startsWith("/salary-sacrifice"), info: { sources: ["employer", "scotland"], related: ["/electric-car-salary-sacrifice-calculator", "/", "/net-to-gross-salary-calculator", "/nhs-take-home-pay-calculator", "/teacher-take-home-pay-calculator"] } },
+  { match: (p) => p.startsWith("/average-salary"), info: { sources: ["asheRegions", "glaPay", "onsRents", "employer", "scotland"], related: ["/salary-needed-to-live-uk-cities", "/", "/compare-salaries", "/net-to-gross-salary-calculator"] } },
   { match: (p) => p.startsWith("/salary-needed"), info: { sources: ["onsRents", "ofgemCap", "councilTax", "employer", "scotland"], related: ["/", "/net-to-gross-salary-calculator", "/scotland-salary-calculator", "/compare-salaries"] } },
   { match: (p) => p.startsWith("/salary/"), info: { sources: ["employer", "scotland", "ashe"], related: EMPLOYEE } },
   { match: (p) => p.startsWith("/salary") || p.startsWith("/guides"), info: { sources: ["employer", "scotland"], related: EMPLOYEE } },
