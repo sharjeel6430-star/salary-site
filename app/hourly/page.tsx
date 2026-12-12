@@ -4,6 +4,8 @@ import Link from "next/link";
 import { HOURLY_RATES, hourlyPath } from "@/lib/hourly";
 import { calculate, gbp, TAX_YEAR } from "@/lib/tax";
 import { shortTitle } from "@/lib/titleOverrides";
+import { hourlyHub } from "@/lib/hubFaqs";
+import { JsonLd, Faqs, faqSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: shortTitle("/hourly"),
@@ -12,11 +14,17 @@ export const metadata: Metadata = {
 };
 
 export default function HourlyIndex() {
+  const hub = hourlyHub();
   return (
     <>
+      <JsonLd data={[faqSchema(hub.faqs)]} />
       <h1>Hourly Rate to Salary Table UK {TAX_YEAR.label}</h1>
       <Byline />
-      <p className="lead">Based on 37.5 hours a week and 52 paid weeks. Click a rate for the full breakdown.</p>
+      <p className="lead">
+        {hub.lead} This table converts every hourly rate to an annual salary based on 37.5 hours a week and 52 paid weeks.
+        Click a rate for the full breakdown, or use the <Link href="/hourly-to-salary">hourly wage calculator</Link> for your
+        exact hours.
+      </p>
       <div className="table-wrap">
         <table className="breakdown compact">
           <thead>
@@ -42,6 +50,10 @@ export default function HourlyIndex() {
             })}
           </tbody>
         </table>
+      </div>
+      <div className="prose">
+        <h2>Frequently asked questions</h2>
+        <Faqs faqs={hub.faqs} />
       </div>
     </>
   );

@@ -4,6 +4,8 @@ import Link from "next/link";
 import { grossForTakeHome, MONTHLY_TARGETS, monthlyPath } from "@/lib/reverse";
 import { gbp, TAX_YEAR } from "@/lib/tax";
 import { shortTitle } from "@/lib/titleOverrides";
+import { takeHomeHub } from "@/lib/hubFaqs";
+import { JsonLd, Faqs, faqSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: shortTitle("/take-home"),
@@ -12,12 +14,14 @@ export const metadata: Metadata = {
 };
 
 export default function TakeHomeIndex() {
+  const hub = takeHomeHub();
   return (
     <div className="prose">
+      <JsonLd data={[faqSchema(hub.faqs)]} />
       <h1>Monthly take-home pay: salary needed</h1>
       <Byline />
       <p className="lead">
-        Pick the amount you want to take home each month to see the salary you need. Or enter any amount in the{" "}
+        {hub.lead} Pick the amount you want to take home each month to see the salary you need. Or enter any amount in the{" "}
         <Link href="/net-to-gross-salary-calculator">net to gross salary calculator</Link>.
       </p>
       <ul className="link-grid">
@@ -29,6 +33,8 @@ export default function TakeHomeIndex() {
           </li>
         ))}
       </ul>
+      <h2>Frequently asked questions</h2>
+      <Faqs faqs={hub.faqs} />
     </div>
   );
 }

@@ -14,7 +14,23 @@ export const TIER_HOURLY_PAGES = [12.5, 14, 15, 15.5, 20.5, 22, 22.5, 23.5, 25, 
 
 const HOURS = 37.5;
 
+// v28 (from v26.6): half-step salaries whose Search Console queries are "35.5k after tax uk" style, at positions 8-12.
+// Their title, H1, description and lead start with that exact wording.
+export const EXACT_QUERY_SALARIES = [35500, 25500, 52500, 30500];
+export const exactQueryLabel = (salary: number) =>
+  EXACT_QUERY_SALARIES.includes(salary) ? `${Number((salary / 1000).toFixed(1))}k` : null;
+
 export function salaryMeta(salary: number): { title: string; description: string } | null {
+  const q = exactQueryLabel(salary);
+  if (q) {
+    const r = calculate({ gross: salary });
+    const s = gbp(salary, 0);
+    const base = `${q} after tax UK: ${s} a year is ${gbp(r.takeHome, 0)} take-home (${gbp(r.takeHome / 12, 0)} a month, ${gbp(r.takeHome / 52, 0)} a week) after Income Tax and NI in ${TAX_YEAR.label}.`;
+    return {
+      title: `${q} After Tax UK ${TAX_YEAR.label}: ${gbp(r.takeHome, 0)} a Year, ${gbp(r.takeHome / 12, 0)} a Month`,
+      description: [`${base} Scotland figures too.`, base].find((d) => d.length <= 155)!,
+    };
+  }
   if (!SALARY_META_PAGES.includes(salary) && !TIER_SALARY_PAGES.includes(salary)) return null;
   const r = calculate({ gross: salary });
   const s = gbp(salary, 0);

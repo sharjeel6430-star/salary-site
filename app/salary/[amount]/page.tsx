@@ -8,7 +8,7 @@ import { JsonLd, Faqs, faqSchema, breadcrumbSchema } from "@/components/JsonLd";
 import { SALARY_PAGES, SITE_URL, MIN_SALARY, MAX_SALARY, salaryPath, kLabel } from "@/lib/site";
 import { calculate, gbp, pct, TAX_YEAR } from "@/lib/tax";
 import { getSalaryInsight } from "@/lib/salaryInsights";
-import { salaryMeta } from "@/lib/metaOverrides";
+import { salaryMeta, exactQueryLabel } from "@/lib/metaOverrides";
 import { getSalaryCopy } from "@/lib/pageCopy";
 import { autoSalaryCopy } from "@/lib/pageCopyAuto";
 import { PageCopySection } from "@/components/PageCopySection";
@@ -62,6 +62,7 @@ export default async function SalaryPage({ params }: { params: Promise<Params> }
   const pension5 = calculate({ gross: salary, pensionPercent: 5, pensionType: "sacrifice" });
   const s = gbp(salary, 0);
   const k = kLabel(salary);
+  const q = exactQueryLabel(salary);
   const diffScot = scot.takeHome - r.takeHome;
   const hourlyGross = salary / 52 / 37.5;
 
@@ -142,17 +143,17 @@ export default async function SalaryPage({ params }: { params: Promise<Params> }
         <Link href="/">Home</Link> › <Link href="/salary">Salaries</Link> › {s}
       </nav>
       <h1>
-        {s} After Tax UK {TAX_YEAR.label}: {k} Take Home Pay
+        {q ? `${q} After Tax UK ${TAX_YEAR.label}: Take-Home Pay on ${s}` : `${s} After Tax UK ${TAX_YEAR.label}: ${k} Take Home Pay`}
       </h1>
       <Byline />
       {copy ? (
         <p className="lead">
-          On {s} a year you take home <strong>{gbp(r.takeHome)}</strong> — <strong>{gbp(r.takeHome / 12)} a month</strong>,{" "}
+          {q && `${q} after tax UK: `}On {s} a year you take home <strong>{gbp(r.takeHome)}</strong> — <strong>{gbp(r.takeHome / 12)} a month</strong>,{" "}
           {gbp(r.takeHome / 52)} a week, after {gbp(r.incomeTax)} Income Tax and {gbp(r.nationalInsurance)} National Insurance.
         </p>
       ) : (
       <p className="lead">
-        If you earn {s} ({k}) a year, your take-home pay is <strong>{gbp(r.takeHome)}</strong> — that&apos;s{" "}
+        {q && `${q} after tax UK: `}If you earn {s} ({k}) a year, your take-home pay is <strong>{gbp(r.takeHome)}</strong> — that&apos;s{" "}
         <strong>{gbp(r.takeHome / 12)} a month</strong> or {gbp(r.takeHome / 52)} a week after Income Tax and National
         Insurance.
       </p>

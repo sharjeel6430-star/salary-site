@@ -4,6 +4,8 @@ import Link from "next/link";
 import { SALARY_PAGES, salaryPath } from "@/lib/site";
 import { calculate, gbp, TAX_YEAR } from "@/lib/tax";
 import { shortTitle } from "@/lib/titleOverrides";
+import { salaryHub } from "@/lib/hubFaqs";
+import { JsonLd, Faqs, faqSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: shortTitle("/salary"),
@@ -20,12 +22,14 @@ const groups = [
 ];
 
 export default function SalaryIndex() {
+  const hub = salaryHub();
   return (
     <>
+      <JsonLd data={[faqSchema(hub.faqs)]} />
       <h1>UK Salary After Tax Table {TAX_YEAR.label}</h1>
       <Byline />
       <p className="lead">
-        Take-home pay for England, Wales and Northern Ireland on a standard tax code. Click any salary for the full
+        {hub.lead} This table shows take-home pay for England, Wales and Northern Ireland on a standard tax code. Click any salary for the full
         breakdown, Scottish figures, student loan and pension scenarios.
       </p>
       <p>
@@ -64,6 +68,10 @@ export default function SalaryIndex() {
           </div>
         </section>
       ))}
+      <div className="prose">
+        <h2>Frequently asked questions</h2>
+        <Faqs faqs={hub.faqs} />
+      </div>
     </>
   );
 }
