@@ -5,6 +5,7 @@ export const TOOLS: { href: string; t: string; d: string; group: "Employees" | "
   { href: "/scotland-salary-calculator", t: "Scotland salary calculator", d: "Take-home pay with Scottish Income Tax rates.", group: "Employees" },
   { href: "/compare-salaries", t: "Compare salaries", d: "Compare two job offers or a pay rise side by side, after tax.", group: "Employees" },
   { href: "/net-to-gross-salary-calculator", t: "Net to gross salary calculator", d: "Work back from the take-home pay you want to the salary you need.", group: "Employees" },
+  { href: "/bonus-tax-calculator", t: "Bonus tax calculator", d: "How much of a bonus you keep after Income Tax, National Insurance and student loan.", group: "Employees" },
   { href: "/salary-sacrifice-calculator", t: "Salary sacrifice calculator", d: "See how much tax and NI you save on pension contributions.", group: "Employees" },
   { href: "/electric-car-salary-sacrifice-calculator", t: "EV salary sacrifice calculator", d: "Real monthly cost of an electric car through your employer, with 4% BIK.", group: "Employees" },
   { href: "/hourly-to-salary", t: "Hourly to salary calculator", d: "Convert an hourly wage to a yearly salary, and back again.", group: "Employees" },

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { GUIDES } from "@/lib/guides";
 import { AUTHOR } from "@/lib/site";
 import { TAX_YEAR } from "@/lib/tax";
+import { LEGACY_JOB_GUIDES } from "@/lib/legacy";
 
 export const metadata: Metadata = {
   title: `UK Tax and Salary Guides ${TAX_YEAR.label}`,
@@ -19,6 +20,7 @@ const GROUPS: { heading: string; items: { href: string; title: string; text: str
       { href: `/guides/uk-tax-bands-2026-27`, title: guide("uk-tax-bands-2026-27").title, text: "Income Tax bands for England, Wales, NI and Scotland, the Personal Allowance and the £100,000 trap." },
       { href: `/guides/tax-code-1257l`, title: guide("tax-code-1257l").title, text: "What the number and the L mean, emergency codes W1, M1 and X, and how to fix a wrong code." },
       { href: `/guides/tax-year-dates`, title: guide("tax-year-dates").title, text: "When the UK tax year starts and ends, and every key deadline for 2026/27." },
+      { href: `/guides/bonus-tax`, title: "Bonus Tax UK 2026/27: How Much of Your Bonus You Keep", text: "How a bonus is taxed through PAYE, and how much of it you keep at each salary." },
       { href: `/guides/national-insurance-explained`, title: guide("national-insurance-explained").title, text: "Employee and employer rates, why bonuses cost more NI, and what NI pays for." },
     ],
   },
@@ -28,6 +30,10 @@ const GROUPS: { heading: string; items: { href: string; title: string; text: str
       { href: `/guides/salary-sacrifice-pension`, title: guide("salary-sacrifice-pension").title, text: "Which pension method saves the most, including the April 2029 change." },
       { href: `/guides/student-loan-repayments`, title: guide("student-loan-repayments").title, text: "Thresholds and repayment tables for Plans 1, 2, 4, 5 and Postgraduate." },
     ],
+  },
+  {
+    heading: "Job salary guides",
+    items: LEGACY_JOB_GUIDES.map((j) => ({ href: `/salary-guides/${j.slug}`, title: j.title, text: "Typical pay, take-home pay after tax, and how pay rises with experience." })),
   },
   {
     heading: "Cost of living",
