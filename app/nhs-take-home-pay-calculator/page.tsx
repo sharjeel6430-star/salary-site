@@ -9,7 +9,7 @@ import { shortTitle } from "@/lib/titleOverrides";
 
 export const metadata: Metadata = {
   title: shortTitle("/nhs-take-home-pay-calculator"),
-  description: `NHS take home pay calculator for ${TAX_YEAR.label}. Pick your Agenda for Change band and pay point to see your monthly pay after tax, NI and NHS pension contributions.`,
+  description: `NHS take home pay calculator for ${TAX_YEAR.label}. Pick your Agenda for Change band and pay point to see monthly pay after tax, NI and NHS pension.`,
   alternates: { canonical: "/nhs-take-home-pay-calculator" },
 };
 

@@ -8,7 +8,7 @@ import { shortTitle } from "@/lib/titleOverrides";
 
 export const metadata: Metadata = {
   title: shortTitle("/scotland-salary-calculator"),
-  description: `Calculate your take-home pay in Scotland for ${TAX_YEAR.label} using the six Scottish Income Tax bands (19% to 48%), National Insurance, Plan 4 student loan and pension.`,
+  description: `Your take-home pay in Scotland for ${TAX_YEAR.label} with the six Scottish Income Tax bands (19% to 48%), National Insurance, Plan 4 student loan and pension.`,
   alternates: { canonical: "/scotland-salary-calculator" },
 };
 

@@ -11,6 +11,8 @@ import { salaryMeta } from "@/lib/metaOverrides";
 import { getSalaryCopy } from "@/lib/pageCopy";
 import { PageCopySection } from "@/components/PageCopySection";
 import { MEDIAN_FULL_TIME } from "@/lib/site";
+import { salaryContext } from "@/lib/salaryContext";
+import { SalaryContextSection } from "@/components/SalaryContextSection";
 
 type Params = { amount: string };
 
@@ -102,8 +104,17 @@ export default async function SalaryPage({ params }: { params: Promise<Params> }
   const copy = getSalaryCopy(salary);
   if (copy) faqs.splice(0, faqs.length, ...copy.faqs);
 
+  // v23: every salary gets a section worked out from its own tax position (see lib/salaryContext.ts).
+  const ctx = salaryContext(salary);
+
   // The 20 most visited salaries have a hand-written section and two extra FAQs, worked out here.
   const insight = getSalaryInsight(salary);
+  if (!insight) {
+    faqs.push({
+      q: `How much does an extra £1,000 add to a ${k} salary?`,
+      a: `About ${gbp(ctx.extraOnThousand, 0)} a year (${gbp(ctx.extraOnThousand / 12)} a month). At ${s} you are ${ctx.bandLabel}, so you keep about ${ctx.keepPence}p of each extra pound after Income Tax and National Insurance.`,
+    });
+  }
   if (insight) {
     const extra = calculate({ gross: salary + 1000 }).takeHome - r.takeHome;
     const keep = Math.round(extra / 10); // pence kept per extra pound
@@ -296,6 +307,8 @@ export default async function SalaryPage({ params }: { params: Promise<Params> }
           {gbp(r.takeHome - pension5.takeHome)}, because you save tax and NI on it.{" "}
           <Link href="/salary-sacrifice-calculator">Try the salary sacrifice calculator →</Link>
         </p>
+
+        <SalaryContextSection ctx={ctx} subject={s} />
 
         {insight && (
           <section className="salary-insight">

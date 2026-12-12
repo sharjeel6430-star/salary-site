@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    "Free UK salary calculator and take home pay calculator for 2026/27. See your pay after tax, National Insurance, student loan and pension, including Scotland.",
+    "Free UK salary calculator and take home pay calculator for 2026/27. See pay after tax, National Insurance, student loan and pension, including Scotland.",
   applicationName: SITE_NAME,
   openGraph: {
     type: "website",

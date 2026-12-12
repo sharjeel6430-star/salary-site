@@ -9,7 +9,7 @@ import { DATA_CSV_PATH, DATA_PATH, headlineFacts, takeHomeTable } from "@/lib/ta
 
 const TITLE = "UK Take-Home Pay 2026/27: Every Salary £15k–£150k";
 const DESCRIPTION =
-  "Free dataset: Income Tax, NI, take-home pay, marginal rate, Scotland and student loans for 136 UK salaries from £15,000 to £150,000 in 2026/27. CSV download.";
+  "Free dataset: Income Tax, NI, take-home pay, marginal rate, Scotland and student loans for 136 UK salaries from £15k to £150k in 2026/27. CSV download.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -32,7 +32,7 @@ export default function TakeHomeData() {
             "@type": "Dataset",
             name: "UK take-home pay 2026/27 for every salary from £15,000 to £150,000",
             description:
-              "Annual Income Tax, employee National Insurance, take-home pay (yearly and monthly), effective and marginal tax rates, Scottish take-home pay and the difference from the rest of the UK, and Plan 2 and Plan 5 student loan repayments, for each £1,000 of salary from £15,000 to £150,000 in the 2026/27 UK tax year. Standard 1257L tax code, no pension or other deductions. Calculated with HMRC rates and thresholds.",
+              "Annual Income Tax, employee National Insurance, take-home pay (yearly and monthly), effective and marginal tax rates, Scottish take-home pay and the difference from the rest of the UK, and Plan 2 and Plan 5 student loan repayments, for each £1,000 of salary from £15k to £150k in the 2026/27 UK tax year. Standard 1257L tax code, no pension or other deductions. Calculated with HMRC rates and thresholds.",
             url,
             sameAs: url,
             keywords: ["UK take-home pay", "salary after tax", "Income Tax", "National Insurance", "marginal tax rate", "Scottish income tax", "student loan repayments", "2026/27"],

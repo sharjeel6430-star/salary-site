@@ -5,7 +5,7 @@ import { SALARY_INSIGHTS } from "./salaryInsights.ts";
 import { HOURLY_INSIGHTS } from "./hourlyInsights.ts";
 import { salaryPath, SALARY_PAGES } from "./site.ts";
 import { HOURLY_COPY } from "./pageCopy.ts";
-import { hourlyPath } from "./hourly.ts";
+import { hourlyPath, HOURLY_RATES } from "./hourly.ts";
 
 export const BASELINE_DATE = "2026-11-14"; // v12, the last release that touched every calculator
 
@@ -56,12 +56,20 @@ const CHANGED_2026_11_24 = [
 // v23: guest guide from LWR Group, listed under "Guest contributions" on /guides.
 const CHANGED_2026_11_25 = ["/guides", "/guides/executor-six-month-budget"];
 
+// v24 (12 Dec 2026): SEO pass. New tax code and tax year guides, NHS pay bands hub rebuilt, tax-position section on every salary and hourly page.
+const CHANGED_2026_12_12 = [
+  "/guides", "/guides/tax-code-1257l", "/guides/tax-year-dates", "/nhs-pay-bands",
+  ...SALARY_PAGES.map((n) => salaryPath(n)),
+  ...HOURLY_RATES.map((r) => hourlyPath(r)),
+];
+
 const DATES: Record<string, string> = {
   ...Object.fromEntries(CHANGED_2026_11_19.map((p) => [p, "2026-11-19"])),
   ...Object.fromEntries(CHANGED_2026_11_20.map((p) => [p, "2026-11-20"])),
   ...Object.fromEntries(CHANGED_2026_11_21.map((p) => [p, "2026-11-21"])),
   ...Object.fromEntries(CHANGED_2026_11_24.map((p) => [p, "2026-11-24"])),
   ...Object.fromEntries(CHANGED_2026_11_25.map((p) => [p, "2026-11-25"])),
+  ...Object.fromEntries(CHANGED_2026_12_12.map((p) => [p, "2026-12-12"])),
 };
 
 export function lastModified(path: string): Date {

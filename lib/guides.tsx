@@ -135,6 +135,24 @@ export const GUIDES: Guide[] = [
     markdown: "salary-sacrifice-pension.md",
   },
   {
+    slug: "tax-code-1257l",
+    title: "Tax Code 1257L Explained: What It Means in 2026/27",
+    h1: "Tax Code 1257L Explained: What It Means in 2026/27",
+    description:
+      "Tax code 1257L means £12,570 tax-free pay in 2026/27. What the number and L mean, emergency codes W1, M1 and X, other codes, and how to fix a wrong one.",
+    lead: "Tax code 1257L is the most common UK tax code. It tells your employer you can earn £12,570 tax-free in 2026/27, which is £1,047.50 a month, before Income Tax starts.",
+    markdown: "tax-code-1257l.md",
+  },
+  {
+    slug: "tax-year-dates",
+    title: "Tax Year Dates 2026/27: Key UK Tax Deadlines",
+    h1: "Tax Year Dates 2026/27: When the UK Tax Year Starts and Ends",
+    description:
+      "Tax year dates for 2026/27: the UK tax year runs from 6 April 2026 to 5 April 2027. Every key date, from P60s and Self Assessment to MTD quarterly updates.",
+    lead: "The UK tax year runs from 6 April to 5 April. These are the tax year dates and deadlines for 2026/27 and 2027/28, from P60s and payments on account to Self Assessment and Making Tax Digital.",
+    markdown: "tax-year-dates.md",
+  },
+  {
     slug: "executor-six-month-budget",
     title: "The Real Cost of Being an Executor: A Six-Month Budget",
     description:

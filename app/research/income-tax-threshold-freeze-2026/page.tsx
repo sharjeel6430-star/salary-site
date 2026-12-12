@@ -13,7 +13,7 @@ const PUBLISHED = "2026-11-20";
 const H1 = "The £39,317 line: how the tax freeze turned inflation-matching pay rises into higher-rate tax bills";
 const TITLE = "Income Tax Threshold Freeze 2026: The £39,317 Line";
 const DESCRIPTION =
-  "If your pay has only kept up with prices since 2021 you may now pay 40% tax. What the frozen thresholds cost at every salary in 2026/27 and 2027/28, with free data.";
+  "If your pay has only kept up with prices since 2021, you may now pay 40% tax. What the frozen thresholds cost at every salary in 2026/27 and 2027/28.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
