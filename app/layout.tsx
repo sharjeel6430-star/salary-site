@@ -4,6 +4,7 @@ import "./globals.css";
 import { SITE_NAME, SITE_URL, SITE_TAGLINE, ADSENSE_CLIENT, CONTACT_EMAIL, ORG_ID, PERSON_ID, AUTHOR } from "@/lib/site";
 import { UnionFlag } from "@/components/UnionFlag";
 import { PageFooterInfo } from "@/components/PageFooterInfo";
+import { MegaMenu } from "@/components/MegaMenu";
 import { AutoBreadcrumbs } from "@/components/AutoBreadcrumbs";
 import { SiteSearch } from "@/components/SiteSearch";
 import { SHORT_TITLES } from "@/lib/titleOverrides";
@@ -92,7 +93,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/pro-rata-salary-calculator">Pro rata</Link>
               <Link href="/hourly-to-salary">Hourly</Link>
               <Link href="/guides">Guides</Link>
-              <Link href="/calculators">All tools</Link>
+              <Link href="/calculators" className="all-tools">All tools</Link>
+              <MegaMenu />
             </nav>
           </div>
           <div className="flag-ribbon" />

@@ -63,7 +63,7 @@ h3 { font-size: 1.15rem; }
 .skip:focus { left: 16px; top: 8px; background: var(--surface); padding: 8px; z-index: 10; }
 
 /* Header: navy bar with a red-white-blue ribbon */
-.site-header { background: var(--navy); color: #fff; }
+.site-header { background: var(--navy); color: #fff; position: relative; z-index: 20; }
 .flag-ribbon { height: 6px; background: linear-gradient(to bottom, var(--red) 0 50%, #fff 50% 67%, var(--navy-2) 67% 100%); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 10px 16px; min-height: 64px; flex-wrap: wrap; padding-top: 6px; padding-bottom: 6px; }
 .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.08rem; color: #fff; text-decoration: none; }
@@ -342,3 +342,19 @@ details summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
 .pay-chart img { width: 100%; height: auto; display: block; border: 1px solid var(--border, #e5e7eb); border-radius: 8px; }
 .pay-chart figcaption { font-size: 0.85rem; margin-top: 6px; color: var(--muted, #6b7280); }
 .page-summary { font-weight: 600; margin-top: 1rem; }
+
+/* Mega menu (desktop only): panel opens on hover or keyboard focus */
+.mega { display: none; }
+@media (min-width: 900px) {
+  .site-header nav a.all-tools { display: none; }
+  .mega { display: block; position: static; }
+  .site-header nav .mega-trigger { display: inline-block; }
+  .mega-panel { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--surface); color: var(--text); box-shadow: 0 12px 30px rgba(0,0,0,0.22); border-bottom: 4px solid var(--red); padding: 18px 0 22px; }
+  .mega:hover .mega-panel, .mega:focus-within .mega-panel { display: block; }
+  .mega-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px 28px; }
+  .mega-title { margin: 0 0 8px; font-weight: 700; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  .mega-panel ul { list-style: none; margin: 0; padding: 0; }
+  .mega-panel li { margin: 0; }
+  .site-header .mega-panel nav a, .site-header .mega-panel a { display: block; color: var(--text); font-size: 0.9rem; padding: 4px 0; border-bottom: 0; text-decoration: none; }
+  .site-header .mega-panel a:hover { color: var(--navy); text-decoration: underline; }
+}
