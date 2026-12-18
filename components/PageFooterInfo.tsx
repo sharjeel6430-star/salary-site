@@ -34,7 +34,7 @@ export function PageFooterInfo() {
       <div className="card trust-box">
         <p className="trust-updated">
           <strong>Last updated: {LAST_REVIEWED}</strong>
-          {!info.plain && " · Figures for the 2026/27 tax year"}
+          {!info.plain && " · Figures for the 2026/27 tax year, checked against GOV.UK and HMRC"}
         </p>
         {sources.length > 0 && <p className="trust-label">Sources used on this page:</p>}
         <ul>
@@ -48,7 +48,7 @@ export function PageFooterInfo() {
         </ul>
         <p className="muted">
           Results are estimates for guidance only, not {info.plain ? "professional" : "financial"} advice. Spotted a mistake?{" "}
-          <Link href="/contact">Tell us</Link> · <Link href="/methodology">How we check our figures</Link>
+          <Link href="/contact">Tell us</Link> · <Link href="/methodology">How we check our figures</Link> · <Link href="/editorial-policy">Editorial policy</Link>
         </p>
       </div>
       {home && (
