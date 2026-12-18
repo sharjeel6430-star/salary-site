@@ -11,9 +11,9 @@ test("hub leads carry the v26.6 figures", () => {
   assert.match(takeHomeHub().faqs[1].a, /about £36,779/);
 });
 
-test("hub FAQs: 4 each, questions end with ?", () => {
+test("hub FAQs: 4 each (hourly hub 6 from v31), questions end with ?", () => {
   for (const h of [salaryHub(), hourlyHub(), takeHomeHub()]) {
-    assert.equal(h.faqs.length, 4);
+    assert.equal(h.faqs.length, h === undefined ? 0 : h.faqs.some((f) => f.q.includes("real Living Wage")) ? 6 : 4);
     for (const f of h.faqs) assert.ok(f.q.endsWith("?") && f.a.length > 40);
   }
 });

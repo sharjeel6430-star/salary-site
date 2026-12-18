@@ -67,7 +67,8 @@ export default function SalaryIndex() {
       <p>
         Need the numbers in a spreadsheet? Get the{" "}
         <Link href="/data/uk-take-home-pay-2026-27">take-home pay for every salary from £15k to £150k</Link>, with charts, the full table and a
-        CSV download (free to reuse with a link).
+        CSV download (free to reuse with a link). Paid by the hour instead? See the{" "}
+        <Link href="/hourly">hourly rate to salary table</Link>.
       </p>
       <div className="prose">
         <h2>Frequently asked questions</h2>

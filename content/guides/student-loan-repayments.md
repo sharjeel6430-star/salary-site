@@ -48,6 +48,6 @@ If you're self-employed, you repay through Self Assessment, based on your annual
 
 **When do thresholds change?** They're usually reviewed each April. Plan 1 and Plan 4 thresholds normally rise with inflation; Plan 2 and Plan 5 are set by government decision. The Postgraduate threshold has stayed at £21,000 since 2016.
 
-See your exact take-home pay with each plan in the [salary calculator](/), or find your salary on our [salary after tax pages](/salary).
+See your exact take-home pay with each plan in the [salary calculator](/), or find your salary on our [salary after tax pages](/salary). Paying off a loan on hourly pay? The [hourly rate table](/hourly) shows the yearly salary for each rate.
 
 *Sources: [GOV.UK – Repaying your student loan: what you pay](https://www.gov.uk/repaying-your-student-loan/what-you-pay); [GOV.UK – When your student loan gets written off or cancelled](https://www.gov.uk/repaying-your-student-loan/when-your-student-loan-gets-written-off-or-cancelled).*

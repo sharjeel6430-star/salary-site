@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node --experimental-strip-types scripts/hourly-charts.ts",
     "build": "next build",
     "postbuild": "node scripts/copy-legacy.mjs && node scripts/build-search-index.mjs && node scripts/build-htaccess.mjs",
     "start": "next start",

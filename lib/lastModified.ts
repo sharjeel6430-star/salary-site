@@ -83,6 +83,7 @@ const CHANGED_2026_12_10 = [
 // and calculator page; descriptions cut to 960px; intro links moved below the first 200 words; related links added;
 // threshold freeze charts and data pack restored.
 const CHANGED_2026_12_18 = [
+  "/guides/student-loan-repayments",
   "/", "/about", "/capital-gains-tax-calculator", "/child-benefit-calculator", "/company-car-tax-calculator", "/compare-salaries", "/corporation-tax-calculator", "/data/uk-take-home-pay-2026-27", "/dividend-tax-calculator", "/doctor-take-home-pay-calculator", "/electric-car-salary-sacrifice-calculator", "/fuel-cost-calculator", "/guides/executor-six-month-budget", "/guides/paye", "/guides/tax-code-1257l", "/guides/tax-year-dates", "/hourly", "/hourly-to-salary", "/methodology", "/mileage-calculator", "/minimum-wage-calculator", "/monthly-salary-calculator", "/mortgage-calculator", "/national-insurance-calculator", "/net-to-gross-salary-calculator", "/nhs-take-home-pay-calculator", "/payslip-checker", "/pension-calculator", "/pro-rata-holiday-calculator", "/pro-rata-salary-calculator", "/redundancy-pay-calculator", "/research/income-tax-threshold-freeze-2026", "/salary", "/salary-sacrifice-calculator", "/scotland-salary-calculator", "/self-employed-tax-calculator", "/stamp-duty-calculator", "/statutory-sick-pay-calculator", "/take-home", "/teacher-take-home-pay-calculator",
   ...NHS_BANDS.map((b) => `/nhs-pay-bands/${b.slug}`),
   ...SALARY_PAGES.map((n) => salaryPath(n)),

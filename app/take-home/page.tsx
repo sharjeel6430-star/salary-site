@@ -36,6 +36,14 @@ export default function TakeHomeIndex() {
         Your target isn&apos;t listed? Enter any monthly amount in the{" "}
         <Link href="/net-to-gross-salary-calculator">net to gross salary calculator</Link>.
       </p>
+      <h2>How the salary you need is worked out</h2>
+      <p>
+        We start from the yearly take-home you want (the monthly amount × 12) and find the gross salary that leaves exactly that
+        after Income Tax and employee National Insurance in {TAX_YEAR.label}, on the standard 1257L tax code with no pension or
+        student loan. Because tax rises in steps, the salary you need grows faster than the take-home: above £50,270 every extra
+        £1 of take-home needs about £1.72 of salary, and between £100,000 and £125,140 about £2.63, because the Personal Allowance is withdrawn there. For the other direction, from
+        salary to take-home, see the <Link href="/salary">salary after tax table</Link>.
+      </p>
       <h2>Frequently asked questions</h2>
       <Faqs faqs={hub.faqs} />
     </div>

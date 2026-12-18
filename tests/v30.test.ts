@@ -21,7 +21,7 @@ test("v30: live v29.3 settings carried into the source", () => {
   assert.equal(NOINDEX_TOOLS.length, 5);
   assert.equal(HIDDEN_FROM_HOME.length, 11);
   assert.equal(NOINDEX_TAKE_HOME.size, 0);
-  assert.equal(NOINDEX_TEMPLATED.size, 63);
+  assert.equal(NOINDEX_TEMPLATED.size, 59); // v31: the four hourly pages are indexed too
   assert.equal(Object.keys(HOME_LINKS).length, 20);
 });
 
@@ -29,4 +29,22 @@ test("v30: threshold freeze charts and data pack exist", () => {
   for (const f of ["chart1_extra_tax_by_salary.png", "chart2_thresholds.png", "chart3_minimum_wage_weeks.png", "freeze_data_pack.zip"]) {
     assert.ok(existsSync(new URL(`../public/research/data/threshold-freeze-2026/${f}`, import.meta.url)), f);
   }
+});
+
+test("v31: hourly pages all indexed, new rates and notes", async () => {
+  const { HOURLY_RATES, hourlyPath } = await import("../lib/hourly.ts");
+  const { rateNote, periods, overtime, comparisons } = await import("../lib/hourlyExtras.ts");
+  assert.equal(HOURLY_RATES.length, 66);
+  for (const r of HOURLY_RATES) assert.ok(!NOINDEX_TEMPLATED.has(hourlyPath(r)), hourlyPath(r));
+  for (const r of [12.21, 12.6, 13.45, 14.1, 14.8, 15.45]) assert.ok(HOURLY_RATES.includes(r), String(r));
+  assert.match(rateNote(14.1) ?? "", /real Living Wage outside London/);
+  assert.match(rateNote(15.45) ?? "", /London Living Wage/);
+  assert.match(rateNote(12.21) ?? "", /April 2025 to March 2026/);
+  assert.equal(rateNote(16), null);
+  const p = periods(15);
+  assert.equal(Math.round(p[0].gross), 29250);
+  assert.equal(Math.round(p[0].takeHome), 24580);
+  assert.ok(Math.abs(p[0].scotland - p[0].takeHome) < 500, "Scotland differs a little");
+  assert.equal(overtime(20)[1].rate, 30);
+  assert.equal(comparisons(14.1)[2].diffHour, 0);
 });

@@ -6,6 +6,9 @@ export const HOURLY_RATES: number[] = (() => {
   for (let r = 11; r <= 30; r += 0.5) set.add(r);
   // £13.21 is the National Living Wage from April 2027.
   [10, 13.21, 31, 32, 33, 35, 40, 45, 50, 60, 75, 100].forEach((r) => set.add(r));
+  // v31 (Dec 2026): rates people search for (Semrush UK, Dec 2026): last year's minimum wage (12.21), real Living Wage
+  // rates past and present (12.60, 13.45, 14.10; London 14.80, 15.45) and common pay offers.
+  [12.21, 12.41, 12.6, 12.75, 12.8, 13.2, 13.25, 13.45, 13.75, 14.1, 14.8, 15.45].forEach((r) => set.add(r));
   return [...set].sort((a, b) => a - b);
 })();
 

@@ -227,6 +227,30 @@ export default async function SalaryPage({ params }: { params: Promise<Params> }
           </tbody>
         </table>
 
+        <h2>{k} a year is how much an hour?</h2>
+        <p>
+          {s} a year works out at <strong>{gbp(salary / 52 / 37.5)} an hour</strong> before tax on a 37.5-hour week, or{" "}
+          {gbp(r.takeHome / 52 / 37.5)} an hour after tax. Your hourly rate depends on the hours in your contract:
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Hours a week</th>
+              <th>Gross per hour</th>
+              <th>Take-home per hour</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[35, 37.5, 40].map((h) => (
+              <tr key={h}>
+                <td>{h}</td>
+                <td>{gbp(salary / 52 / h)}</td>
+                <td>{gbp(r.takeHome / 52 / h)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+
         <h2>Income Tax on {s}</h2>
         <p>
           You get a tax-free Personal Allowance of {gbp(r.personalAllowance, 0)}

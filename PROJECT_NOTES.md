@@ -197,3 +197,15 @@
   `production` branch = LIVE (deploy-production.yml, wrangler --branch=main). Secrets: CLOUDFLARE_API_TOKEN (Pages Edit),
   CLOUDFLARE_ACCOUNT_ID.
 - Local audit: /home/claude/audit/audit.py (not in repo) checks titles/descriptions in px, links in the first 200 words, orphans, broken links and images.
+
+## v31, 18 Dec 2026: hourly pages rebuilt and all indexed
+- Research (Semrush UK via RankyTools, Dec 2026): "£X an hour is how much a year" queries are low KD (2–14). Searched rates
+  without a page were added: 12.21 (720/mo), 13.45 (320), 12.60 (260), 14.80 (210), 12.41, 12.75, 12.80, 13.20, 13.25, 13.75,
+  plus the current real Living Wage 14.10 and London 15.45 (announced 15 Oct 2026). 66 hourly pages, all indexed.
+- Every hourly page (app/hourly/[slug]/page.tsx, lib/hourlyExtras.ts): pay chart (SVG from scripts/hourly-charts.ts, run as
+  prebuild into public/charts/hourly/, alt text with the keyword), after-tax table by year/month/week/day with a Scotland
+  column, pay by hours, overtime table, comparison with NLW, April 2027 NLW, real Living Wage, London Living Wage and the UK
+  median, two more FAQs (formula, part-time). No links in the first 200 words.
+- /hourly hub: "how to work out an hourly rate from a salary (and back)" (the 880/mo question cluster), common salaries as
+  hourly rates, 2026/27 wage rates table, 2 more FAQs. Salary pages: "£X a year is how much an hour?" section (35/37.5/40 hours).
+  /take-home hub: how the salary needed is worked out.

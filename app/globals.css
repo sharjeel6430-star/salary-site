@@ -336,3 +336,9 @@ details summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
 .research-chart { margin: 1.5rem 0; }
 .research-chart img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; background: #fff; }
 .research-chart figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 6px; }
+
+/* v31: pay chart on hourly pages, closing summary line */
+.pay-chart { margin: 1.2rem 0; max-width: 800px; }
+.pay-chart img { width: 100%; height: auto; display: block; border: 1px solid var(--border, #e5e7eb); border-radius: 8px; }
+.pay-chart figcaption { font-size: 0.85rem; margin-top: 6px; color: var(--muted, #6b7280); }
+.page-summary { font-weight: 600; margin-top: 1rem; }

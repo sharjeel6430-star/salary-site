@@ -1,12 +1,9 @@
 // Generated from GSC 3-month page data (2026-09-07 to 2026-12-07).
 // v29.3 (15 Dec 2026, live): narrowed to the pages below; v30 ports that set into the source.
+// v31 (Dec 2026): every hourly page is indexed (rebuilt with period, overtime and comparison sections), so only salary pages remain.
 // Tier 3 = templated page with 0 clicks and fewer than 10 impressions.
 // These stay live (no redirect) but are excluded from the sitemap and marked noindex.
 export const NOINDEX_TEMPLATED: ReadonlySet<string> = new Set([
-  "/hourly/100-an-hour",
-  "/hourly/60-an-hour",
-  "/hourly/75-an-hour",
-  "/hourly/8-an-hour",
   "/salary/10000-after-tax",
   "/salary/101000-after-tax",
   "/salary/102000-after-tax",

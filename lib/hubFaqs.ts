@@ -51,6 +51,14 @@ export function hourlyHub(): { lead: string; faqs: Faq[] } {
         a: `Multiply the hourly rate by your contracted hours a week, then by 52 paid weeks. For example, £15 an hour at ${HOURS} hours a week is £15 × ${HOURS} × 52 = ${gbp(a15, 0)} a year before tax.`,
       },
       {
+        q: "How do I calculate an hourly rate from an annual salary?",
+        a: `Divide the salary by 52 weeks, then by your weekly hours. For example, £30,000 ÷ 52 ÷ ${HOURS} = ${gbp(30000 / 52 / HOURS)} an hour before tax. On a 40-hour week the same salary is ${gbp(30000 / 52 / 40)} an hour.`,
+      },
+      {
+        q: "What is the real Living Wage in 2026/27?",
+        a: "The real Living Wage, announced on 15 October 2026, is £14.10 an hour across the UK and £15.45 an hour in London. It is voluntary and paid by accredited employers, unlike the legal National Living Wage of £12.71.",
+      },
+      {
         q: "What hours is this hourly to salary table based on?",
         a: `Every figure assumes ${HOURS} hours a week and 52 paid weeks a year. If you work different hours, use the hourly wage calculator to enter your exact hours and get your own annual salary and take-home pay.`,
       },
