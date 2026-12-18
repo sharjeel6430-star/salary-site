@@ -184,7 +184,7 @@ export default async function SalaryPage({ params }: { params: Promise<Params> }
         <Breakdown r={r} />
         <p className="note">
           England, Wales and Northern Ireland, standard tax code 1257L, no pension or student loan. Hourly figures assume
-          37.5 hours a week. <Link href="/">Change the options in the salary calculator →</Link>
+          37.5 hours a week. <Link href={`/?salary=${salary}`}>Change the options in the salary calculator →</Link>
         </p>
       </div>
 

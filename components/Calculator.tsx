@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { calculate, gbp, pct, Region, StudentPlan, PensionType, TaxYearKey } from "@/lib/tax";
 import { Breakdown, SplitBar, BandTable } from "./Breakdown";
@@ -35,6 +35,13 @@ export default function Calculator({
   const [noNI, setNoNI] = useState(false);
   const [showMore, setShowMore] = useState(false);
   const [year, setYear] = useState<TaxYearKey>("2026/27");
+
+  // Prefill from a link such as /?salary=45000, so any page can send visitors here with their own amount.
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search).get("salary");
+    const v = q ? parseFloat(q.replace(/[£,\s]/g, "")) : NaN;
+    if (Number.isFinite(v) && v > 0 && v <= 10_000_000) setAmount(String(Math.round(v)));
+  }, []);
 
   const num = (s: string) => {
     const n = parseFloat(s.replace(/[£,\s]/g, ""));
