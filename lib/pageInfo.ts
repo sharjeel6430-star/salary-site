@@ -52,7 +52,7 @@ const RULES: { match: (p: string) => boolean; info: Info }[] = [
 ];
 
 // Pages that are not calculators or content: no footer box.
-const SKIP = ["/about", "/contact", "/privacy", "/terms", "/calculators", "/methodology", "/author/sharjeel"];
+const SKIP = ["/about", "/contact", "/privacy", "/terms", "/calculators", "/methodology", "/editorial-policy", "/author/sharjeel"];
 
 export function pageInfo(path: string): Info | null {
   const p = path.replace(/\/$/, "") || "/";

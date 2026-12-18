@@ -4,6 +4,7 @@ import "./globals.css";
 import { SITE_NAME, SITE_URL, SITE_TAGLINE, ADSENSE_CLIENT, CONTACT_EMAIL, ORG_ID, PERSON_ID, AUTHOR } from "@/lib/site";
 import { UnionFlag } from "@/components/UnionFlag";
 import { PageFooterInfo } from "@/components/PageFooterInfo";
+import { AutoBreadcrumbs } from "@/components/AutoBreadcrumbs";
 import { SiteSearch } from "@/components/SiteSearch";
 import { SHORT_TITLES } from "@/lib/titleOverrides";
 
@@ -97,6 +98,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="flag-ribbon" />
         </header>
         <main id="main" className="container">
+          <AutoBreadcrumbs />
           {children}
           <PageFooterInfo />
         </main>
@@ -119,6 +121,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/calculators">All calculators</Link>
               <Link href="/about">About</Link>
               <Link href="/methodology">How we calculate</Link>
+              <Link href="/editorial-policy">Editorial policy</Link>
               <Link href="/contact">Contact</Link>
               <Link href="/privacy">Privacy</Link>
               <Link href="/terms">Terms of use</Link>
