@@ -5,6 +5,8 @@ import Link from "next/link";
 import { calculate, gbp, pct, Region, StudentPlan, PensionType, TaxYearKey } from "@/lib/tax";
 import { Breakdown, SplitBar, BandTable } from "./Breakdown";
 import { salaryPath, nearestSalaryPage } from "@/lib/site";
+import { VIEWS, View, viewFigures } from "@/lib/panel";
+import TakeHomeChart from "./TakeHomeChart";
 
 type Period = "year" | "month" | "week" | "day" | "hour";
 
@@ -35,6 +37,7 @@ export default function Calculator({
   const [noNI, setNoNI] = useState(false);
   const [showMore, setShowMore] = useState(false);
   const [year, setYear] = useState<TaxYearKey>("2026/27");
+  const [view, setView] = useState<View>("month");
 
   // Prefill from a link such as /?salary=45000, so any page can send visitors here with their own amount.
   useEffect(() => {
@@ -70,6 +73,9 @@ export default function Calculator({
   const otherYear: TaxYearKey = year === "2026/27" ? "2025/26" : "2026/27";
   const other = calculate({ ...opts, year: otherYear });
   const diffMonth = (r.takeHome - other.takeHome) / 12;
+
+  const fig = viewFigures(r, view);
+  const viewMeta = VIEWS.find((v) => v.key === view) ?? VIEWS[1];
 
   const roundedGross = Math.round(gross);
   const nearestPage = nearestSalaryPage(roundedGross);
@@ -180,13 +186,20 @@ export default function Calculator({
         </form>
 
         <div className="calc-result" aria-live="polite">
+          <div className="period-tabs" role="group" aria-label="Show take-home pay per">
+            {VIEWS.map((v) => (
+              <button key={v.key} type="button" aria-pressed={view === v.key} onClick={() => setView(v.key)}>
+                {v.label}
+              </button>
+            ))}
+          </div>
           <p className="result-label">Your take-home pay ({year})</p>
           <p className="result-big">
-            {gbp(r.takeHome / 12)}
-            <span> / month</span>
+            {gbp(fig.takeHome)}
+            <span> / {viewMeta.unit}</span>
           </p>
           <p className="result-sub">
-            {gbp(r.takeHome)} a year · {gbp(r.takeHome / 52)} a week
+            {gbp(fig.gross)} gross · {gbp(fig.deductions)} deducted
           </p>
           {gross > 0 && (
             <p className="year-compare">
@@ -217,6 +230,13 @@ export default function Calculator({
           )}
         </div>
       </div>
+
+      <h3 className="section-title">How your take-home pay grows with your salary</h3>
+      <TakeHomeChart
+        view={view}
+        gross={gross}
+        input={{ region, pensionPercent: num(pensionPercent), pensionType, studentPlan, postgraduate, noNI, hoursPerWeek: hoursNum, year }}
+      />
 
       <h3 className="section-title">Breakdown by pay period</h3>
       <Breakdown r={r} />

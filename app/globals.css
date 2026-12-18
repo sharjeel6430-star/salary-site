@@ -358,3 +358,19 @@ details summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
   .site-header .mega-panel nav a, .site-header .mega-panel a { display: block; color: var(--text); font-size: 0.9rem; padding: 4px 0; border-bottom: 0; text-decoration: none; }
   .site-header .mega-panel a:hover { color: var(--navy); text-decoration: underline; }
 }
+
+/* v34: result-panel period tabs and take-home chart */
+.period-tabs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; background: var(--bg); padding: 4px; border-radius: 12px; border: 1px solid var(--border); }
+.period-tabs button { border: 0; background: transparent; padding: 8px 2px; border-radius: 9px; cursor: pointer; font-weight: 600; font-size: 0.88rem; color: var(--muted); }
+.period-tabs button[aria-pressed="true"] { background: var(--surface); color: var(--text); box-shadow: var(--shadow); outline: 1px solid var(--border); }
+.chart { margin: 0; }
+.chart svg { display: block; width: 100%; height: auto; touch-action: pan-y; cursor: crosshair; }
+.chart-grid { stroke: var(--border); stroke-width: 1; }
+.chart-axis { fill: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.chart-take { fill: var(--seg-take); }
+.chart-ded { fill: var(--seg-tax); opacity: 0.85; }
+.chart-marker { stroke: var(--text); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.chart-dot { fill: var(--surface); stroke: var(--text); stroke-width: 2.5; }
+.chart-legend { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 8px 0 0; font-size: 0.88rem; color: var(--muted); }
+.chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.chart-readout { margin: 8px 0 0; }

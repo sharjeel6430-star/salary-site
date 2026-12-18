@@ -2,9 +2,10 @@ import Link from "next/link";
 import { Byline } from "@/components/Byline";
 import { TOOLS, HIDDEN_FROM_HOME } from "@/lib/tools";
 import Calculator from "@/components/Calculator";
+import RateTables from "@/components/RateTables";
 import { JsonLd, Faqs, faqSchema } from "@/components/JsonLd";
 import { POPULAR_SALARIES, SITE_NAME, SITE_URL, salaryPath } from "@/lib/site";
-import { TAX_YEAR, TAX_YEAR_2025, calculate, gbp } from "@/lib/tax";
+import { TAX_YEAR, calculate, gbp } from "@/lib/tax";
 import { hourlyPath } from "@/lib/hourly";
 import { monthlyPath } from "@/lib/reverse";
 
@@ -65,10 +66,6 @@ const faqs = [
 const TABLE_SALARIES = [20000, 25000, 30000, 35000, 40000, 45000, 50000, 60000, 70000, 80000, 100000, 150000];
 
 // "£12,571 – £15,537": a Scottish band shown as gross income, from taxable-income limits.
-function band(pa: number, lower: number, upper: number) {
-  return `${gbp(pa + lower + 1, 0)} – ${gbp(pa + upper, 0)}`;
-}
-
 export default function Home() {
   return (
     <>
@@ -221,75 +218,7 @@ export default function Home() {
         </div>
         <p className="muted">No pension or student loan, standard tax code.</p>
 
-        <h2>UK tax rates and thresholds {TAX_YEAR.label}</h2>
-        <div className="table-scroll">
-          <table>
-            <thead>
-              <tr>
-                <th>What</th>
-                <th>{TAX_YEAR.label}</th>
-                <th>{TAX_YEAR_2025.label}</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Personal Allowance</td>
-                <td>£12,570</td>
-                <td>£12,570</td>
-              </tr>
-              <tr>
-                <td>Basic rate 20% (England, Wales, NI)</td>
-                <td>£12,571 – £50,270</td>
-                <td>£12,571 – £50,270</td>
-              </tr>
-              <tr>
-                <td>Higher rate 40%</td>
-                <td>£50,271 – £125,140</td>
-                <td>£50,271 – £125,140</td>
-              </tr>
-              <tr>
-                <td>Additional rate 45%</td>
-                <td>Over £125,140</td>
-                <td>Over £125,140</td>
-              </tr>
-              <tr>
-                <td>Scottish starter rate 19%</td>
-                <td>{band(12570, 0, TAX_YEAR.bands.scotland[0].upTo)}</td>
-                <td>{band(12570, 0, TAX_YEAR_2025.bands.scotland[0].upTo)}</td>
-              </tr>
-              <tr>
-                <td>Scottish basic rate 20%</td>
-                <td>{band(12570, TAX_YEAR.bands.scotland[0].upTo, TAX_YEAR.bands.scotland[1].upTo)}</td>
-                <td>{band(12570, TAX_YEAR_2025.bands.scotland[0].upTo, TAX_YEAR_2025.bands.scotland[1].upTo)}</td>
-              </tr>
-              <tr>
-                <td>Employee National Insurance</td>
-                <td>8% (£12,570 – £50,270), 2% above</td>
-                <td>8% (£12,570 – £50,270), 2% above</td>
-              </tr>
-              <tr>
-                <td>Plan 1 student loan threshold</td>
-                <td>{gbp(TAX_YEAR.studentLoans.plan1.threshold, 0)}</td>
-                <td>{gbp(TAX_YEAR_2025.studentLoans.plan1.threshold, 0)}</td>
-              </tr>
-              <tr>
-                <td>Plan 2 student loan threshold</td>
-                <td>{gbp(TAX_YEAR.studentLoans.plan2.threshold, 0)}</td>
-                <td>{gbp(TAX_YEAR_2025.studentLoans.plan2.threshold, 0)}</td>
-              </tr>
-              <tr>
-                <td>Plan 4 student loan threshold</td>
-                <td>{gbp(TAX_YEAR.studentLoans.plan4.threshold, 0)}</td>
-                <td>{gbp(TAX_YEAR_2025.studentLoans.plan4.threshold, 0)}</td>
-              </tr>
-              <tr>
-                <td>Plan 5 student loan threshold</td>
-                <td>{gbp(TAX_YEAR.studentLoans.plan5.threshold, 0)}</td>
-                <td>Repayments start April 2026</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <RateTables />
 
         <h2>What is take home pay? Gross pay vs net pay</h2>
         <p>
