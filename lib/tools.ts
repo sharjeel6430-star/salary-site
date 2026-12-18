@@ -40,7 +40,9 @@ export const TOOLS: { href: string; t: string; d: string; group: "Employees" | "
 // Off-topic tools kept online but hidden from search engines (v17, 19 Nov 2026): noindex on the page, left out of the
 // sitemap, the homepage and site search (the search-index script skips noindex pages). They stay in /calculators.
 // v24 (12 Dec 2026): the six calculators outside the UK-pay theme are noindex too, so the whole indexed site is about UK pay.
-export const NOINDEX_TOOLS = [
+// v29.3 (live, 15 Dec 2026): the six UK money tools (mortgage, stamp duty, fuel, CGT, corporation tax, mileage) are
+// indexed again and listed in the sitemap, but stay off the homepage grid. HIDDEN_FROM_HOME is that homepage list.
+export const HIDDEN_FROM_HOME = [
   "/bmi-calculator",
   "/tdee-calculator",
   "/steps-to-miles-calculator",
@@ -53,4 +55,5 @@ export const NOINDEX_TOOLS = [
   "/corporation-tax-calculator",
   "/mileage-calculator",
 ];
+export const NOINDEX_TOOLS = HIDDEN_FROM_HOME.slice(0, 5);
 export const NOINDEX = { index: false, follow: true } as const;

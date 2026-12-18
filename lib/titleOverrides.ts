@@ -21,7 +21,7 @@ export const SHORT_TITLES: Record<string, string> = {
   "/corporation-tax-calculator": `Corporation Tax Calculator UK ${Y} + Marginal Relief`,
   "/university-grade-calculator": `Uni Grade Calculator: Work Out Your Degree Class`,
   "/teacher-take-home-pay-calculator": `Teacher Take Home Pay Calculator ${Y} (M1–U3)`,
-  "/": `Salary Calculator UK ${Y} – Take Home Pay Calculator`,
+  "/": `UK Salary Calculator ${Y} – Take Home Pay Calculator`,
   "/pro-rata-salary-calculator": `Pro Rata Calculator UK ${Y}: Salary After Tax`,
   "/mortgage-calculator": `Mortgage Calculator UK: Repayments & How Much to Borrow`,
   "/statutory-sick-pay-calculator": `Statutory Sick Pay Calculator ${Y} (SSP £123.25)`,

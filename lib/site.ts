@@ -3,7 +3,7 @@ export const SITE_NAME = "UK Salary Tools";
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.uksalarytools.co.uk").replace(/\/$/, "");
 
 export const SITE_TAGLINE = "Free UK salary, tax and take-home pay calculators for 2026/27";
-export const CONTACT_EMAIL = "hello@uksalarytools.co.uk";
+export const CONTACT_EMAIL = "sharjeel@uksalarytools.co.uk";
 
 // Google AdSense publisher ID.
 export const ADSENSE_CLIENT = "ca-pub-9421649089099149";

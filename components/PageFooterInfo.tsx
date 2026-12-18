@@ -6,9 +6,12 @@ import { usePathname } from "next/navigation";
 import { pageInfo } from "@/lib/pageInfo";
 import { SOURCES, LAST_REVIEWED } from "@/lib/sources";
 import { TOOLS } from "@/lib/tools";
+import { HOME_LINKS } from "@/lib/homeLinks";
 
 export function PageFooterInfo() {
-  const info = pageInfo(usePathname() || "/");
+  const path = usePathname() || "/";
+  const info = pageInfo(path);
+  const home = HOME_LINKS[path];
   if (!info) return null;
   const tools = info.related.map((h) => TOOLS.find((t) => t.href === h)).filter((t): t is (typeof TOOLS)[number] => !!t);
   const sources = info.sources.map((id) => SOURCES.find((s) => s.id === id)).filter((s): s is (typeof SOURCES)[number] => !!s);
@@ -46,6 +49,13 @@ export function PageFooterInfo() {
           <Link href="/contact">Tell us</Link> · <Link href="/methodology">How we check our figures</Link>
         </p>
       </div>
+      {home && (
+        <p className="muted">
+          {home[0]}
+          <Link href="/">{home[1]}</Link>
+          {home[2]}
+        </p>
+      )}
     </aside>
   );
 }

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Byline } from "@/components/Byline";
-import { TOOLS, NOINDEX_TOOLS } from "@/lib/tools";
+import { TOOLS, HIDDEN_FROM_HOME } from "@/lib/tools";
 import Calculator from "@/components/Calculator";
 import { JsonLd, Faqs, faqSchema } from "@/components/JsonLd";
 import { POPULAR_SALARIES, SITE_NAME, SITE_URL, salaryPath } from "@/lib/site";
@@ -151,7 +151,7 @@ export default function Home() {
 
       <h2>More UK pay calculators</h2>
       <ul className="guide-list">
-        {TOOLS.filter((t) => t.href !== "/" && !NOINDEX_TOOLS.includes(t.href)).map((c) => (
+        {TOOLS.filter((t) => t.href !== "/" && !HIDDEN_FROM_HOME.includes(t.href)).map((c) => (
           <li key={c.href} className="card">
             <Link href={c.href}>
               <h3>{c.t}</h3>
