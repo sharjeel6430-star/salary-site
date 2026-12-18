@@ -224,8 +224,8 @@ export default async function HourlyRatePage({ params }: { params: Promise<Param
               <tr key={c.name}>
                 <td>{c.name}</td>
                 <td>{gbp(c.rate)}</td>
-                <td>{c.diffHour >= 0 ? "+" : "–"}{gbp(Math.abs(c.diffHour))}</td>
-                <td>{c.diffYear >= 0 ? "+" : "–"}{gbp(Math.abs(c.diffYear), 0)}</td>
+                <td>{Math.abs(c.diffHour) < 0.005 ? "Same rate" : `${c.diffHour > 0 ? "+" : "–"}${gbp(Math.abs(c.diffHour))}`}</td>
+                <td>{Math.abs(c.diffHour) < 0.005 ? "–" : `${c.diffYear > 0 ? "+" : "–"}${gbp(Math.abs(c.diffYear), 0)}`}</td>
               </tr>
             ))}
           </tbody>
