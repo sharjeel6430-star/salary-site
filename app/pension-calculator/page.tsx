@@ -200,6 +200,12 @@ export default function PensionPage() {
           try the <Link href="/child-benefit-calculator">Child Benefit calculator</Link>.
         </p>
 
+        <p>
+
+          Paying in through your employer? The <Link href="/salary-sacrifice-calculator">salary sacrifice calculator</Link> shows the tax and NI you save, and the <Link href="/guides/salary-sacrifice-pension">salary sacrifice pension guide</Link> explains how it works.
+
+        </p>
+
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
         <p className="muted">

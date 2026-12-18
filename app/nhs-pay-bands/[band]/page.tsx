@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const title = `NHS ${b.name} Salary 2026/27 – ${shortRange(b)} (${gbp(entry.takeHome / 12, 0)}/month)`;
   return {
     title: { absolute: title },
-    description: `NHS ${b.name} pay 2026/27: ${range(b)} a year under Agenda for Change. See monthly take-home pay after tax, NI and NHS pension for each pay point.`,
+    description: `NHS ${b.name} pay 2026/27: ${range(b)} a year under Agenda for Change. See take-home pay after tax, NI and pension for each pay point.`,
     alternates: { canonical: `/nhs-pay-bands/${b.slug}` },
   };
 }

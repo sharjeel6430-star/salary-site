@@ -78,6 +78,9 @@ export default function HolidayPage() {
         <p>
           Working out part-time pay as well? Use the <Link href="/pro-rata-salary-calculator">pro rata salary calculator</Link>.
         </p>
+        <p>
+          Paid by the hour? Turn your rate into a yearly figure with the <Link href="/hourly-to-salary">hourly to salary calculator</Link>.
+        </p>
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
         <p className="muted">

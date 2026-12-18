@@ -183,6 +183,12 @@ export default function DoctorPage() {
           <Link href="/nhs-take-home-pay-calculator">NHS take home pay calculator</Link>.
         </p>
 
+        <p>
+
+          Working out a salary sacrifice or extra pension? Try the <Link href="/pension-calculator">pension calculator</Link>, and see how <Link href="/guides/student-loan-repayments">student loan repayments</Link> change your monthly pay.
+
+        </p>
+
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
       </div>

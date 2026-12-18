@@ -256,7 +256,8 @@ export default function FreezeResearch() {
         <h2>Check your own figure</h2>
         <p>
           Use our <Link href="/">salary calculator</Link> to see your take-home pay under today&apos;s frozen thresholds, or
-          see the <Link href="/data/uk-take-home-pay-2026-27">take-home pay for every salary from £15k to £150k</Link>.
+          see the <Link href="/data/uk-take-home-pay-2026-27">take-home pay for every salary from £15k to £150k</Link>. For
+          the rates and bands themselves, see the <Link href="/guides/uk-tax-bands-2026-27">UK tax bands guide</Link>.
         </p>
 
         <h2 id="data">Download the data</h2>

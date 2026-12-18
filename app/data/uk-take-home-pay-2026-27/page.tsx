@@ -9,7 +9,7 @@ import { DATA_CSV_PATH, DATA_PATH, headlineFacts, takeHomeTable } from "@/lib/ta
 
 const TITLE = "UK Take-Home Pay 2026/27: Every Salary £15k–£150k";
 const DESCRIPTION =
-  "Free dataset: Income Tax, NI, take-home pay, marginal rate, Scotland and student loans for 136 UK salaries from £15k to £150k in 2026/27. CSV download.";
+  "Free dataset: Income Tax, NI, take-home pay, marginal rate, Scotland and student loans for 136 UK salaries from £15k to £150k (2026/27). CSV.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

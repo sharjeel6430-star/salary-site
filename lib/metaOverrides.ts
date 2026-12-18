@@ -46,6 +46,6 @@ export function hourlyMeta(rate: number): { title: string; description: string }
   const r = calculate({ gross: annual });
   return {
     title: `${gbp(rate)} an Hour = ${gbp(annual, 0)} a Year (${gbp(r.takeHome, 0)} After Tax) ${TAX_YEAR.label}`,
-    description: `${gbp(rate)} an hour is ${gbp(annual, 0)} a year gross on a ${HOURS}-hour week, or ${gbp(r.takeHome / 12, 0)} a month (${gbp(r.takeHome, 0)} a year) take-home after tax and NI in ${TAX_YEAR.label}. Hours table included.`,
+    description: `${gbp(rate)} an hour is ${gbp(annual, 0)} a year gross on a ${HOURS}-hour week, or ${gbp(r.takeHome / 12, 0)} a month (${gbp(r.takeHome, 0)} a year) take-home after tax and NI in ${TAX_YEAR.label}.`,
   };
 }

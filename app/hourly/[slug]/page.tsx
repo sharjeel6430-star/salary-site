@@ -111,8 +111,7 @@ export default async function HourlyRatePage({ params }: { params: Promise<Param
       <div className="card">
         <Breakdown r={r} />
         <p className="note">
-          37.5 hours a week, 52 paid weeks, England, Wales and Northern Ireland.{" "}
-          <Link href="/hourly-to-salary">Change hours in the calculator →</Link>
+          37.5 hours a week, 52 paid weeks, England, Wales and Northern Ireland.
         </p>
       </div>
       {copy && <PageCopySection copy={copy} subject={`${gbp(rate)} an hour`} />}
@@ -140,6 +139,10 @@ export default async function HourlyRatePage({ params }: { params: Promise<Param
             })}
           </tbody>
         </table>
+        <p>
+          Work different hours or overtime? Enter your exact hours in the{" "}
+          <Link href="/hourly-to-salary">hourly to salary calculator</Link>.
+        </p>
         <SalaryContextSection ctx={salaryContext(Math.round(annual))} subject={`${gbp(rate)} an hour (${gbp(annual, 0)} a year)`} />
 
         {insight && (

@@ -1,0 +1,44 @@
+# LIVE deploy for the Cloudflare Pages project "uksalarycalculator" (www.uksalarytools.co.uk).
+# Runs only when commits are pushed to the "production" branch. Cloudflare treats --branch=main as production.
+# To go live: check the preview first, then push the tested commit to production
+#   git push origin <commit>:production
+# To roll back: Cloudflare dashboard > Workers & Pages > uksalarycalculator > Deployments > older production > Rollback.
+name: Deploy LIVE site (Cloudflare Pages production)
+
+on:
+  push:
+    branches: [production]
+
+concurrency:
+  group: production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Test
+        run: npm test
+
+      - name: Build static export
+        run: npm run build
+
+      - name: Upload to Cloudflare Pages production
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy out --project-name=uksalarycalculator --branch=main

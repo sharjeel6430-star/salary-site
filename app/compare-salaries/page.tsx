@@ -165,6 +165,12 @@ export default function ComparePage() {
           </li>
         </ul>
 
+        <p>
+
+          Want the full figures for one salary? Browse the <Link href="/salary">salary after tax table</Link>, or check Scottish rates in the <Link href="/scotland-salary-calculator">Scotland salary calculator</Link>.
+
+        </p>
+
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
       </div>

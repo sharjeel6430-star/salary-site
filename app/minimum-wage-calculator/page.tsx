@@ -11,7 +11,7 @@ import { shortTitle } from "@/lib/titleOverrides";
 export const metadata: Metadata = {
   title: shortTitle("/minimum-wage-calculator"),
   description:
-    "National Minimum Wage 2026: £12.71 an hour for 21 and over, £10.85 for 18–20, £8.00 for 16–17 and apprentices. See your pay after tax and the 2027 rates.",
+    "National Minimum Wage 2026: £12.71 an hour for 21 and over, £10.85 for 18–20, £8.00 for 16–17 and apprentices. Your pay after tax and the 2027 rates.",
   alternates: { canonical: "/minimum-wage-calculator" },
 };
 

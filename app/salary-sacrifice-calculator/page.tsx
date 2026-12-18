@@ -8,7 +8,7 @@ import { shortTitle } from "@/lib/titleOverrides";
 
 export const metadata: Metadata = {
   title: shortTitle("/salary-sacrifice-calculator"),
-  description: `Salary sacrifice pension calculator for ${TAX_YEAR.label}: see how much Income Tax, National Insurance and student loan you save, and the cost to your take-home pay.`,
+  description: `Salary sacrifice pension calculator ${TAX_YEAR.label}: see the Income Tax, National Insurance and student loan you save, and the cost to your take-home pay.`,
   alternates: { canonical: "/salary-sacrifice-calculator" },
 };
 
@@ -128,6 +128,9 @@ export default function SacrificePage() {
           Read more in our guide to{" "}
           <Link href="/guides/salary-sacrifice-pension">salary sacrifice vs net pay pensions</Link>, or see the full
           picture in the <Link href="/">take home pay calculator</Link>.
+        </p>
+        <p>
+          Sacrificing for a car rather than a pension? Use the <Link href="/electric-car-salary-sacrifice-calculator">EV salary sacrifice calculator</Link>. To plan your pot, try the <Link href="/pension-calculator">pension calculator</Link>.
         </p>
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />

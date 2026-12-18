@@ -65,6 +65,9 @@ export default function ScotlandPage() {
         <p>
           Compare with the <Link href="/guides/uk-tax-bands-2026-27">rest of the UK tax bands</Link>.
         </p>
+        <p>
+          Moving between Scotland and England? <Link href="/compare-salaries">Compare salaries</Link> side by side, or see how the bands work in the <Link href="/guides/uk-tax-bands-2026-27">UK tax bands guide</Link>.
+        </p>
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
       </div>

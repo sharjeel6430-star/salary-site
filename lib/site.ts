@@ -47,7 +47,8 @@ export const AUTHOR = {
   name: "Sharjeel",
   jobTitle: "Founder and editor",
   path: "/author/sharjeel",
-  image: "/sharjeel.jpg",
+  // Photo: put the file at public/sharjeel.jpg and set image to "/sharjeel.jpg". Empty = no photo shown.
+  image: "" as string,
   linkedin: "https://www.linkedin.com/in/sharjeel-iqbal-75a7147b/",
 };
 export const ORG_ID = `${SITE_URL}/#org`;

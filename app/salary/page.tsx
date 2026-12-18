@@ -32,10 +32,6 @@ export default function SalaryIndex() {
         {hub.lead} This table shows take-home pay for England, Wales and Northern Ireland on a standard tax code. Click any salary for the full
         breakdown, Scottish figures, student loan and pension scenarios.
       </p>
-      <p>
-        <Link href="/data/uk-take-home-pay-2026-27">Take-home pay for every salary from £15k to £150k: charts, full table and CSV download</Link>{" "}
-        (free to reuse with a link).
-      </p>
       {groups.map((g) => (
         <section key={g.title}>
           <h2>{g.title}</h2>
@@ -68,6 +64,11 @@ export default function SalaryIndex() {
           </div>
         </section>
       ))}
+      <p>
+        Need the numbers in a spreadsheet? Get the{" "}
+        <Link href="/data/uk-take-home-pay-2026-27">take-home pay for every salary from £15k to £150k</Link>, with charts, the full table and a
+        CSV download (free to reuse with a link).
+      </p>
       <div className="prose">
         <h2>Frequently asked questions</h2>
         <Faqs faqs={hub.faqs} />

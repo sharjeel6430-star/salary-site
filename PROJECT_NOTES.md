@@ -183,3 +183,17 @@
 - NOT fixed in v22 (see AUDIT_V22.md): Ofgem Jan–Mar 2027 cap (announced 25 Nov 2026 — update after publication, do not use forecasts); ONS October 2026 rents (headline only — city 1-bed figures need the local dataset); NHS calculator Scotland path (uses England AfC bands/pension tiers — needs Scotland data, not a constant change); SSP rounding (1p, secondary source only); apex→www redirect (needs a Cloudflare rule/live check); 285 templated pages in the sitemap (likely driver of 46 discovered-not-indexed).
 - Changelog entry (correction + the v21 update entry now has a correction entry above it). Sitemap: /child-benefit-calculator dated 2026-11-24; 237 changed pages asserted in tests/lastModified.test.ts. LAST_REVIEWED still 24 November 2026.
 - 154 tests, 352 HTML files. Includes v13–v21.
+
+## v30, 18 Dec 2026: live v29.3 ported into the source + SEO fixes
+- v29.3 (live since 15 Dec) existed only as an upload zip. v30 (branch `v30`, from `v29`) carries its changes into the
+  source: the narrower noindex set (lib/seoTiers.ts, 63 templated pages; take-home pages indexed), the six UK money tools
+  indexed again but kept off the homepage grid (HIDDEN_FROM_HOME in lib/tools.ts), sharjeel@ contact email, the homepage
+  title, and the 20 contextual homepage links (lib/homeLinks.ts). A build of v30 without the fixes matched the live zip page for page.
+- Fixes: threshold freeze charts and data pack restored (scripts/freeze-charts.py writes them from the CSVs); broken
+  author photo hidden until public/sharjeel.jpg exists; 48 descriptions cut to 960px; intro links moved below the first
+  200 words on the hourly template and the three hubs; related links added on 13 thin-linked pages; a closing summary line
+  with the page keyword on every salary, hourly, take-home, NHS band and calculator page (lib/closingLine.ts).
+- Deploys: push to `v30` (or any v-branch / seo-tiering) = preview via GitHub Actions. Push the tested commit to the
+  `production` branch = LIVE (deploy-production.yml, wrangler --branch=main). Secrets: CLOUDFLARE_API_TOKEN (Pages Edit),
+  CLOUDFLARE_ACCOUNT_ID.
+- Local audit: /home/claude/audit/audit.py (not in repo) checks titles/descriptions in px, links in the first 200 words, orphans, broken links and images.

@@ -22,8 +22,7 @@ export default function HourlyIndex() {
       <Byline />
       <p className="lead">
         {hub.lead} This table converts every hourly rate to an annual salary based on 37.5 hours a week and 52 paid weeks.
-        Click a rate for the full breakdown, or use the <Link href="/hourly-to-salary">hourly wage calculator</Link> for your
-        exact hours.
+        Click a rate for the full breakdown.
       </p>
       <div className="table-wrap">
         <table className="breakdown compact">
@@ -51,6 +50,9 @@ export default function HourlyIndex() {
           </tbody>
         </table>
       </div>
+      <p>
+        Not on a 37.5-hour week? Use the <Link href="/hourly-to-salary">hourly wage calculator</Link> for your exact hours.
+      </p>
       <div className="prose">
         <h2>Frequently asked questions</h2>
         <Faqs faqs={hub.faqs} />

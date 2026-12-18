@@ -7,11 +7,13 @@ import { pageInfo } from "@/lib/pageInfo";
 import { SOURCES, LAST_REVIEWED } from "@/lib/sources";
 import { TOOLS } from "@/lib/tools";
 import { HOME_LINKS } from "@/lib/homeLinks";
+import { closingLine } from "@/lib/closingLine";
 
 export function PageFooterInfo() {
   const path = usePathname() || "/";
   const info = pageInfo(path);
   const home = HOME_LINKS[path];
+  const closing = closingLine(path);
   if (!info) return null;
   const tools = info.related.map((h) => TOOLS.find((t) => t.href === h)).filter((t): t is (typeof TOOLS)[number] => !!t);
   const sources = info.sources.map((id) => SOURCES.find((s) => s.id === id)).filter((s): s is (typeof SOURCES)[number] => !!s);
@@ -56,6 +58,7 @@ export function PageFooterInfo() {
           {home[2]}
         </p>
       )}
+      {closing && <p className="page-summary">{closing}</p>}
     </aside>
   );
 }

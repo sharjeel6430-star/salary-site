@@ -1,3 +1,4 @@
+import { MONTHLY_TARGETS, monthlyPath } from "./reverse.ts";
 // Real "last updated" dates for the sitemap. Pages whose content changed get the date of that change; everything
 // else keeps the date of the last site-wide release. Update this when content changes, rather than stamping every
 // page with the build time (which tells Google nothing).
@@ -78,6 +79,17 @@ const CHANGED_2026_12_10 = [
   ...TIER_HOURLY_PAGES.map((r) => hourlyPath(r)),
 ];
 
+// v30 (18 Dec 2026): SEO fixes on top of live v29.3. A closing summary line on every salary, hourly, take-home, NHS band
+// and calculator page; descriptions cut to 960px; intro links moved below the first 200 words; related links added;
+// threshold freeze charts and data pack restored.
+const CHANGED_2026_12_18 = [
+  "/", "/about", "/capital-gains-tax-calculator", "/child-benefit-calculator", "/company-car-tax-calculator", "/compare-salaries", "/corporation-tax-calculator", "/data/uk-take-home-pay-2026-27", "/dividend-tax-calculator", "/doctor-take-home-pay-calculator", "/electric-car-salary-sacrifice-calculator", "/fuel-cost-calculator", "/guides/executor-six-month-budget", "/guides/paye", "/guides/tax-code-1257l", "/guides/tax-year-dates", "/hourly", "/hourly-to-salary", "/methodology", "/mileage-calculator", "/minimum-wage-calculator", "/monthly-salary-calculator", "/mortgage-calculator", "/national-insurance-calculator", "/net-to-gross-salary-calculator", "/nhs-take-home-pay-calculator", "/payslip-checker", "/pension-calculator", "/pro-rata-holiday-calculator", "/pro-rata-salary-calculator", "/redundancy-pay-calculator", "/research/income-tax-threshold-freeze-2026", "/salary", "/salary-sacrifice-calculator", "/scotland-salary-calculator", "/self-employed-tax-calculator", "/stamp-duty-calculator", "/statutory-sick-pay-calculator", "/take-home", "/teacher-take-home-pay-calculator",
+  ...NHS_BANDS.map((b) => `/nhs-pay-bands/${b.slug}`),
+  ...SALARY_PAGES.map((n) => salaryPath(n)),
+  ...HOURLY_RATES.map((r) => hourlyPath(r)),
+  ...MONTHLY_TARGETS.map(monthlyPath),
+];
+
 const DATES: Record<string, string> = {
   ...Object.fromEntries(CHANGED_2026_11_19.map((p) => [p, "2026-11-19"])),
   ...Object.fromEntries(CHANGED_2026_11_20.map((p) => [p, "2026-11-20"])),
@@ -86,6 +98,7 @@ const DATES: Record<string, string> = {
   ...Object.fromEntries(CHANGED_2026_11_25.map((p) => [p, "2026-11-25"])),
   ...Object.fromEntries(CHANGED_2026_12_10.map((p) => [p, "2026-12-10"])),
   ...Object.fromEntries(CHANGED_2026_12_12.map((p) => [p, "2026-12-12"])),
+  ...Object.fromEntries(CHANGED_2026_12_18.map((p) => [p, "2026-12-18"])),
 };
 
 export function lastModified(path: string): Date {

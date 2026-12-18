@@ -174,6 +174,12 @@ export default function RedundancyPage() {
           <Link href="/pension-calculator">pension calculator</Link>.
         </p>
 
+        <p>
+
+          Leaving your job? The <Link href="/guides/p45">P45 guide</Link> explains what your employer must give you and what to do with it.
+
+        </p>
+
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
         <p className="muted">

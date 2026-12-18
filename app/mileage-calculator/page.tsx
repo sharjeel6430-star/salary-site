@@ -157,6 +157,12 @@ export default function Page() {
           pay, try the <Link href="/">take home pay calculator</Link>.
         </p>
 
+        <p>
+
+          Have a company car instead? The <Link href="/company-car-tax-calculator">company car tax calculator</Link> shows the benefit-in-kind tax you pay.
+
+        </p>
+
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
       </div>

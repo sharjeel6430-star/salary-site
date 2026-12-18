@@ -28,7 +28,7 @@ export default function AuthorPage() {
             jobTitle: AUTHOR.jobTitle,
             worksFor: { "@id": ORG_ID },
             url: `${SITE_URL}${AUTHOR.path}`,
-            image: `${SITE_URL}${AUTHOR.image}`,
+            ...(AUTHOR.image ? { image: `${SITE_URL}${AUTHOR.image}` } : {}),
             sameAs: [AUTHOR.linkedin],
             alumniOf: { "@type": "CollegeOrUniversity", name: "Bahauddin Zakariya University" },
             hasCredential: { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "MBA in Marketing" },
@@ -38,7 +38,7 @@ export default function AuthorPage() {
       />
       <div className="author-head">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={AUTHOR.image} alt={`${AUTHOR.name}, founder of ${SITE_NAME}`} width={120} height={120} className="author-photo" />
+        {AUTHOR.image && <img src={AUTHOR.image} alt={`${AUTHOR.name}, founder of ${SITE_NAME}`} width={120} height={120} className="author-photo" />}
         <div>
           <h1>{AUTHOR.name}</h1>
           <p className="lead">

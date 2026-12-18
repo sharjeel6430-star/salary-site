@@ -62,7 +62,11 @@ export default function About() {
       <p>
         The calculations are covered by automated tests that compare results against worked examples taken from the
         sources above, such as the exact tax and National Insurance on a given salary. Every change to the site must pass
-        those tests before it goes live.
+        those tests before it goes live. The <Link href="/methodology">methodology page</Link> sets out each step.
+      </p>
+      <p>
+        Everything we publish is free: see <Link href="/calculators">all our calculators</Link> and the{" "}
+        <Link href="/guides">pay and tax guides</Link>.
       </p>
 
       <h2>How often we update</h2>

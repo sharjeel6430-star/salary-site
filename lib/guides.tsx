@@ -139,7 +139,7 @@ export const GUIDES: Guide[] = [
     title: "Tax Code 1257L Explained: What It Means in 2026/27",
     h1: "Tax Code 1257L Explained: What It Means in 2026/27",
     description:
-      "Tax code 1257L means £12,570 tax-free pay in 2026/27. What the number and L mean, emergency codes W1, M1 and X, other codes, and how to fix a wrong one.",
+      "Tax code 1257L means £12,570 tax-free pay in 2026/27. What the number and L mean, emergency codes W1, M1 and X, and how to fix a wrong code.",
     lead: "Tax code 1257L is the most common UK tax code. It tells your employer you can earn £12,570 tax-free in 2026/27, which is £1,047.50 a month, before Income Tax starts.",
     markdown: "tax-code-1257l.md",
   },
@@ -148,7 +148,7 @@ export const GUIDES: Guide[] = [
     title: "Tax Year Dates 2026/27: Key UK Tax Deadlines",
     h1: "Tax Year Dates 2026/27: When the UK Tax Year Starts and Ends",
     description:
-      "Tax year dates for 2026/27: the UK tax year runs from 6 April 2026 to 5 April 2027. Every key date, from P60s and Self Assessment to MTD quarterly updates.",
+      "Tax year dates 2026/27: the UK tax year runs from 6 April 2026 to 5 April 2027. Every key date, from P60s and Self Assessment to MTD quarterly updates.",
     lead: "The UK tax year runs from 6 April to 5 April. These are the tax year dates and deadlines for 2026/27 and 2027/28, from P60s and payments on account to Self Assessment and Making Tax Digital.",
     markdown: "tax-year-dates.md",
   },
@@ -166,7 +166,7 @@ export const GUIDES: Guide[] = [
     title: "PAYE Explained 2026/27: How Pay As You Earn Works",
     h1: "PAYE Explained 2026/27: How Pay As You Earn Works",
     description:
-      "PAYE explained for 2026/27: how Pay As You Earn takes Income Tax and National Insurance from your pay, how tax codes work, and how to check it is right.",
+      "PAYE explained for 2026/27: how Pay As You Earn takes Income Tax and National Insurance from your pay, how tax codes work, and how to check it.",
     lead: "PAYE (Pay As You Earn) is how Income Tax and National Insurance come out of your wages before you're paid. This guide shows how it works on each payday in 2026/27.",
     markdown: "paye.md",
   },
@@ -174,7 +174,7 @@ export const GUIDES: Guide[] = [
     slug: "executor-six-month-budget",
     title: "The Real Cost of Being an Executor: A Six-Month Budget",
     description:
-      "Being an executor can cost real money before the estate pays anything back: probate fees, Inheritance Tax deadlines and the running costs of an empty home.",
+      "Being an executor can cost money before the estate pays anything back: probate fees, Inheritance Tax deadlines and the running costs of an empty home.",
     lead: "Being an executor is unpaid work that can cost real money before the estate pays anything back. This guide sets out the first six months in order, with the figures GOV.UK gives, so you can plan the cash you may need to find and when.",
     markdown: "executor-six-month-budget.md",
     guest: {

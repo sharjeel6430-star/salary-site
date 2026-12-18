@@ -172,6 +172,12 @@ export default function SickPayPage() {
           To see a full year&apos;s pay after tax, use the <Link href="/">take home pay calculator</Link>.
         </p>
 
+        <p>
+
+          To see how a month on sick pay changes your take-home, use the <Link href="/monthly-salary-calculator">monthly salary calculator</Link>.
+
+        </p>
+
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
       </div>

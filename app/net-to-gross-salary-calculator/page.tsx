@@ -68,6 +68,9 @@ export default function NetToGrossPage() {
         <p>
           Already know your salary? Use the <Link href="/">take home pay calculator</Link> instead.
         </p>
+        <p>
+          Prefer a ready-made table? See the <Link href="/take-home">salary needed for each monthly take-home</Link> amount, or go the other way with the <Link href="/monthly-salary-calculator">monthly salary calculator</Link>.
+        </p>
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
       </div>

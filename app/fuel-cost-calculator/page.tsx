@@ -146,6 +146,12 @@ export default function Page() {
           the journey is for work rather than your commute, see what you can claim with the <Link href="/mileage-calculator">mileage calculator</Link>.
         </p>
 
+        <p>
+
+          Thinking about an electric car through work? The <Link href="/electric-car-salary-sacrifice-calculator">EV salary sacrifice calculator</Link> shows what one costs after tax and NI savings.
+
+        </p>
+
         <h2>Frequently asked questions</h2>
         <Faqs faqs={faqs} />
       </div>

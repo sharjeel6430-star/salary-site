@@ -1,12 +1,13 @@
 # Git-based deploy for the Cloudflare Pages project "uksalarycalculator".
-# Every push to seo-tiering builds the site and uploads it as a PREVIEW deployment (its own URL).
-# It never touches production: the main branch is not in this workflow.
+# Every push to seo-tiering or a version branch (v30, v31, ...) builds the site and uploads it as a PREVIEW
+# deployment with its own URL (https://<branch>.uksalarycalculator-be7.pages.dev).
+# It never touches production: main and production are not in this workflow (see deploy-production.yml).
 # Needs two repository secrets: CLOUDFLARE_API_TOKEN (Pages:Edit) and CLOUDFLARE_ACCOUNT_ID.
 name: Deploy preview (Cloudflare Pages)
 
 on:
   push:
-    branches: [seo-tiering]
+    branches: [seo-tiering, "v[0-9]*"]
   workflow_dispatch:
 
 permissions:
@@ -37,4 +38,4 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy out --project-name=uksalarycalculator --branch=seo-tiering
+          command: pages deploy out --project-name=uksalarycalculator --branch=${{ github.ref_name }}

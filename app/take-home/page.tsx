@@ -21,8 +21,7 @@ export default function TakeHomeIndex() {
       <h1>Monthly take-home pay: salary needed</h1>
       <Byline />
       <p className="lead">
-        {hub.lead} Pick the amount you want to take home each month to see the salary you need. Or enter any amount in the{" "}
-        <Link href="/net-to-gross-salary-calculator">net to gross salary calculator</Link>.
+        {hub.lead} Pick the amount you want to take home each month to see the salary you need.
       </p>
       <ul className="link-grid">
         {MONTHLY_TARGETS.map((m) => (
@@ -33,6 +32,10 @@ export default function TakeHomeIndex() {
           </li>
         ))}
       </ul>
+      <p>
+        Your target isn&apos;t listed? Enter any monthly amount in the{" "}
+        <Link href="/net-to-gross-salary-calculator">net to gross salary calculator</Link>.
+      </p>
       <h2>Frequently asked questions</h2>
       <Faqs faqs={hub.faqs} />
     </div>
