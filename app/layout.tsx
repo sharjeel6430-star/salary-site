@@ -124,6 +124,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/terms">Terms of use</Link>
             </nav>
           </div>
+          <div className="container footer-badges">
+            <a href="https://openhunts.com" target="_blank" rel="noopener" title="OpenHunts Club">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                alt="OpenHunts Club Member"
+                src="https://cdn.openhunts.com/badges/club.webp"
+                width={130}
+                height={28}
+                style={{ width: 130, height: "auto" }}
+                loading="lazy"
+              />
+            </a>
+          </div>
         </footer>
       </body>
     </html>
