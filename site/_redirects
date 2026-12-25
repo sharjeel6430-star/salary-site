@@ -403,3 +403,6 @@
 /nhs-pay-bands/band-8c /nhs-pay-bands#band-8c 301
 /nhs-pay-bands/band-8d /nhs-pay-bands#band-8d 301
 /nhs-pay-bands/band-9 /nhs-pay-bands#band-9 301
+# v54: take home pay calculator merged into the homepage; any other old salary guide goes to job salaries
+/take-home-pay-calculator / 301
+/salary-guides/* /job-salary 301
