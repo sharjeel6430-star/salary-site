@@ -23,22 +23,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-
-      - run: npm ci
-
-      - name: Test
-        run: npm test
-
-      - name: Build static export
-        run: npm run build
+      - name: Check the site (links, redirects, sitemap)
+        run: python3 scripts/check_site.py
 
       - name: Upload to Cloudflare Pages production
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy out --project-name=uksalarycalculator --branch=main
+          workingDirectory: site
+          command: pages deploy . --project-name=uksalarycalculator --branch=main

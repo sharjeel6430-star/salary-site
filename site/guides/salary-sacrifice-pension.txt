@@ -1,0 +1,143 @@
+1:"$Sreact.fragment"
+2:I[2619,["2619","static/chunks/2619-3c9e02e22d10480a.js","3879","static/chunks/3879-6971926cb06d2149.js","7054","static/chunks/app/guides/%5Bslug%5D/page-822eb1acc9df7511.js"],""]
+3:I[5879,["2619","static/chunks/2619-3c9e02e22d10480a.js","3879","static/chunks/3879-6971926cb06d2149.js","7177","static/chunks/app/layout-1812a5f8284a257e.js"],"SiteSearch"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+6:I[4533,["2619","static/chunks/2619-3c9e02e22d10480a.js","3879","static/chunks/3879-6971926cb06d2149.js","7177","static/chunks/app/layout-1812a5f8284a257e.js"],"PageFooterInfo"]
+d:I[7150,[],""]
+:HL["/_next/static/css/04b1a3bf3db4a62b.css","style"]
+0:{"P":null,"b":"g5f626kIWpBU5pD6Zr4OW","p":"","c":["","guides","salary-sacrifice-pension"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","salary-sacrifice-pension","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/04b1a3bf3db4a62b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-GB","children":[["$","head",null,{"children":[["$","script",null,{"async":true,"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9421649089099149","crossOrigin":"anonymous"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://www.uksalarytools.co.uk/#org\",\"name\":\"UK Salary Tools\",\"url\":\"https://www.uksalarytools.co.uk/\",\"email\":\"sharjeel@uksalarytools.co.uk\",\"logo\":\"https://www.uksalarytools.co.uk/logo.png\",\"founder\":{\"@type\":\"Person\",\"@id\":\"https://www.uksalarytools.co.uk/author/sharjeel#person\",\"name\":\"Sharjeel\",\"url\":\"https://www.uksalarytools.co.uk/author/sharjeel\",\"sameAs\":[\"https://www.linkedin.com/in/sharjeel-iqbal-75a7147b/\"]},\"publishingPrinciples\":\"https://www.uksalarytools.co.uk/methodology\",\"correctionsPolicy\":\"https://www.uksalarytools.co.uk/methodology#corrections\"}"}}],["$","script",null,{"src":"https://analytics.ahrefs.com/analytics.js","data-key":"qrolBqRnN9YOtz7DK4DOdw","async":true}]]}],["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"site-header","children":[["$","div",null,{"className":"container header-inner","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"UK Salary Tools home","children":[["$","svg",null,{"className":"$undefined","viewBox":"15 0 30 30","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","focusable":"false","children":[["$","clipPath",null,{"id":"uf-s","children":["$","path",null,{"d":"M0,0 v30 h60 v-30 z"}]}],["$","clipPath",null,{"id":"uf-t","children":["$","path",null,{"d":"M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"}]}],["$","g",null,{"clipPath":"url(#uf-s)","children":[["$","path",null,{"d":"M0,0 v30 h60 v-30 z","fill":"#012169"}],["$","path",null,{"d":"M0,0 L60,30 M60,0 L0,30","stroke":"#fff","strokeWidth":"6"}],["$","path",null,{"d":"M0,0 L60,30 M60,0 L0,30","clipPath":"url(#uf-t)","stroke":"#C8102E","strokeWidth":"4"}],["$","path",null,{"d":"M30,0 v30 M0,15 h60","stroke":"#fff","strokeWidth":"10"}],["$","path",null,{"d":"M30,0 v30 M0,15 h60","stroke":"#C8102E","strokeWidth":"6"}]]}]]}],["$","span",null,{"children":["UK Salary Tools",["$","small",null,{"children":"2026/27 UK tax year"}]]}]]}],["$","$L3",null,{}],["$","nav",null,{"aria-label":"Main","children":[["$","$L2",null,{"href":"/","children":"Salary calculator"}],["$","$L2",null,{"href":"/scotland-salary-calculator","children":"Scotland"}],["$","$L2",null,{"href":"/nhs-take-home-pay-calculator","children":"NHS"}],["$","$L2",null,{"href":"/compare-salaries","children":"Compare"}],["$","$L2",null,{"href":"/teacher-take-home-pay-calculator","children":"Teachers"}],["$","$L2",null,{"href":"/pro-rata-salary-calculator","children":"Pro rata"}],["$","$L2",null,{"href":"/hourly-to-salary","children":"Hourly"}],["$","$L2",null,{"href":"/guides","children":"Guides"}],["$","$L2",null,{"href":"/calculators","children":"All tools"}]]}]]}],["$","div",null,{"className":"flag-ribbon"}]]}],["$","main",null,{"id":"main","className":"container","children":[["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"prose","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"Sorry, we couldn't find that page."}],["$","p",null,{"children":["$","$L2",null,{"href":"/","children":"Go to the salary calculator →"}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L6",null,{}]]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"flag-ribbon"}],["$","div",null,{"className":"container footer-inner","children":[["$","div",null,{"children":[["$","strong",null,{"children":"UK Salary Tools"}],["$","p",null,{"className":"muted","children":["Free UK salary, tax and take-home pay calculators for 2026/27",". Figures are estimates for guidance only and are not financial advice."]}],["$","p",null,{"className":"nations","children":"Covering England · Scotland · Wales · Northern Ireland"}]]}],"$L7"]}],["$","div",null,{"className":"container","children":["$","p",null,{"className":"operator","children":["UK Salary Tools is operated by Evergreen Emirates LLC, 8 The Green, Dover, DE 19901, USA · ",["$","a",null,{"href":"mailto:sharjeel@uksalarytools.co.uk","children":"sharjeel@uksalarytools.co.uk"}]]}]}],"$L8"]}]]}]]}]]}],{"children":["guides","$L9",{"children":[["slug","salary-sacrifice-pension","d"],"$La",{"children":["__PAGE__","$Lb",{},null,false]},null,false]},null,false]},null,false],"$Lc",false]],"m":"$undefined","G":["$d",[]],"s":false,"S":true}
+f:I[4431,[],"OutletBoundary"]
+11:I[5278,[],"AsyncMetadataOutlet"]
+13:I[4431,[],"ViewportBoundary"]
+15:I[4431,[],"MetadataBoundary"]
+16:"$Sreact.suspense"
+7:["$","nav",null,{"aria-label":"Footer","children":[["$","$L2",null,{"href":"/salary","children":"All salaries after tax"}],["$","$L2",null,{"href":"/nhs-pay-bands","children":"NHS pay bands 2026/27"}],["$","$L2",null,{"href":"/hourly","children":"Hourly rates after tax"}],["$","$L2",null,{"href":"/take-home","children":"Monthly take-home to salary"}],["$","$L2",null,{"href":"/guides/uk-tax-bands-2026-27","children":"Tax brackets 2026/27"}],["$","$L2",null,{"href":"/minimum-wage-calculator","children":"Minimum wage 2026"}],["$","$L2",null,{"href":"/salary-needed-to-live-uk-cities","children":"Salary needed by city"}],[["$","$L2",null,{"href":"/take-home-pay-calculator","children":"Take home pay calculator"}],["$","$L2",null,{"href":"/calculators","children":"All calculators"}]],["$","$L2",null,{"href":"/about","children":"About"}],["$","$L2",null,{"href":"/methodology","children":"How we calculate"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","$L2",null,{"href":"/privacy","children":"Privacy"}],["$","$L2",null,{"href":"/terms","children":"Terms of use"}],["$","$L2",null,{"href":"/editorial-policy","children":"Editorial policy"}],["$","$L2",null,{"href":"/cookie-policy","children":"Cookie policy"}],["$","$L2",null,{"href":"/accessibility","children":"Accessibility"}],["$","$L2",null,{"href":"/accuracy","children":"Accuracy"}],["$","$L2",null,{"href":"/glossary","children":"Glossary"}],["$","$L2",null,{"href":"/job-salary","children":"Salary guides"}]]}]
+8:["$","div",null,{"className":"container footer-badges","children":[["$","a",null,{"href":"https://openhunts.com","target":"_blank","rel":"noopener","title":"OpenHunts Club","children":["$","img",null,{"alt":"OpenHunts Club Member","src":"https://cdn.openhunts.com/badges/club.webp","width":130,"height":28,"style":{"width":130,"height":"auto"},"loading":"lazy"}]}],["$","span",null,{"style":{"display":"inline-block","maxWidth":110,"verticalAlign":"middle","marginLeft":10},"children":["$","a",null,{"href":"https://saascity.io","target":"_blank","rel":"noopener","children":["$","img",null,{"src":"https://saascity.io/badges/featured-light.svg","alt":"Featured on SaaSCity","width":150,"height":54,"style":{"maxWidth":"100%","height":"auto","display":"block"}}]}]}],["$","span",null,{"style":{"display":"inline-block","maxWidth":130,"verticalAlign":"middle","marginLeft":10},"children":["$","span",null,{"style":{"display":"inline-block","textAlign":"center","fontFamily":"system-ui,sans-serif","lineHeight":1},"children":[["$","a",null,{"href":"https://tools.launchllama.co/products/uk-salary-tools","target":"_blank","rel":"noopener noreferrer","style":{"display":"block","lineHeight":0},"children":["$","img",null,{"src":"https://tools.launchllama.co/featured-badge-white.jpg?v=5","alt":"Launch Llama Tools","width":200,"height":52,"style":{"display":"block","border":0,"maxWidth":"100%","height":"auto"}}]}],["$","a",null,{"href":"https://mcpshelf.co/?utm_source=badge&utm_medium=referral","target":"_blank","rel":"noopener noreferrer","style":{"display":"block","marginTop":-2,"paddingTop":0,"fontSize":7,"fontWeight":600,"color":"#888","textDecoration":"none","lineHeight":1,"letterSpacing":"0.02em"},"children":"Launch MCP"}]]}]}]]}]
+9:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+b:["$","$1","c",{"children":["$Le",null,["$","$Lf",null,{"children":["$L10",["$","$L11",null,{"promise":"$@12"}]]}]]}]
+c:["$","$1","h",{"children":[null,[["$","$L13",null,{"children":"$L14"}],null],["$","$L15",null,{"children":["$","div",null,{"hidden":true,"children":["$","$16",null,{"fallback":null,"children":"$L17"}]}]}]]}]
+19:I[2987,["2619","static/chunks/2619-3c9e02e22d10480a.js","3879","static/chunks/3879-6971926cb06d2149.js","7054","static/chunks/app/guides/%5Bslug%5D/page-822eb1acc9df7511.js"],"Byline"]
+18:T6ff,[{"@context":"https://schema.org","@type":"Article","headline":"Salary Sacrifice vs Net Pay vs Relief at Source: Which Pension Saves More?","description":"How the three ways of paying into a workplace pension affect your tax, NI, student loan and take-home pay, with 2026/27 examples.","mainEntityOfPage":"https://www.uksalarytools.co.uk/guides/salary-sacrifice-pension","author":{"@id":"https://www.uksalarytools.co.uk/author/sharjeel#person"},"publisher":{"@id":"https://www.uksalarytools.co.uk/#org"},"dateModified":"2026-11-24"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.uksalarytools.co.uk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://www.uksalarytools.co.uk/guides"},{"@type":"ListItem","position":3,"name":"Salary Sacrifice vs Net Pay vs Relief at Source","item":"https://www.uksalarytools.co.uk/guides/salary-sacrifice-pension"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is salary sacrifice worth it for basic-rate taxpayers?","acceptedAnswer":{"@type":"Answer","text":"Usually, yes. You save 28p in every pound (20% tax + 8% NI), or 37p with a Plan 2 or Plan 5 student loan, versus 20p with net pay or relief at source."}},{"@type":"Question","name":"Does salary sacrifice affect my State Pension?","acceptedAnswer":{"@type":"Answer","text":"Not as long as your remaining salary stays above the Lower Earnings Limit, so the year still counts as a qualifying year."}},{"@type":"Question","name":"Can I salary sacrifice a bonus?","acceptedAnswer":{"@type":"Answer","text":"Many employers allow bonus sacrifice. It's especially valuable if the bonus would push you over £50,270, £60,000 or £100,000."}}]}]1a:T1660,<p>Every workplace pension gets tax relief, but <em>how</em> your employer takes your contribution decides whether you also save National Insurance and student loan repayments. Your payslip or pension provider will tell you which method you&#39;re on.</p>
+<h2>The three methods</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>How it works</th>
+<th>Saves Income Tax?</th>
+<th>Saves NI?</th>
+<th>Saves student loan?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Salary sacrifice</strong></td>
+<td>You agree to a lower salary; your employer pays the difference into your pension</td>
+<td>Yes</td>
+<td><strong>Yes</strong></td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td><strong>Net pay arrangement</strong></td>
+<td>Contribution is taken from your pay before Income Tax</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td><strong>Relief at source</strong></td>
+<td>Contribution is taken after tax; the provider claims 20% back from HMRC and adds it to your pot</td>
+<td>Yes (20% automatic; higher rate claimed via Self Assessment)</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody></table></div>
+<h2>Example: 5% of £40,000 (basic-rate taxpayer, England)</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Goes into pension</th>
+<th>Yearly take-home</th>
+<th>Cost to you</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>No pension</td>
+<td>£0</td>
+<td>£32,319.60</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Salary sacrifice</strong></td>
+<td>£2,000</td>
+<td><strong>£30,879.60</strong></td>
+<td>£1,440</td>
+</tr>
+<tr>
+<td>Net pay</td>
+<td>£2,000</td>
+<td>£30,719.60</td>
+<td>£1,600</td>
+</tr>
+<tr>
+<td>Relief at source</td>
+<td>£2,000 (you pay £1,600, HMRC adds £400)</td>
+<td>£30,719.60</td>
+<td>£1,600</td>
+</tr>
+</tbody></table></div>
+<p>Salary sacrifice leaves you <strong>£160 a year better off</strong> here. That&#39;s the 8% NI on £2,000. With a Plan 2 student loan, you&#39;d save another 9% (£180), so the gap becomes £340.</p>
+<h2>Example: 5% of £60,000 (higher-rate taxpayer)</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Goes into pension</th>
+<th>Cost to you</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Salary sacrifice</strong></td>
+<td>£3,000</td>
+<td><strong>£1,740</strong> (saves 40% tax + 2% NI)</td>
+</tr>
+<tr>
+<td>Net pay</td>
+<td>£3,000</td>
+<td>£1,800</td>
+</tr>
+<tr>
+<td>Relief at source</td>
+<td>£3,000</td>
+<td>£2,400 at first, falling to £1,800 <em>only if you claim</em> the extra 20% through Self Assessment</td>
+</tr>
+</tbody></table></div>
+<p>Many higher-rate taxpayers on relief-at-source schemes <strong>never claim the extra relief</strong>. If that&#39;s you, you can claim it for the current year and the previous four tax years.</p>
+<h2>When salary sacrifice saves even more</h2>
+<ul>
+<li><strong>£60,000–£80,000 with children:</strong> sacrifice reduces your <em>adjusted net income</em>, which reduces the High Income Child Benefit Charge. Your effective saving can exceed 50%. See the <a href="/child-benefit-calculator">Child Benefit calculator</a>.</li>
+<li><strong>£100,000–£125,140:</strong> each pound you sacrifice recovers Personal Allowance, saving an effective 62% (60% tax + 2% NI). It can also keep you under £100,000 for tax-free childcare and funded childcare hours.</li>
+<li><strong>Employer NI share:</strong> some employers add part or all of their 15% NI saving to your pension. Ask HR whether yours does.</li>
+</ul>
+<h2>Downsides to check</h2>
+<ul>
+<li><strong>Your official salary is lower.</strong> That can reduce mortgage affordability calculations, life cover linked to salary, and statutory payments such as Statutory Maternity Pay.</li>
+<li><strong>Minimum wage floor:</strong> you can&#39;t sacrifice pay below the National Minimum Wage.</li>
+<li><strong>Low earners on net pay:</strong> if you earn under the £12,570 Personal Allowance, a net pay scheme gives no tax relief through your pay. From 2024/25, HMRC makes a separate top-up, the low earner&#39;s pension payment, to make up the difference. Relief at source adds 20% automatically.</li>
+<li><strong>The April 2029 change:</strong> from 6 April 2029, only the first <strong>£2,000 a year</strong> of pension salary sacrifice will be exempt from NI. Contributions above that will still save Income Tax, but not NI.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<p><strong>Is salary sacrifice worth it for basic-rate taxpayers?</strong> Usually, yes. You save 28p in every pound (20% tax + 8% NI), or 37p with a Plan 2 or Plan 5 student loan, versus 20p with net pay or relief at source.</p>
+<p><strong>Does salary sacrifice affect my State Pension?</strong> Not as long as your remaining salary stays above the Lower Earnings Limit, so the year still counts as a qualifying year.</p>
+<p><strong>Can I salary sacrifice a bonus?</strong> Many employers allow bonus sacrifice. It&#39;s especially valuable if the bonus would push you over £50,270, £60,000 or £100,000.</p>
+<p>Try your own figures in the <a href="/salary-sacrifice-calculator">salary sacrifice calculator</a> or the <a href="/pension-calculator">pension calculator</a>.</p>
+<p><em>Sources: <a href="https://www.gov.uk/tax-on-your-private-pension" target="_blank" rel="noopener noreferrer">GOV.UK – Tax on your private pension contributions</a>; <a href="https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye" target="_blank" rel="noopener noreferrer">GOV.UK – Salary sacrifice for employers</a>; <a href="https://www.gov.uk/government/publications/changes-to-salary-sacrifice-for-pensions-from-april-2029" target="_blank" rel="noopener noreferrer">GOV.UK – Changes to salary sacrifice for pensions from April 2029</a>.</em></p>
+e:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$18"}}],["$","nav",null,{"className":"breadcrumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," › ",["$","$L2",null,{"href":"/guides","children":"Guides"}]]}],["$","article",null,{"className":"prose","children":[["$","h1",null,{"children":"Salary Sacrifice vs Net Pay vs Relief at Source: Which Pension Saves More?"}],["$","$L19",null,{}],["$","p",null,{"className":"lead","children":"How the three ways of paying into a workplace pension affect your Income Tax, National Insurance, student loan and take-home pay, with 2026/27 examples at £40,000 and £60,000."}],"$undefined",["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$1a"}}],"$L1b"]}]]
+1b:["$","p",null,{"children":["$","$L2",null,{"href":"/","children":"← Back to the salary calculator"}]}]
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#012169"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0b1324"}]]
+10:null
+1c:I[622,[],"IconMark"]
+12:{"metadata":[["$","title","0",{"children":"Salary Sacrifice vs Net Pay vs Relief at Source"}],["$","meta","1",{"name":"description","content":"How the three ways of paying into a workplace pension affect your tax, NI, student loan and take-home pay, with 2026/27 examples."}],["$","meta","2",{"name":"application-name","content":"UK Salary Tools"}],["$","meta","3",{"name":"google-adsense-account","content":"ca-pub-9421649089099149"}],["$","link","4",{"rel":"canonical","href":"https://www.uksalarytools.co.uk/guides/salary-sacrifice-pension"}],["$","meta","5",{"property":"og:title","content":"Salary Sacrifice vs Net Pay vs Relief at Source"}],["$","meta","6",{"property":"og:description","content":"How the three ways of paying into a workplace pension affect your tax, NI, student loan and take-home pay, with 2026/27 examples."}],["$","meta","7",{"property":"og:image","content":"https://www.uksalarytools.co.uk/og-image.png"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Salary Sacrifice vs Net Pay vs Relief at Source"}],["$","meta","11",{"name":"twitter:description","content":"How the three ways of paying into a workplace pension affect your tax, NI, student loan and take-home pay, with 2026/27 examples."}],["$","meta","12",{"name":"twitter:image","content":"https://www.uksalarytools.co.uk/og-image.png"}],["$","link","13",{"rel":"icon","href":"/icon.svg?4f20eaeb21caaf61","type":"image/svg+xml","sizes":"any"}],["$","$L1c","14",{}]],"error":null,"digest":"$undefined"}
+17:"$12:metadata"

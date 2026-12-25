@@ -1,0 +1,293 @@
+1:"$Sreact.fragment"
+2:I[2619,["2619","static/chunks/2619-3c9e02e22d10480a.js","9868","static/chunks/9868-c57ae06a503b540e.js","6081","static/chunks/6081-a7e00d88d5a51ed7.js","7054","static/chunks/app/guides/%5Bslug%5D/page-fefd78424e18834e.js"],""]
+3:I[5879,["2619","static/chunks/2619-3c9e02e22d10480a.js","9868","static/chunks/9868-c57ae06a503b540e.js","7177","static/chunks/app/layout-665b7d51a3b15932.js"],"SiteSearch"]
+4:I[1303,["2619","static/chunks/2619-3c9e02e22d10480a.js","9868","static/chunks/9868-c57ae06a503b540e.js","7177","static/chunks/app/layout-665b7d51a3b15932.js"],"AutoBreadcrumbs"]
+5:I[9766,[],""]
+6:I[8924,[],""]
+7:I[5483,["2619","static/chunks/2619-3c9e02e22d10480a.js","9868","static/chunks/9868-c57ae06a503b540e.js","7177","static/chunks/app/layout-665b7d51a3b15932.js"],"PageFooterInfo"]
+10:I[7150,[],""]
+:HL["/_next/static/css/17981709e82966ce.css","style"]
+0:{"P":null,"b":"Kic0ss8_hsqFqGAR1GZb5","p":"","c":["","guides","tax-code-1257l"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","tax-code-1257l","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17981709e82966ce.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-GB","children":[["$","head",null,{"children":[["$","script",null,{"async":true,"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9421649089099149","crossOrigin":"anonymous"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://www.uksalarytools.co.uk/#org\",\"name\":\"UK Salary Tools\",\"url\":\"https://www.uksalarytools.co.uk/\",\"email\":\"sharjeel@uksalarytools.co.uk\",\"logo\":\"https://www.uksalarytools.co.uk/logo.png\",\"founder\":{\"@type\":\"Person\",\"@id\":\"https://www.uksalarytools.co.uk/author/sharjeel#person\",\"name\":\"Sharjeel\",\"url\":\"https://www.uksalarytools.co.uk/author/sharjeel\",\"sameAs\":[\"https://www.linkedin.com/in/sharjeel-iqbal-75a7147b/\"]},\"publishingPrinciples\":\"https://www.uksalarytools.co.uk/methodology\",\"correctionsPolicy\":\"https://www.uksalarytools.co.uk/methodology#corrections\"}"}}],["$","script",null,{"src":"https://analytics.ahrefs.com/analytics.js","data-key":"qrolBqRnN9YOtz7DK4DOdw","async":true}]]}],["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"site-header","children":[["$","div",null,{"className":"container header-inner","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"UK Salary Tools home","children":[["$","svg",null,{"className":"$undefined","viewBox":"15 0 30 30","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","focusable":"false","children":[["$","clipPath",null,{"id":"uf-s","children":["$","path",null,{"d":"M0,0 v30 h60 v-30 z"}]}],["$","clipPath",null,{"id":"uf-t","children":["$","path",null,{"d":"M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"}]}],["$","g",null,{"clipPath":"url(#uf-s)","children":[["$","path",null,{"d":"M0,0 v30 h60 v-30 z","fill":"#012169"}],["$","path",null,{"d":"M0,0 L60,30 M60,0 L0,30","stroke":"#fff","strokeWidth":"6"}],["$","path",null,{"d":"M0,0 L60,30 M60,0 L0,30","clipPath":"url(#uf-t)","stroke":"#C8102E","strokeWidth":"4"}],["$","path",null,{"d":"M30,0 v30 M0,15 h60","stroke":"#fff","strokeWidth":"10"}],["$","path",null,{"d":"M30,0 v30 M0,15 h60","stroke":"#C8102E","strokeWidth":"6"}]]}]]}],["$","span",null,{"children":["UK Salary Tools",["$","small",null,{"children":"2026/27 UK tax year"}]]}]]}],["$","$L3",null,{}],["$","nav",null,{"aria-label":"Main","children":[["$","$L2",null,{"href":"/","children":"Salary calculator"}],["$","$L2",null,{"href":"/scotland-salary-calculator","children":"Scotland"}],["$","$L2",null,{"href":"/nhs-take-home-pay-calculator","children":"NHS"}],["$","$L2",null,{"href":"/compare-salaries","children":"Compare"}],["$","$L2",null,{"href":"/teacher-take-home-pay-calculator","children":"Teachers"}],["$","$L2",null,{"href":"/pro-rata-salary-calculator","children":"Pro rata"}],["$","$L2",null,{"href":"/hourly-to-salary","children":"Hourly"}],["$","$L2",null,{"href":"/guides","children":"Guides"}],["$","$L2",null,{"href":"/calculators","className":"all-tools","children":"All tools"}],["$","$L2",null,{"href":"/calculators","children":"All tools"}]]}]]}],["$","div",null,{"className":"flag-ribbon"}]]}],["$","main",null,{"id":"main","className":"container","children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"prose","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"Sorry, we couldn't find that page."}],["$","p",null,{"children":["$","$L2",null,{"href":"/","children":"Go to the salary calculator →"}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L7",null,{}]]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"flag-ribbon"}],["$","div",null,{"className":"container footer-inner","children":[["$","div",null,{"children":[["$","strong",null,{"children":"UK Salary Tools"}],["$","p",null,{"className":"muted","children":["Free UK salary, tax and take-home pay calculators for 2026/27",". Figures are estimates for guidance only and are not financial advice."]}],"$L8"]}],"$L9"]}],"$La","$Lb"]}]]}]]}]]}],{"children":["guides","$Lc",{"children":[["slug","tax-code-1257l","d"],"$Ld",{"children":["__PAGE__","$Le",{},null,false]},null,false]},null,false]},null,false],"$Lf",false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+12:I[4431,[],"OutletBoundary"]
+14:I[5278,[],"AsyncMetadataOutlet"]
+16:I[4431,[],"ViewportBoundary"]
+18:I[4431,[],"MetadataBoundary"]
+19:"$Sreact.suspense"
+8:["$","p",null,{"className":"nations","children":"Covering England · Scotland · Wales · Northern Ireland"}]
+9:["$","nav",null,{"aria-label":"Footer","children":[["$","$L2",null,{"href":"/salary","children":"All salaries after tax"}],["$","$L2",null,{"href":"/nhs-pay-bands","children":"NHS pay bands 2026/27"}],["$","$L2",null,{"href":"/hourly","children":"Hourly rates after tax"}],["$","$L2",null,{"href":"/take-home","children":"Monthly take-home to salary"}],["$","$L2",null,{"href":"/guides/uk-tax-bands-2026-27","children":"Tax brackets 2026/27"}],["$","$L2",null,{"href":"/minimum-wage-calculator","children":"Minimum wage 2026"}],["$","$L2",null,{"href":"/salary-needed-to-live-uk-cities","children":"Salary needed by city"}],[["$","$L2",null,{"href":"/take-home-pay-calculator","children":"Take home pay calculator"}],["$","$L2",null,{"href":"/calculators","children":"All calculators"}]],["$","$L2",null,{"href":"/about","children":"About"}],["$","$L2",null,{"href":"/methodology","children":"How we calculate"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","$L2",null,{"href":"/privacy","children":"Privacy"}],["$","$L2",null,{"href":"/terms","children":"Terms of use"}],["$","$L2",null,{"href":"/editorial-policy","children":"Editorial policy"}],["$","$L2",null,{"href":"/cookie-policy","children":"Cookie policy"}],["$","$L2",null,{"href":"/accessibility","children":"Accessibility"}],["$","$L2",null,{"href":"/accuracy","children":"Accuracy"}],["$","$L2",null,{"href":"/glossary","children":"Glossary"}],["$","$L2",null,{"href":"/job-salary","children":"Salary guides"}]]}]
+a:["$","div",null,{"className":"container","children":["$","p",null,{"className":"operator","children":["UK Salary Tools is operated by Evergreen Emirates LLC, 8 The Green, Dover, DE 19901, USA ·"," ",["$","a",null,{"href":"mailto:sharjeel@uksalarytools.co.uk","children":"sharjeel@uksalarytools.co.uk"}]]}]}]
+b:["$","div",null,{"className":"container footer-badges","children":[["$","a",null,{"href":"https://openhunts.com","target":"_blank","rel":"noopener","title":"OpenHunts Club","children":["$","img",null,{"alt":"OpenHunts Club Member","src":"https://cdn.openhunts.com/badges/club.webp","width":130,"height":28,"style":{"width":130,"height":"auto"},"loading":"lazy"}]}],["$","a",null,{"href":"https://saascity.io","target":"_blank","rel":"noopener","style":{"maxWidth":110},"children":["$","img",null,{"src":"https://saascity.io/badges/featured-light.svg","alt":"Featured on SaaSCity","width":150,"height":54,"style":{"maxWidth":"100%","height":"auto"},"loading":"lazy"}]}],["$","span",null,{"style":{"maxWidth":130,"textAlign":"center","lineHeight":1},"children":[["$","a",null,{"href":"https://tools.launchllama.co/products/uk-salary-tools","target":"_blank","rel":"noopener noreferrer","children":["$","img",null,{"src":"https://tools.launchllama.co/featured-badge-white.jpg?v=5","alt":"Launch Llama Tools","width":200,"height":52,"style":{"maxWidth":"100%","height":"auto"},"loading":"lazy"}]}],["$","a",null,{"href":"https://mcpshelf.co/?utm_source=badge&utm_medium=referral","target":"_blank","rel":"noopener noreferrer","style":{"fontSize":7,"fontWeight":600,"color":"#888","textDecoration":"none"},"children":"Launch MCP"}]]}]]}]
+c:["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+d:["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+e:["$","$1","c",{"children":["$L11",null,["$","$L12",null,{"children":["$L13",["$","$L14",null,{"promise":"$@15"}]]}]]}]
+f:["$","$1","h",{"children":[null,[["$","$L16",null,{"children":"$L17"}],null],["$","$L18",null,{"children":["$","div",null,{"hidden":true,"children":["$","$19",null,{"fallback":null,"children":"$L1a"}]}]}]]}]
+1b:Tba7,[{"@context":"https://schema.org","@type":"Article","headline":"Tax Code 1257L Explained: What Should My Tax Code Be in 2026/27?","description":"What should my tax code be? For most UK employees in 2026/27 it is 1257L — £12,570 tax-free. Check BR, 0T, K, S and W1/M1 codes and fix a wrong code.","mainEntityOfPage":"https://www.uksalarytools.co.uk/guides/tax-code-1257l","author":{"@id":"https://www.uksalarytools.co.uk/author/sharjeel#person"},"publisher":{"@id":"https://www.uksalarytools.co.uk/#org"},"dateModified":"2026-12-24"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.uksalarytools.co.uk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://www.uksalarytools.co.uk/guides"},{"@type":"ListItem","position":3,"name":"Tax Code 1257L: £12,570 Tax-Free in 2026/27","item":"https://www.uksalarytools.co.uk/guides/tax-code-1257l"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What should my tax code be in 2026/27?","acceptedAnswer":{"@type":"Answer","text":"1257L if you have one job or pension, no taxable benefits and income up to £100,000. It is S1257L in Scotland and C1257L in Wales."}},{"@type":"Question","name":"What tax code should I have on a second job?","acceptedAnswer":{"@type":"Answer","text":"Usually BR, which taxes all of that pay at 20%, because your main job already uses your £12,570 allowance. It is D0 if your main job pays more than £50,270."}},{"@type":"Question","name":"What tax code should I have in my first job?","acceptedAnswer":{"@type":"Answer","text":"1257L. Fill in your employer's new starter checklist, so you are not put on 0T or an emergency code by mistake."}},{"@type":"Question","name":"Is 1257L the right tax code for 2026/27?","acceptedAnswer":{"@type":"Answer","text":"Yes, for most people with one job or pension and no taxable benefits. The £12,570 Personal Allowance is frozen until April 2031, so 1257L does not change."}},{"@type":"Question","name":"What does the L mean in 1257L?","acceptedAnswer":{"@type":"Answer","text":"The L means you get the standard tax-free Personal Allowance. It is the most common letter in UK tax codes."}},{"@type":"Question","name":"Is 1257L an emergency tax code?","acceptedAnswer":{"@type":"Answer","text":"Not on its own. It becomes an emergency code when it is followed by W1, M1 or X, which tells your employer to work out each payday separately."}},{"@type":"Question","name":"How much can I earn on 1257L before paying tax?","acceptedAnswer":{"@type":"Answer","text":"£12,570 a year, which is £1,047.50 a month or £241.73 a week. Pay above that is taxed at 20% up to £50,270."}},{"@type":"Question","name":"Does 1257L apply in Scotland?","acceptedAnswer":{"@type":"Answer","text":"Scottish taxpayers get the same £12,570 allowance, but their code starts with S (S1257L) and they pay Scottish Income Tax rates."}}]}]11:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$1b"}}],["$","nav",null,{"className":"breadcrumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," › ",["$","$L2",null,{"href":"/guides","children":"Guides"}]]}],["$","article",null,{"className":"prose","children":[["$","h1",null,{"children":"Tax Code 1257L Explained: What Should My Tax Code Be in 2026/27?"}],"$L1c","$L1d","$L1e","$undefined","$L1f","$L20"]}]]
+21:I[2987,["2619","static/chunks/2619-3c9e02e22d10480a.js","9868","static/chunks/9868-c57ae06a503b540e.js","6081","static/chunks/6081-a7e00d88d5a51ed7.js","7054","static/chunks/app/guides/%5Bslug%5D/page-fefd78424e18834e.js"],"Byline"]
+22:I[6081,["2619","static/chunks/2619-3c9e02e22d10480a.js","9868","static/chunks/9868-c57ae06a503b540e.js","6081","static/chunks/6081-a7e00d88d5a51ed7.js","7054","static/chunks/app/guides/%5Bslug%5D/page-fefd78424e18834e.js"],"default"]
+1c:["$","$L21",null,{"updated":{"label":"24 December 2026","iso":"2026-12-24"}}]
+1d:["$","p",null,{"className":"lead","children":"The standard UK tax code for 2026/27 is 1257L. It is the right code for most people with one job, and it lets you earn £12,570 tax-free, which is £1,047.50 a month, before Income Tax starts. Use the checker to see what your own tax code should be."}]
+1e:["$","$L22",null,{}]
+23:T274b,<p>The number in tax code 1257L is your tax-free allowance with the last digit removed: 1257 means £12,570. The letter <strong>L</strong> means you get the standard Personal Allowance with nothing added or taken away. Your employer uses the code to work out how much of each payday is tax-free, and taxes the rest at 20%, 40% or 45%.</p>
+<figure class="tax-code-figure"><img src="/charts/tax-code-1257l.svg" alt="Tax code 1257L explained: 1257 means £12,570 tax-free a year and L means the standard Personal Allowance" width="760" height="250" loading="lazy"></figure>
+
+<h2>What should my tax code be?</h2>
+<p>The normal UK tax code is <strong>1257L</strong>, but yours depends on your situation:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Your situation in 2026/27</th>
+<th>Your tax code should be</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>One job or pension, no taxable benefits, income up to £100,000</td>
+<td><strong>1257L</strong></td>
+</tr>
+<tr>
+<td>The same, living in Scotland</td>
+<td><strong>S1257L</strong></td>
+</tr>
+<tr>
+<td>The same, living in Wales</td>
+<td><strong>C1257L</strong></td>
+</tr>
+<tr>
+<td>First job, and you haven&#39;t worked since 6 April</td>
+<td><strong>1257L</strong></td>
+</tr>
+<tr>
+<td>Second job, main job pays up to £50,270</td>
+<td><strong>BR</strong> on the second job</td>
+</tr>
+<tr>
+<td>Second job, main job pays £50,271 to £125,140</td>
+<td><strong>D0</strong> on the second job</td>
+</tr>
+<tr>
+<td>Your partner transfers Marriage Allowance to you</td>
+<td><strong>1383M</strong></td>
+</tr>
+<tr>
+<td>You transfer Marriage Allowance to your partner</td>
+<td><strong>1131N</strong></td>
+</tr>
+<tr>
+<td>Company benefits worth £3,000 a year</td>
+<td>About <strong>957L</strong></td>
+</tr>
+<tr>
+<td>Income of £110,000</td>
+<td>About <strong>757L</strong></td>
+</tr>
+<tr>
+<td>Income of £125,140 or more</td>
+<td><strong>0T</strong></td>
+</tr>
+</tbody></table></div>
+<h2>What tax code 1257L means</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Part of the code</th>
+<th>What it tells your employer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1257</strong></td>
+<td>You can earn £12,570 tax-free in the tax year (1257 × 10)</td>
+</tr>
+<tr>
+<td><strong>L</strong></td>
+<td>You get the standard Personal Allowance, with no adjustments</td>
+</tr>
+<tr>
+<td><strong>S</strong> in front (S1257L)</td>
+<td>You are a Scottish taxpayer, taxed at Scottish rates</td>
+</tr>
+<tr>
+<td><strong>C</strong> in front (C1257L)</td>
+<td>You are a Welsh taxpayer (the rates are the same as England&#39;s)</td>
+</tr>
+</tbody></table></div>
+<p>For 2026/27 the Personal Allowance stays at £12,570, and the government has frozen it until 5 April 2031. That means 1257L will stay the standard code until at least the 2030/31 tax year.</p>
+<h2>How much is tax-free each payday on 1257L</h2>
+<p>Your employer spreads the £12,570 allowance evenly across the year:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Pay period</th>
+<th>Tax-free pay with 1257L</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Year</td>
+<td>£12,570</td>
+</tr>
+<tr>
+<td>Month</td>
+<td>£1,047.50</td>
+</tr>
+<tr>
+<td>4 weeks</td>
+<td>£966.92</td>
+</tr>
+<tr>
+<td>Week</td>
+<td>£241.73</td>
+</tr>
+</tbody></table></div>
+<p><strong>Example:</strong> on a £30,000 salary you earn £2,500 a month. The first £1,047.50 is tax-free and the other £1,452.50 is taxed at 20%, so you pay <strong>£290.50</strong> Income Tax a month. National Insurance is worked out separately.</p>
+<h2>Take-home pay on tax code 1257L</h2>
+<p>What reaches your bank with one job on 1257L in England, Wales or Northern Ireland, before any pension or student loan:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Salary</th>
+<th>Income Tax a month</th>
+<th>National Insurance a month</th>
+<th>Take-home a month</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>£15,000</td>
+<td>£40.50</td>
+<td>£16.20</td>
+<td>£1,193.30</td>
+</tr>
+<tr>
+<td>£20,000</td>
+<td>£123.83</td>
+<td>£49.53</td>
+<td>£1,493.30</td>
+</tr>
+<tr>
+<td>£25,000</td>
+<td>£207.17</td>
+<td>£82.87</td>
+<td>£1,793.30</td>
+</tr>
+<tr>
+<td>£30,000</td>
+<td>£290.50</td>
+<td>£116.20</td>
+<td>£2,093.30</td>
+</tr>
+<tr>
+<td>£35,000</td>
+<td>£373.83</td>
+<td>£149.53</td>
+<td>£2,393.30</td>
+</tr>
+<tr>
+<td>£40,000</td>
+<td>£457.17</td>
+<td>£182.87</td>
+<td>£2,693.30</td>
+</tr>
+<tr>
+<td>£50,000</td>
+<td>£623.83</td>
+<td>£249.53</td>
+<td>£3,293.30</td>
+</tr>
+<tr>
+<td>£60,000</td>
+<td>£952.67</td>
+<td>£267.55</td>
+<td>£3,779.78</td>
+</tr>
+<tr>
+<td>£70,000</td>
+<td>£1,286.00</td>
+<td>£284.22</td>
+<td>£4,263.12</td>
+</tr>
+<tr>
+<td>£100,000</td>
+<td>£2,286.00</td>
+<td>£334.22</td>
+<td>£5,713.12</td>
+</tr>
+</tbody></table></div>
+<h2>Emergency tax codes: 1257L W1, M1 and X</h2>
+<p>A code ending in <strong>W1</strong> (weekly), <strong>M1</strong> (monthly) or <strong>X</strong> is an emergency code. Your employer uses it when HMRC hasn&#39;t yet sent your correct code, often after you start a new job without a P45.</p>
+<p>On an emergency code each payday is treated on its own. You get one week&#39;s or one month&#39;s share of the allowance, but unused allowance from earlier in the tax year is not counted. Once HMRC sends the right code, your employer switches back to the normal <strong>cumulative</strong> basis and you usually get any overpaid tax back in your next pay.</p>
+<h2>Other common tax codes</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Code</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>M</strong> (e.g. 1383M)</td>
+<td>You have received 10% of your partner&#39;s allowance through Marriage Allowance</td>
+</tr>
+<tr>
+<td><strong>N</strong> (e.g. 1131N)</td>
+<td>You have transferred 10% of your allowance to your partner</td>
+</tr>
+<tr>
+<td><strong>T</strong></td>
+<td>HMRC needs to review something in your tax code</td>
+</tr>
+<tr>
+<td><strong>0T</strong></td>
+<td>No tax-free allowance, often because your income is over £125,140 or HMRC lacks your details</td>
+</tr>
+<tr>
+<td><strong>BR</strong></td>
+<td>All pay taxed at the 20% basic rate, usually a second job or pension</td>
+</tr>
+<tr>
+<td><strong>D0</strong></td>
+<td>All pay taxed at 40%, usually a second job when your main job uses up the basic-rate band</td>
+</tr>
+<tr>
+<td><strong>D1</strong></td>
+<td>All pay taxed at 45%</td>
+</tr>
+<tr>
+<td><strong>NT</strong></td>
+<td>No tax is taken from this income</td>
+</tr>
+<tr>
+<td><strong>K</strong> (e.g. K475)</td>
+<td>You owe tax or have taxable benefits worth more than your allowance</td>
+</tr>
+</tbody></table></div>
+<p><strong>What a wrong code costs:</strong> on the same £30,000 salary, a <strong>BR</strong> or <strong>0T</strong> code takes £500 a month in tax instead of £290.50, so you lose <strong>£209.50</strong> a month until it is fixed.</p>
+<h2>Why your tax code might not be 1257L</h2>
+<ul>
+<li><strong>Company benefits</strong> such as a company car or private medical insurance lower your code. See the <a href="/company-car-tax-calculator">company car tax calculator</a>.</li>
+<li><strong>Unpaid tax from a past year</strong> can be collected through a lower code.</li>
+<li><strong>Income over £100,000</strong> reduces your Personal Allowance by £1 for every £2 above £100,000, so your code falls and is 0T above £125,140.</li>
+<li><strong>A second job or pension</strong> usually gets BR or D0, because your allowance is already used by your main job.</li>
+<li><strong>Marriage Allowance</strong> gives an M or N code.</li>
+</ul>
+<h2>How to check and change your tax code</h2>
+<ol>
+<li>Find your code on your payslip or P60, or in the HMRC app or your Personal Tax Account on GOV.UK.</li>
+<li>Compare it with what you expect. Most people with one job and no benefits should have 1257L.</li>
+<li>If it&#39;s wrong, update your details with HMRC online or in the app. HMRC sends the new code to your employer, and any overpaid tax is usually refunded through payroll.</li>
+</ol>
+<p>You can check whether the tax on your payslip matches your code with the <a href="/payslip-checker">payslip checker</a>, and see the full breakdown for your salary in the <a href="/">take home pay calculator</a>.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>What should my tax code be in 2026/27?</strong> 1257L if you have one job or pension, no taxable benefits and income up to £100,000. It is S1257L in Scotland and C1257L in Wales.</p>
+<p><strong>What tax code should I have on a second job?</strong> Usually BR, which taxes all of that pay at 20%, because your main job already uses your £12,570 allowance. It is D0 if your main job pays more than £50,270.</p>
+<p><strong>What tax code should I have in my first job?</strong> 1257L. Fill in your employer&#39;s new starter checklist, so you are not put on 0T or an emergency code by mistake.</p>
+<p><strong>Is 1257L the right tax code for 2026/27?</strong> Yes, for most people with one job or pension and no taxable benefits. The £12,570 Personal Allowance is frozen until April 2031, so 1257L does not change.</p>
+<p><strong>What does the L mean in 1257L?</strong> The L means you get the standard tax-free Personal Allowance. It is the most common letter in UK tax codes.</p>
+<p><strong>Is 1257L an emergency tax code?</strong> Not on its own. It becomes an emergency code when it is followed by W1, M1 or X, which tells your employer to work out each payday separately.</p>
+<p><strong>How much can I earn on 1257L before paying tax?</strong> £12,570 a year, which is £1,047.50 a month or £241.73 a week. Pay above that is taxed at 20% up to £50,270.</p>
+<p><strong>Does 1257L apply in Scotland?</strong> Scottish taxpayers get the same £12,570 allowance, but their code starts with S (S1257L) and they pay Scottish Income Tax rates.</p>
+<h2>Tax code 1257L in summary</h2>
+<p>Tax code 1257L gives you £12,570 tax-free in 2026/27, and it will stay the standard code while the allowance is frozen until 2031. If your payslip shows a different code, or one ending in W1, M1 or X, check it with HMRC so you are not paying too much tax.</p>
+1f:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$23"}}]
+20:["$","p",null,{"children":["$","$L2",null,{"href":"/","children":"← Back to the salary calculator"}]}]
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#012169"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0b1324"}]]
+13:null
+24:I[622,[],"IconMark"]
+15:{"metadata":[["$","title","0",{"children":"Tax Code 1257L: £12,570 Tax-Free in 2026/27"}],["$","meta","1",{"name":"description","content":"What should my tax code be? For most UK employees in 2026/27 it is 1257L — £12,570 tax-free. Check BR, 0T, K, S and W1/M1 codes and fix a wrong code."}],["$","meta","2",{"name":"application-name","content":"UK Salary Tools"}],["$","meta","3",{"name":"google-adsense-account","content":"ca-pub-9421649089099149"}],["$","link","4",{"rel":"canonical","href":"https://www.uksalarytools.co.uk/guides/tax-code-1257l"}],["$","meta","5",{"property":"og:title","content":"Tax Code 1257L: £12,570 Tax-Free in 2026/27"}],["$","meta","6",{"property":"og:description","content":"What should my tax code be? For most UK employees in 2026/27 it is 1257L — £12,570 tax-free. Check BR, 0T, K, S and W1/M1 codes and fix a wrong code."}],["$","meta","7",{"property":"og:image","content":"https://www.uksalarytools.co.uk/og-image.png"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Tax Code 1257L: £12,570 Tax-Free in 2026/27"}],["$","meta","11",{"name":"twitter:description","content":"What should my tax code be? For most UK employees in 2026/27 it is 1257L — £12,570 tax-free. Check BR, 0T, K, S and W1/M1 codes and fix a wrong code."}],["$","meta","12",{"name":"twitter:image","content":"https://www.uksalarytools.co.uk/og-image.png"}],["$","link","13",{"rel":"icon","href":"/icon.svg?4f20eaeb21caaf61","type":"image/svg+xml","sizes":"any"}],["$","$L24","14",{}]],"error":null,"digest":"$undefined"}
+1a:"$15:metadata"

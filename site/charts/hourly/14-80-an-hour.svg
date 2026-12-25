@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" width="800" height="250" font-family="Arial, Helvetica, sans-serif" role="img">
+<rect width="800" height="250" fill="#ffffff"/>
+<text x="40" y="44" font-size="24" font-weight="bold" fill="#012169">£14.80 an hour = £28,860 a year before tax</text>
+<text x="40" y="74" font-size="15" fill="#4b5563">Full time, 37.5 hours a week, 2026/27, England, Wales and Northern Ireland</text>
+<rect x="40.0" y="96" width="606.2" height="56" fill="#012169"/><rect x="646.2" y="96" width="81.3" height="56" fill="#C8102E"/><rect x="727.5" y="96" width="32.5" height="56" fill="#8a94a6"/>
+<rect x="40" y="182" width="14" height="14" fill="#012169"/><text x="62" y="194" font-size="15" fill="#1f2937">Take-home: £24,299 (84%)</text><rect x="290" y="182" width="14" height="14" fill="#C8102E"/><text x="312" y="194" font-size="15" fill="#1f2937">Income Tax: £3,258 (11%)</text><rect x="540" y="182" width="14" height="14" fill="#8a94a6"/><text x="562" y="194" font-size="15" fill="#1f2937">National Insurance: £1,303 (5%)</text>
+<text x="40" y="234" font-size="12" fill="#6b7280">uksalarytools.co.uk</text>
+</svg>

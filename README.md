@@ -1,3 +1,7 @@
+> **Read this first (since v52, 25 Dec 2026).** The live website is the ready-built folder **`site/`**. Both deploy workflows check that folder and upload it as it is.
+> Make every edit in `site/`. Do not run `npm run build` to deploy: the Next.js source in this repo is older (v33) and would bring back old pages.
+> Push a `v...` branch for a preview. Push to `production` to go live.
+
 # UK Salary Tools
 
 Free UK take-home pay calculators and salary guides for 2026/27, live at **[www.uksalarytools.co.uk](https://www.uksalarytools.co.uk)**.
