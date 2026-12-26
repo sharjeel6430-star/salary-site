@@ -20,7 +20,7 @@ a:["$","$L2",null,{"href":"/take-home","children":"Monthly take-home to salary"}
 b:["$","$L2",null,{"href":"/guides/uk-tax-bands-2026-27","children":"Tax brackets 2026/27"}]
 c:["$","$L2",null,{"href":"/minimum-wage-calculator","children":"Minimum wage 2026"}]
 d:["$","$L2",null,{"href":"/salary-needed-to-live-uk-cities","children":"Salary needed by city"}]
-e:[["$","$L2",null,{"href":"/take-home-pay-calculator","children":"Take home pay calculator"}],["$","$L2",null,{"href":"/calculators","children":"All calculators"}]]
+e:[["$","$L2",null,{"href":"/","children":"Take home pay calculator"}],["$","$L2",null,{"href":"/calculators","children":"All calculators"}]]
 f:["$","$L2",null,{"href":"/about","children":"About"}]
 10:["$","$L2",null,{"href":"/methodology","children":"How we calculate"}]
 11:["$","$L2",null,{"href":"/contact","children":"Contact"}]

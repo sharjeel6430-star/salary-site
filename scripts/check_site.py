@@ -16,6 +16,10 @@ for u in pages:
         a = h.split('#')[0].rstrip('/') or '/'
         if a in red: err.append(f'{u}: link through redirect {h}')
         elif a not in pages and not os.path.exists(S + unquote(h.split('#')[0])): err.append(f'{u}: broken link {h}')
+# Page scripts carry their own copy of each link and can put an old address back after the page loads.
+for u in pages:
+    for h in set(re.findall(r'\\"href\\":\\"(/[^"#?\\]*)', rd('index.html' if u == '/' else u[1:] + '.html'))):
+        if h in red: err.append(f'{u}: page script links to redirected address {h}')
 sm = [x or '/' for x in re.findall(r'<loc>https://www\.uksalarytools\.co\.uk(/[^<]*|)</loc>', rd('sitemap.xml'))]
 err += [f'sitemap page missing: {x}' for x in sm if x not in pages]
 if len(sm) != len(set(sm)): err.append('duplicate URLs in sitemap')
