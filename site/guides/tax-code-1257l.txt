@@ -27,7 +27,7 @@ f:["$","$1","h",{"children":[null,[["$","$L16",null,{"children":"$L17"}],null],[
 1c:["$","$L21",null,{"updated":{"label":"24 December 2026","iso":"2026-12-24"}}]
 1d:["$","p",null,{"className":"lead","children":"The standard UK tax code for 2026/27 is 1257L. It is the right code for most people with one job, and it lets you earn £12,570 tax-free, which is £1,047.50 a month, before Income Tax starts. Use the checker to see what your own tax code should be."}]
 1e:["$","$L22",null,{}]
-23:T274b,<p>The number in tax code 1257L is your tax-free allowance with the last digit removed: 1257 means £12,570. The letter <strong>L</strong> means you get the standard Personal Allowance with nothing added or taken away. Your employer uses the code to work out how much of each payday is tax-free, and taxes the rest at 20%, 40% or 45%.</p>
+23:T27a0,<p>The number in tax code 1257L is your tax-free allowance with the last digit removed: 1257 means £12,570. The letter <strong>L</strong> means you get the standard Personal Allowance with nothing added or taken away. Your employer uses the code to work out how much of each payday is tax-free, and taxes the rest at 20%, 40% or 45%.</p>
 <figure class="tax-code-figure"><img src="/charts/tax-code-1257l.svg" alt="Tax code 1257L explained: 1257 means £12,570 tax-free a year and L means the standard Personal Allowance" width="760" height="250" loading="lazy"></figure>
 
 <h2>What should my tax code be?</h2>
@@ -272,7 +272,7 @@ f:["$","$1","h",{"children":[null,[["$","$L16",null,{"children":"$L17"}],null],[
 <li>Compare it with what you expect. Most people with one job and no benefits should have 1257L.</li>
 <li>If it&#39;s wrong, update your details with HMRC online or in the app. HMRC sends the new code to your employer, and any overpaid tax is usually refunded through payroll.</li>
 </ol>
-<p>You can check whether the tax on your payslip matches your code with the <a href="/payslip-checker">payslip checker</a>, and see the full breakdown for your salary in the <a href="/">take home pay calculator</a>.</p>
+<p>You can check whether the tax on your payslip matches your code with the <a href="/payslip-checker">payslip checker</a>, and see the full breakdown for your salary in the <a href="/">take home pay calculator</a>. To see how tax is taken each payday, read <a href="/guides/paye">how PAYE works</a>.</p>
 <h2>Frequently asked questions</h2>
 <p><strong>What should my tax code be in 2026/27?</strong> 1257L if you have one job or pension, no taxable benefits and income up to £100,000. It is S1257L in Scotland and C1257L in Wales.</p>
 <p><strong>What tax code should I have on a second job?</strong> Usually BR, which taxes all of that pay at 20%, because your main job already uses your £12,570 allowance. It is D0 if your main job pays more than £50,270.</p>
