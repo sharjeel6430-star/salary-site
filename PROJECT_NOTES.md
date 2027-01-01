@@ -215,3 +215,8 @@
 - /uk-bank-holidays (js/bank-holidays-v62.js): 2027 and 2028 dates for each nation from GOV.UK; the script reads the page tables. Add 2029 when GOV.UK publishes it.
 - Articles written in the Article writer, then edited. Linked from the homepage, /calculators, /nhs-pay-bands and /holiday-entitlement-calculator.
 - /accessibility taken out of the sitemap (page still live) to stay under 100 URLs: now 99, so the next new page needs another one removed.
+
+## v64, 1 January 2027: Tax-Free Childcare calculator (built on v63)
+- /tax-free-childcare-calculator (js/tax-free-childcare-v64.js): top-up with the £500 / £1,000 limit every 3 months, several children, and an earnings check for each parent. EACH APRIL update MIN in the script and the earnings table (16 hours at the minimum wage for 13 weeks), and the Universal Credit childcare limits.
+- Article from the Article writer, then edited against GOV.UK. Linked from the homepage, /calculators, /100k-tax-trap-calculator and /nhs-maternity-pay-calculator.
+- /cookie-policy taken out of the sitemap (page still live) to stay at 99 URLs.
