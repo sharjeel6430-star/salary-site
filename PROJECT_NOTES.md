@@ -214,9 +214,11 @@
 - /nhs-maternity-pay-calculator (js/nhs-maternity-v62.js): England bands, part-time hours, own pay, 12 months' service or SMP only, SMP £194.32 (2026/27) and proposed £201.11 (2027/28). EACH APRIL update SMP and LEL in the script, the band list and the worked examples.
 - /uk-bank-holidays (js/bank-holidays-v62.js): 2027 and 2028 dates for each nation from GOV.UK; the script reads the page tables. Add 2029 when GOV.UK publishes it.
 - Articles written in the Article writer, then edited. Linked from the homepage, /calculators, /nhs-pay-bands and /holiday-entitlement-calculator.
-- /accessibility taken out of the sitemap (page still live) to stay under 100 URLs: now 99, so the next new page needs another one removed.
+- Sitemap limit raised to 150 by Sharjeel on 1 Jan 2027 (scripts/check_site.py). /accessibility is back in the sitemap: 100 URLs.
+
+- v63 (1 Jan 2027): pro rata page with an Article writer article, hourly, 40k/50k and "how much a year" sections, annual leave 2027 planner and annual leave table on /uk-bank-holidays.
 
 ## v64, 1 January 2027: Tax-Free Childcare calculator (built on v63)
 - /tax-free-childcare-calculator (js/tax-free-childcare-v64.js): top-up with the £500 / £1,000 limit every 3 months, several children, and an earnings check for each parent. EACH APRIL update MIN in the script and the earnings table (16 hours at the minimum wage for 13 weeks), and the Universal Credit childcare limits.
 - Article from the Article writer, then edited against GOV.UK. Linked from the homepage, /calculators, /100k-tax-trap-calculator and /nhs-maternity-pay-calculator.
-- /cookie-policy taken out of the sitemap (page still live) to stay at 99 URLs.
+- Merged with the live v63 (annual leave tables, sitemap limit 150). /cookie-policy stays in the sitemap.
