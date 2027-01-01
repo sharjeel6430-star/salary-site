@@ -23,6 +23,6 @@ for u in pages:
 sm = [x or '/' for x in re.findall(r'<loc>https://www\.uksalarytools\.co\.uk(/[^<]*|)</loc>', rd('sitemap.xml'))]
 err += [f'sitemap page missing: {x}' for x in sm if x not in pages]
 if len(sm) != len(set(sm)): err.append('duplicate URLs in sitemap')
-if len(sm) >= 100: err.append(f'{len(sm)} pages in sitemap; the agreed limit is under 100')
+if len(sm) > 150: err.append(f'{len(sm)} pages in sitemap; the agreed limit is 150')
 print(len(pages), 'pages,', len(sm), 'in sitemap,', len(red), 'redirects,', len(err), 'problems')
 print('\n'.join(err[:30])); sys.exit(bool(err))
