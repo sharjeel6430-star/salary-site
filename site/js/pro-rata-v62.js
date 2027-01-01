@@ -1,0 +1,8 @@
+/* UK Salary Tools: pro rata calculator. Needs pay-v55.js. */
+(function(){var o=$id('out'),last=$id('mode').value;
+function run(){var m=$id('mode').value;if(m!==last){$id('full').value=m==='d'?5:37.5;$id('mine').value=m==='d'?3:22.5;last=m}
+var F=num('fte'),a=num('full'),b=num('mine'),w=Math.min(52,num('wks')||52);if(!F||!a||!b){o.innerHTML='<p class="note">Enter a full-time salary and your hours or days.</p>';return}
+var s=b/a*w/52,g=F*s,r=calcPay({gross:g,reg:$id('reg').value,code:'1257L',pen:num('pen')}),h=(m==='d'?b*7.5:b)*w,c=[1,12,52],L=[['Gross pay',g],['Income Tax',-r.tax],['National Insurance',-r.ni]].concat(r.pen?[['Pension',-r.pen]]:[],[['Take home pay',r.net]]);
+function td(v){return'<td>'+(v<-.004?'−':'')+fmt(Math.abs(v))+'</td>'}
+o.innerHTML='<p class="result-label">Your pro rata salary</p><p class="result-big">'+fmt(g)+'<span> / year</span></p><p class="result-sub">'+(s*100).toFixed(1)+'% of '+fmt(F,0)+' full-time. You take home <strong>'+fmt(r.net/12)+' a month</strong>.</p><div class="table-wrap"><table class="result-table pay"><thead><tr><th></th><th>Year</th><th>Month</th><th>Week</th></tr></thead><tbody>'+L.map(function(l,i){return'<tr'+(i===L.length-1?' class="tot"':'')+'><th scope="row">'+l[0]+'</th>'+c.map(function(x){return td(l[1]/x)}).join('')+'</tr>'}).join('')+'</tbody></table></div><p class="note">That is '+fmt(g/h)+' an hour before tax'+(m==='d'?', counting a day as 7.5 hours':'')+'. Based on tax code 1257L with no student loan.'+(b>a?' Your hours are higher than the full-time hours, so check both boxes.':'')+'</p>'}
+var f=$id('tool');f.addEventListener('input',run);f.addEventListener('change',run);f.addEventListener('submit',function(e){e.preventDefault()});run()})();
