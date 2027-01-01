@@ -209,3 +209,9 @@
 - /hourly hub: "how to work out an hourly rate from a salary (and back)" (the 880/mo question cluster), common salaries as
   hourly rates, 2026/27 wage rates table, 2 more FAQs. Salary pages: "£X a year is how much an hour?" section (35/37.5/40 hours).
   /take-home hub: how the salary needed is worked out.
+
+## v62, 1 January 2027: NHS maternity pay calculator and UK bank holidays
+- /nhs-maternity-pay-calculator (js/nhs-maternity-v62.js): England bands, part-time hours, own pay, 12 months' service or SMP only, SMP £194.32 (2026/27) and proposed £201.11 (2027/28). EACH APRIL update SMP and LEL in the script, the band list and the worked examples.
+- /uk-bank-holidays (js/bank-holidays-v62.js): 2027 and 2028 dates for each nation from GOV.UK; the script reads the page tables. Add 2029 when GOV.UK publishes it.
+- Articles written in the Article writer, then edited. Linked from the homepage, /calculators, /nhs-pay-bands and /holiday-entitlement-calculator.
+- /accessibility taken out of the sitemap (page still live) to stay under 100 URLs: now 99, so the next new page needs another one removed.

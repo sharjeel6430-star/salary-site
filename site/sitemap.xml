@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://www.uksalarytools.co.uk</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2027-01-01</lastmod>
 <priority>1</priority>
 </url>
 <url>
@@ -167,7 +167,7 @@
 </url>
 <url>
 <loc>https://www.uksalarytools.co.uk/nhs-pay-bands</loc>
-<lastmod>2026-12-25T00:00:00.000Z</lastmod>
+<lastmod>2027-01-01</lastmod>
 <priority>0.6</priority>
 </url>
 <url>
@@ -177,7 +177,7 @@
 </url>
 <url>
 <loc>https://www.uksalarytools.co.uk/calculators</loc>
-<lastmod>2026-12-29</lastmod>
+<lastmod>2027-01-01</lastmod>
 <priority>0.6</priority>
 </url>
 <url>
@@ -357,11 +357,10 @@
 </url>
   <url><loc>https://www.uksalarytools.co.uk/editorial-policy</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.uksalarytools.co.uk/cookie-policy</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.uksalarytools.co.uk/accessibility</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.uksalarytools.co.uk/accuracy</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.uksalarytools.co.uk/glossary</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://www.uksalarytools.co.uk/bonus-tax-calculator</loc><lastmod>2026-12-22</lastmod></url><url><loc>https://www.uksalarytools.co.uk/student-loan-repayment-calculator</loc><lastmod>2026-12-25</lastmod></url><url><loc>https://www.uksalarytools.co.uk/income-tax-calculator</loc><lastmod>2026-12-29</lastmod></url><url><loc>https://www.uksalarytools.co.uk/scottish-income-tax-calculator</loc>
-<lastmod>2026-12-25T00:00:00.000Z</lastmod></url><url><loc>https://www.uksalarytools.co.uk/holiday-entitlement-calculator</loc><lastmod>2026-12-22</lastmod></url><url><loc>https://www.uksalarytools.co.uk/guides/tax-code-1257l</loc><lastmod>2026-12-25</lastmod></url><url><loc>https://www.uksalarytools.co.uk/job-salary</loc>
+<lastmod>2026-12-25T00:00:00.000Z</lastmod></url><url><loc>https://www.uksalarytools.co.uk/holiday-entitlement-calculator</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://www.uksalarytools.co.uk/guides/tax-code-1257l</loc><lastmod>2026-12-25</lastmod></url><url><loc>https://www.uksalarytools.co.uk/job-salary</loc>
 <lastmod>2026-12-25T00:00:00.000Z</lastmod></url><url><loc>https://www.uksalarytools.co.uk/average-salary</loc>
 <lastmod>2026-12-25T00:00:00.000Z</lastmod></url><url><loc>https://www.uksalarytools.co.uk/salary-percentile-calculator</loc></url><url><loc>https://www.uksalarytools.co.uk/umbrella-vs-paye-calculator</loc>
 <lastmod>2026-12-25T00:00:00.000Z</lastmod></url><url>
@@ -403,4 +402,6 @@
 <url><loc>https://www.uksalarytools.co.uk/100k-tax-trap-calculator</loc><lastmod>2026-12-25</lastmod></url><url><loc>https://www.uksalarytools.co.uk/contractor-calculator</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://www.uksalarytools.co.uk/ir35-calculator</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://www.uksalarytools.co.uk/weekly-wage-calculator</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://www.uksalarytools.co.uk/nhs-maternity-pay-calculator</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://www.uksalarytools.co.uk/uk-bank-holidays</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
