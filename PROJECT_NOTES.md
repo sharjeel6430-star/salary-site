@@ -222,3 +222,10 @@
 - /tax-free-childcare-calculator (js/tax-free-childcare-v64.js): top-up with the £500 / £1,000 limit every 3 months, several children, and an earnings check for each parent. EACH APRIL update MIN in the script and the earnings table (16 hours at the minimum wage for 13 weeks), and the Universal Credit childcare limits.
 - Article from the Article writer, then edited against GOV.UK. Linked from the homepage, /calculators, /100k-tax-trap-calculator and /nhs-maternity-pay-calculator.
 - Merged with the live v63 (annual leave tables, sitemap limit 150). /cookie-policy stays in the sitemap.
+
+## v65, 2 January 2027: seven Article writer articles and two new calculators (built on v64)
+- New: /salary-increase-calculator (js/salary-increase-v65.js) and /salary-and-dividend-calculator (js/salary-dividend-v65.js). Default inflation is CPI for November 2026 (3.6%): update the box, the tables and the ONS link when a new figure is used.
+- Articles merged into /hourly-to-salary, /salary-sacrifice-calculator, /electric-car-salary-sacrifice-calculator, /nhs-take-home-pay-calculator and /teacher-take-home-pay-calculator. Titles, descriptions and addresses did not change.
+- Those last four pages no longer use the old Next.js scripts. Their calculators are js/salary-sacrifice-v65.js, js/ev-sacrifice-v65.js and js/public-pay-v65.js (NHS and teachers). Results were checked against lib/*.ts in 517 cases. EACH APRIL and SEPTEMBER update the pay scales, pension tiers and car tax rates in those files and in the page tables.
+- Correction: the Teachers' Pension rate for part-time staff uses the actual salary, not the full-time figure (Teachers' Pensions employer guidance). The old teacher page said the opposite.
+- NHS London supplement: 2026/27 percentages and limits are now on the page and in the calculator.

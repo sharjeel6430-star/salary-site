@@ -1,0 +1,13 @@
+/* UK Salary Tools: salary increase and inflation calculator. Needs pay-v55.js. Default inflation: CPI, ONS, 12 months to November 2026. */
+(function(){
+/* mode: p percent, a amount a year, n new salary */
+window.payRise=function(old,mode,v,infl){var n=mode==='p'?old*(1+v/100):mode==='a'?old+v:v;return{now:n,rise:n-old,pct:(n-old)/old*100,real:((n/old)/(1+infl/100)-1)*100,match:old*(1+infl/100),worth:n/(1+infl/100)}};
+var f=$id('rise');if(!f)return;var last='p';
+function run(){var m=$id('mode').value,o=$id('out');if(m!==last){var a=num('sal');$id('val').value=m==='p'?5:m==='a'?1500:Math.round(a*1.05);last=m}
+$id('pre').textContent=m==='p'?'':'£';$id('suf').textContent=m==='p'?'%':'';$id('vl').textContent=m==='p'?'Your pay rise':m==='a'?'Your pay rise a year':'Your new salary';
+var s=num('sal'),v=num('val'),inf=parseFloat($id('inf').value);if(!isFinite(inf))inf=0;if(!s||!v){o.innerHTML='<p class="note">Enter your salary and your pay rise.</p>';return}
+var r=payRise(s,m,v,inf),b={reg:$id('reg').value,loan:$id('loan').value,code:'1257L',pen:num('pen'),ptype:$id('ptype').value},x=calcPay(payWith(b,{gross:s})),y=calcPay(payWith(b,{gross:r.now})),d=y.net-x.net,up=r.rise>=0,
+L=[['Before tax',s,r.now],['Income Tax',x.tax,y.tax],['National Insurance',x.ni,y.ni]].concat(x.pen||y.pen?[['Pension',x.pen,y.pen]]:[],x.loan||y.loan?[['Student loan',x.loan,y.loan]]:[],[['Take home pay',x.net,y.net]]),
+g=function(n){return(n<-.004?'−':'+')+fmt(Math.abs(n))};
+o.innerHTML='<p class="result-label">Your new salary</p><p class="result-big">'+fmt(r.now)+'<span> / year</span></p><p class="result-sub">That is '+(up?'a rise':'a cut')+' of '+fmt(Math.abs(r.rise))+' or '+Math.abs(r.pct).toFixed(2)+'%. Your take-home pay goes '+(up?'up':'down')+' by <strong>'+fmt(Math.abs(d)/12)+' a month</strong>'+(up&&r.rise>0?', so you keep '+Math.round(d/r.rise*100)+'% of it':'')+'.</p><div class="table-wrap"><table class="result-table pay three"><thead><tr><th>A year</th><th>Now</th><th>New</th><th>Change</th></tr></thead><tbody>'+L.map(function(l,i){return'<tr'+(i===L.length-1?' class="tot"':'')+'><th scope="row">'+l[0]+'</th><td>'+fmt(l[1])+'</td><td>'+fmt(l[2])+'</td><td>'+g(l[2]-l[1])+'</td></tr>'}).join('')+'</tbody></table></div><p class="note"><strong>'+(Math.abs(r.real)<.005?'Your pay keeps level with prices.':r.real>0?'Your pay is beating inflation.':'Your pay is not keeping up with inflation.')+'</strong> With prices up '+inf+'%, the real change is '+(r.real<-.004?'−':'+')+Math.abs(r.real).toFixed(2)+'%. You would need '+fmt(r.match)+' to stay level.</p>'}
+f.addEventListener('input',run);f.addEventListener('change',run);f.addEventListener('submit',function(e){e.preventDefault();run()});run()})();
